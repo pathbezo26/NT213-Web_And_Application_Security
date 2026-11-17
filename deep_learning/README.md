@@ -15,7 +15,7 @@ pip install numpy pandas scikit-learn
 
 Mỗi lần mở terminal mới chỉ cần chạy lại dòng `Activate.ps1`. Đầu dòng lệnh hiện `(.venv-dl)` là đã vào đúng venv.
 
-**Dữ liệu:** `dataset\processed\dataset_all.csv` trên repo đã qua toàn bộ các bước xử lý và đã chia train/val/test, dùng luôn được. File phải có các cột `payload_id`, `payload`, `label`, `category`, `source`, `split`.
+**Dữ liệu:** `data\processed\dataset_all.csv` trên repo đã qua toàn bộ các bước xử lý và đã chia train/val/test, dùng luôn được. File phải có các cột `payload_id`, `payload`, `label`, `category`, `source`, `split`.
 
 ## 2. Các file và việc của từng file
 
@@ -24,7 +24,7 @@ Mỗi lần mở terminal mới chỉ cần chạy lại dòng `Activate.ps1`. �
 | `tokenizer.py` | Tách payload theo ký tự. Chạy riêng để xem ví dụ mã hoá. |
 | `model_cnn1d.py` | Kiến trúc CNN-1D. Chạy riêng để kiểm tra model dựng được. |
 | `train.py` | Train, tune, kiểm tra chéo nguồn, ghi kết quả |
-| `diagnose_val.py` | So model với baseline regex, đếm category trong từng tập |
+| `diagnose_val.py` | So model với baseline regex, đếm category trong từng tập (**chưa có trong repo**) |
 
 ## 3. Kiểm tra tokenizer và model
 
@@ -64,7 +64,7 @@ python deep_learning\train.py --input data\processed\dataset_all.csv `
 
 Đổi `--holdout-source` thành `"commix"` để chạy chiều ngược lại (bỏ Commix). **Luôn đặt `--checkpoint` sang file khác** khi chạy holdout, nếu không sẽ ghi đè checkpoint chính.
 
-**Chẩn đoán khi F1 cao bất thường:**
+**Chẩn đoán khi F1 cao bất thường** (cần `diagnose_val.py`, hiện chưa được commit):
 
 ```powershell
 python deep_learning\diagnose_val.py --input data\processed\dataset_all.csv

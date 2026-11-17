@@ -22,7 +22,7 @@ Chia dataset theo quy trình sau:
      Tắt bằng --no-mask-template (chỉ để so sánh với cách cũ).
 
 Dùng:
-    py scripts/split-v5.py --input data/processed/dataset_all.csv \
+    py scripts/split.py --input data/processed/dataset_all.csv \
         --output data/processed/dataset_all.csv --seed 42
 """
 import argparse

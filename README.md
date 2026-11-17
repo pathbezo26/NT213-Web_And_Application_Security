@@ -64,12 +64,16 @@ Chạy tất cả lệnh từ **thư mục gốc** của dự án.
 | Quét Semgrep và chấm điểm Exp.1 (rule v0) | `python semgrep/run_scan.py --version v0` | 1–3 |
 | Chấm rule v1 trên 12 testcase + T13–T14 | `python semgrep/run_scan.py --version v1 --rules semgrep/truc_rules --extra` | 3 |
 | Sinh `malicious.csv` từ PayloadsAllTheThings (cần `data/raw/`) | `python scripts/build_malicious.py` | 2 |
-| Sinh lại train/val/test và kiểm tra rò rỉ | `python data/processed/train_test_split/split_and_check.py` | 2 |
+| Chia lại dataset theo `group_id` (gom khuôn trùng) | `python scripts/split.py --input data/processed/dataset_all.csv --output data/processed/dataset_all.csv --seed 42` | 2–3 |
+| Kiểm tra rò rỉ và xuất `data/splits/*.csv` | `python data/processed/train_test_split/split_and_check.py` | 2 |
 | Chạy thử trích đặc trưng ML | `python classical_ml/features.py` | 2–3 |
-| Train ML cổ điển | `python classical_ml/train.py` | 3 |
+| Train + tune SVM/RF (xem `classical_ml/README.md`) | `python classical_ml/train.py --input data/processed/dataset_all.csv` | 3 |
+| Chạy model ML đã train trên tập FPR / Exp.5 | `python classical_ml/predict.py ...` | 4 |
 | Chạy thử tokenize mức ký tự | `python deep_learning/tokenizer.py` | 2–3 |
-| Train CNN-1D | `python deep_learning/train.py` | 3 |
-| Giải thích mô hình (SHAP/LIME) | `python deep_learning/explainability/run_shap.py` | 5 |
+| Train + tune CNN-1D (xem `deep_learning/README.md`) | `python deep_learning/train.py --input data/processed/dataset_all.csv` | 3 |
+| Chạy CNN-1D đã train trên tập FPR / Exp.5 | `python deep_learning/predict.py --input <csv> --exp <ten>` | 4 |
+| Giải thích CNN-1D (SHAP/LIME) | `python deep_learning/explainability/run_shap.py --checkpoint deep_learning/best_cnn1d.pt --input data/processed/dataset_all.csv --split val --method both` | 5 |
+| Unit test phần giải thích | `python -m unittest discover -s tests` | 5 |
 | Sinh traffic thật trong lab | `python lab_verification/scripts/gen_traffic.py` | 5 |
 | Kiểm tra payload né tránh | `python lab_verification/scripts/run_evasion.py` | 5 |
 | Dashboard demo | `streamlit run dashboard/app.py` | 6 |
@@ -88,7 +92,14 @@ Chạy tất cả lệnh từ **thư mục gốc** của dự án.
   `report/Danh_gia_semgrep_v0_v1_Tuan3.md`.
 - `report/tom_tat_tai_lieu_tuan_1.md`: bảng khảo sát 6 tài liệu liên quan theo bài
   toán, phương pháp, dữ liệu, hạn chế và mức độ liên quan với đề tài.
-- `classical_ml/features.py`, `deep_learning/tokenizer.py`
+- `classical_ml/`: đặc trưng TF-IDF char n-gram + 5 đặc trưng thủ công; train/tune
+  SVM và RandomForest trên VAL, holdout theo nguồn, `predict.py` cho tập FPR/Exp.5.
+- `deep_learning/`: tokenizer, train/tune CharCNN-1D (grid `max_len` × `emb_dim`,
+  chọn theo F1 trên VAL), holdout theo nguồn, `predict.py`, `analyze_holdout.py`.
+  Cột `confidence` của ML và DL đều là **P(độc hại)**.
+- `deep_learning/explainability/run_shap.py`: SHAP + LIME mức cụm ký tự; kết quả mẫu
+  trong `deep_learning/results/explainability/`, phân tích trong
+  `report/Phan_tich_giai_thich_CNN.md`.
 - `data/processed/train_test_split/split_and_check.py`: entry point theo nền tảng;
   kiểm tra dataset chuẩn và sinh ba tập theo schema 7 cột. Lần kiểm tra gần nhất đạt
   **PASS**, không có xung đột nhãn, payload trùng giữa tập hoặc rò rỉ `group_id`.
@@ -97,11 +108,12 @@ Chạy tất cả lệnh từ **thư mục gốc** của dự án.
   Semgrep v0/v1 (Tuần 3), cơ chế né tránh (Tuần 6) và khung bảng kết quả trong báo
   cáo 9 chương.
 
-**Dataset Tuần 2 — hoàn thành khoảng 90%**
+**Dataset — đã chia lại (30/10/2026)**
 
-- File chuẩn duy nhất: `data/processed/dataset_all.csv`.
-- Tổng cộng **18.142** payload: 9.393 benign và 8.749 malicious.
-- Train: 12.713; validation: 2.710; test: 2.719.
+- File chuẩn duy nhất: `data/processed/dataset_all.csv`, chia bằng `scripts/split.py`
+  (decode payload, gom khuôn trùng sau khi che giá trị, kiểm tra rò rỉ theo khuôn).
+- Tổng cộng **15.267** payload: 9.393 benign và 5.874 malicious.
+- Train: 10.831; validation: 2.239; test: 2.197.
 - Các file `data/splits/*.csv` được sinh tự động từ cột `split`, không được sửa
   riêng lẻ.
 - Schema dùng cho ML/DL: `payload_id,input_text,label,source,category,group_id,notes`.
@@ -110,10 +122,8 @@ Chạy tất cả lệnh từ **thư mục gốc** của dự án.
   `benign_special_char`, đối chiếu tài liệu gốc CSIC 2010 để xác nhận cách diễn
   giải nhãn `normal`, và bổ sung quy trình tái tạo end-to-end từ dữ liệu nguồn thô.
 
-**Mới có khung (hoàn thiện trong Tuần 2–6)**
+**Mới có khung (hoàn thiện trong Tuần 4–6)**
 
-- `classical_ml/train.py`
-- `deep_learning/train.py`, `deep_learning/explainability/run_shap.py`
 - `lab_verification/scripts/*`
 - `dashboard/app.py`
 - `notebooks/plot_results_template.py`: vẽ 4 biểu đồ so sánh; hiện dùng mock data,

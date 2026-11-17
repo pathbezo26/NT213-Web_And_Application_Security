@@ -15,14 +15,14 @@ Nguyen tac bat buoc:
     - Seed co dinh (mac dinh 42), ghi lai cau hinh trong ten checkpoint/log.
 
 Dung (1 cau hinh):
-    python deep_learning/train.py --input dataset/processed/dataset_all.csv
+    python deep_learning/train.py --input data/processed/dataset_all.csv
 
 Dung (tune luoi nhieu cau hinh, tu chon cau hinh tot nhat theo F1 tren val):
-    python deep_learning/train.py --input dataset/processed/dataset_all.csv \
+    python deep_learning/train.py --input data/processed/dataset_all.csv \
         --max-len-grid 50,100,200 --emb-dim-grid 16,32,64 --epochs 20
 
 Dung (kiem tra cheo nguon — loai han 1 nguon khoi train/val, do rieng tren nguon do):
-    python deep_learning/train.py --input dataset/processed/dataset_all.csv \
+    python deep_learning/train.py --input data/processed/dataset_all.csv \
         --holdout-source "command_exec|command-execution-unix" --exp exp3_dl_holdout_patt
     -> Neu model chi "thuoc khuon" Commix, ty le phat hien tren nguon bi loai se thap.
 """
@@ -141,7 +141,7 @@ def main():
     df["label"] = df["label"].astype(int)
     for col in ("split", "payload_id"):
         if col not in df.columns:
-            raise SystemExit(f"Thieu cot '{col}' - chay scripts/split-v5.py truoc.")
+            raise SystemExit(f"Thieu cot '{col}' - chay scripts/split.py truoc.")
 
     holdout_df = None
     if args.holdout_source:
