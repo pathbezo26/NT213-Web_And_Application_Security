@@ -1,0 +1,47 @@
+# Lab cach ly HOAN TOAN cho cac thu nghiem ne tranh / Exp.6 (Tuan 5).
+# Khac docker-compose.yml: mang 'labnet' dat internal: true (khong ra internet) va
+# KHONG map cong ra host. Script sinh traffic chay trong container 'runner' NAM TRONG labnet,
+# nen van goi duoc dvwa/bwapp qua ten dich vu (http://dvwa, http://bwapp) du khong mo cong.
+#
+# Dung:
+#   docker compose -f lab/docker-compose.internal.yml up -d db dvwa bwapp
+#   # chay script ben trong mang lab:
+#   docker compose -f lab/docker-compose.internal.yml run --rm runner \
+#       python lab_verification/scripts/run_evasion_lab.py --base http://dvwa
+services:
+  dvwa:
+    image: ghcr.io/digininja/dvwa:068d974
+    environment: [DB_SERVER=db]
+    env_file: [.env]
+    depends_on: [db]
+    networks: [labnet]            # KHONG co 'ports:' -> khong lo ra host
+    restart: unless-stopped
+  db:
+    image: mariadb:10.11
+    env_file: [.env]
+    environment:
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD}
+      - MYSQL_DATABASE=${MYSQL_DATABASE}
+      - MYSQL_USER=${MYSQL_USER}
+      - MYSQL_PASSWORD=${MYSQL_PASSWORD}
+    volumes: [dvwa_db:/var/lib/mysql]
+    networks: [labnet]
+    restart: unless-stopped
+  bwapp:
+    image: raesene/bwapp
+    networks: [labnet]
+    restart: unless-stopped
+  runner:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes: ["..:/app"]          # gan ca repo vao de chay script
+    networks: [labnet]
+    depends_on: [dvwa, bwapp]
+    command: ["sleep", "infinity"]
+    environment: [PIP_DISABLE_PIP_VERSION_CHECK=1]
+    # Lan dau: docker compose ... exec runner pip install requests pandas
+networks:
+  labnet:
+    internal: true                # cat lab khoi internet
+volumes:
+  dvwa_db:
