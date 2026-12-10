@@ -1,15 +1,4 @@
-"""Chay model ML da train (.pkl) tren mot file CSV bat ky (Tuan 4: tap FPR, tap Exp.5).
-
-KHONG train lai, chi nap model va du doan. Ghi ket qua theo schema chung:
-    payload_id, model, prediction, confidence, true_label, exp     (confidence = P(doc hai))
-
-Dung:
-    python classical_ml/predict.py --model classical_ml/models/exp3_ml_svm.pkl \
-        --input data/fpr/benign_hard.csv --exp exp4_fpr
-    # Chay tren dong val cua dataset chinh (chi lay split=val):
-    python classical_ml/predict.py --model classical_ml/models/exp3_ml_svm.pkl \
-        --input data/processed/dataset_all.csv --split val --exp exp4_fpr_val
-"""
+"""Chay model ML da train (.pkl) tren mot file CSV bat ky (Tuan 4: tap FPR, tap Exp.5)."""
 import argparse
 import sys
 from pathlib import Path
@@ -18,8 +7,7 @@ import joblib
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))  # de joblib tim thay features.Handcrafted khi nap pipeline
-
+sys.path.insert(0, str(HERE))
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -28,11 +16,13 @@ def main():
     ap.add_argument("--split", default=None, help="Chi lay dong co split nay (vd val). Mac dinh: tat ca")
     ap.add_argument("--exp", required=True, help="Ten thi nghiem, vd exp4_fpr")
     ap.add_argument("--output", default=None, help="Mac dinh: classical_ml/results/<exp>_<ten model>.csv")
+    ap.add_argument("--unlock-test", action="store_true",
+                    help="Cho phep chay tren split=test (buoi mo tap test, chi lam MOT LAN).")
     args = ap.parse_args()
 
     bundle = joblib.load(args.model)
     pipe = bundle["pipeline"]
-    name = Path(args.model).stem.split("_")[-1]  # exp3_ml_svm -> svm
+    name = Path(args.model).stem.split("_")[-1]
     print(f"Nap model: {args.model} | tham so: {bundle.get('params')} | "
           f"dac trung thu cong: {bundle.get('handcrafted', True)}")
 
@@ -41,8 +31,10 @@ def main():
         if col not in df.columns:
             raise SystemExit(f"Thieu cot '{col}'. Tap moi phai chay qua scripts/check_new_set.py truoc.")
     if args.split:
+        if args.split == "test" and not args.unlock_test:
+            raise SystemExit("Tap test dang KHOA. Chi mo mot lan: them --unlock-test.")
         if args.split == "test":
-            raise SystemExit("Tap test van khoa o Tuan 4 — chi dung o buoi so sanh cuoi.")
+            print(">>> MO TAP TEST (mot lan). Khong tinh chinh mo hinh sau buoc nay. <<<")
         df = df[df["split"] == args.split].reset_index(drop=True)
     print(f"So dong du doan: {len(df)}")
 
@@ -62,7 +54,6 @@ def main():
         tp = int((out.loc[~neg, "prediction"] == 1).sum())
         print(f"Dong nhan 1: {int((~neg).sum())} | phat hien: {tp} = {tp / (~neg).sum():.1%}")
     print(f"Da ghi: {out_path}")
-
 
 if __name__ == "__main__":
     main()
