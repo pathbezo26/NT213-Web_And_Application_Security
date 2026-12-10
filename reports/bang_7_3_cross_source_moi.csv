@@ -1,0 +1,7 @@
+nguon_bo,model,val_F1,val_FPR,holdout_N,holdout_TP,holdout_recall
+patt,SVM,1.0,0/1426,315,50,0.1587
+patt,RF,1.0,0/1426,315,0,0.0
+patt,CNN-1D,1.0,0/1426,315,15,0.0476
+commix,SVM,0.9913,1/1426,4788,4788,1.0
+commix,RF,0.9038,0/1426,4788,1897,0.3962
+commix,CNN-1D,0.9636,0/1426,4788,1992,0.416

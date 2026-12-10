@@ -1,0 +1,3 @@
+bien_the,F1_val,FP_val,FPR_lanh_tinh_kho,nham_SQLi_XSS,phat_hien_PATT,phat_hien_Commix
+"CCBA (bản chính, mc2)",0.9951,1/1426,27.2%,48.0%,0.3%,23.5%
+"CCBA (độ nhạy, mc1)",0.9969,1/1426,59.4%,61.6%,0.3%,81.7%
