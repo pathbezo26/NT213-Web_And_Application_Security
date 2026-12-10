@@ -1,15 +1,4 @@
-"""Chay CNN-1D da train (checkpoint .pt) tren mot file CSV bat ky (Tuan 4: tap FPR, tap Exp.5).
-
-KHONG train lai. Vocab, max_len, emb_dim, n_filters lay tu checkpoint do train.py luu.
-Ghi ket qua theo schema chung:
-    payload_id, model, prediction, confidence, true_label, exp     (confidence = P(doc hai))
-
-Dung:
-    python deep_learning/predict.py --checkpoint deep_learning/best_cnn1d.pt \
-        --input data/fpr/benign_hard.csv --exp exp4_fpr
-    python deep_learning/predict.py --checkpoint deep_learning/best_cnn1d.pt \
-        --input data/processed/dataset_all.csv --split val --exp exp4_fpr_val
-"""
+"""Chay CNN-1D da train (checkpoint .pt) tren mot file CSV bat ky (Tuan 4: tap FPR, tap Exp.5)."""
 import argparse
 import sys
 from pathlib import Path
@@ -19,9 +8,8 @@ import torch
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from tokenizer import encode  # noqa: E402
-from model_cnn1d import CharCNN1D  # noqa: E402
-
+from tokenizer import encode
+from model_cnn1d import CharCNN1D
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -31,6 +19,8 @@ def main():
     ap.add_argument("--exp", required=True, help="Ten thi nghiem, vd exp4_fpr")
     ap.add_argument("--output", default=None, help="Mac dinh: deep_learning/results/<exp>_cnn1d.csv")
     ap.add_argument("--batch-size", type=int, default=512)
+    ap.add_argument("--unlock-test", action="store_true",
+                    help="Cho phep chay tren split=test (buoi mo tap test, chi lam MOT LAN).")
     args = ap.parse_args()
 
     ck = torch.load(args.checkpoint, map_location="cpu", weights_only=False)
@@ -45,8 +35,10 @@ def main():
         if col not in df.columns:
             raise SystemExit(f"Thieu cot '{col}'. Tap moi phai chay qua scripts/check_new_set.py truoc.")
     if args.split:
+        if args.split == "test" and not args.unlock_test:
+            raise SystemExit("Tap test dang KHOA. Chi mo mot lan: them --unlock-test.")
         if args.split == "test":
-            raise SystemExit("Tap test van khoa o Tuan 4 — chi dung o buoi so sanh cuoi.")
+            print(">>> MO TAP TEST (mot lan). Khong tinh chinh mo hinh sau buoc nay. <<<")
         df = df[df["split"] == args.split].reset_index(drop=True)
     print(f"So dong du doan: {len(df)}")
     unk = sum(c not in vocab for p in df["payload"] for c in p[:max_len])
@@ -75,7 +67,6 @@ def main():
         tp = int((out.loc[~neg, "prediction"] == 1).sum())
         print(f"Dong nhan 1: {int((~neg).sum())} | phat hien: {tp} = {tp / (~neg).sum():.1%}")
     print(f"Da ghi: {out_path}")
-
 
 if __name__ == "__main__":
     main()

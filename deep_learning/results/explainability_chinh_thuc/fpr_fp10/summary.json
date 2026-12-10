@@ -1,0 +1,13 @@
+{
+  "checkpoint": "deep_learning/best_cnn1d.pt",
+  "input": "reports/fp_mau_cnn1d_input.csv",
+  "split": null,
+  "method": "both",
+  "seed": 42,
+  "samples_explained": 10,
+  "group_counts": {
+    "false_positive": 10
+  },
+  "mean_per_sample_shap_lime_spearman": 0.822763,
+  "interpretation": "positive attribution increases P(malicious); negative attribution decreases it"
+}

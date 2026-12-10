@@ -1,31 +1,4 @@
-"""Train & tune CharCNN1D (model_cnn1d.py) tren dataset_all.csv.
-
-Dien noi dung con thieu trong khung train.py goc cua nhom (Tuan 3):
-    doc split -> build_vocab (tokenizer.py) -> DataLoader -> train CharCNN1D
-    -> luu checkpoint -> ghi results/*.csv dung schema chung (xem results/README.md)
-
-Cot confidence trong results/*.csv = P(doc hai) = xac suat model gan cho label=1, voi
-MOI dong (ke ca dong du doan 0). Dung truc tiep de ve ROC / tinh PR-AUC. (Ban truoc
-28/10/2026 ghi xac suat cua lop duoc du doan — file cu can doi: p = conf neu pred=1, 1-conf neu pred=0.)
-
-Nguyen tac bat buoc:
-    - vocab + max_len CHI xay tu tap train (khong ro ri).
-    - Cac cau hinh (max_len, embedding dim) duoc chon theo F1 tren tap VAL.
-    - KHONG dung tap test o day — tap test chi dung mot lan cuoi, o Tuan danh gia cuoi.
-    - Seed co dinh (mac dinh 42), ghi lai cau hinh trong ten checkpoint/log.
-
-Dung (1 cau hinh):
-    python deep_learning/train.py --input dataset/processed/dataset_all.csv
-
-Dung (tune luoi nhieu cau hinh, tu chon cau hinh tot nhat theo F1 tren val):
-    python deep_learning/train.py --input dataset/processed/dataset_all.csv \
-        --max-len-grid 50,100,200 --emb-dim-grid 16,32,64 --epochs 20
-
-Dung (kiem tra cheo nguon — loai han 1 nguon khoi train/val, do rieng tren nguon do):
-    python deep_learning/train.py --input dataset/processed/dataset_all.csv \
-        --holdout-source "command_exec|command-execution-unix" --exp exp3_dl_holdout_patt
-    -> Neu model chi "thuoc khuon" Commix, ty le phat hien tren nguon bi loai se thap.
-"""
+"""Train & tune CharCNN1D (model_cnn1d.py) tren dataset_all.csv."""
 import argparse
 import itertools
 import sys
@@ -40,27 +13,22 @@ from torch.utils.data import DataLoader, TensorDataset
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from tokenizer import build_vocab, encode  # noqa: E402
-from model_cnn1d import CharCNN1D  # noqa: E402
+from tokenizer import build_vocab, encode
+from model_cnn1d import CharCNN1D
 
 SEED = 42
-
 
 def set_seed(seed):
     torch.manual_seed(seed)
     np.random.seed(seed)
-
 
 def make_tensors(df, vocab, max_len):
     X = torch.tensor([encode(p, vocab, max_len) for p in df["payload"]], dtype=torch.long)
     y = torch.tensor(df["label"].to_numpy(), dtype=torch.long)
     return X, y
 
-
 def train_one_config(train_df, val_df, vocab, max_len, emb_dim, n_filters,
                       epochs, batch_size, lr, seed, device):
-    """Train 1 cau hinh (max_len, emb_dim); giu lai trong so cua epoch co F1-val tot nhat
-    (tranh overfit o epoch cuoi), tra ve model + F1 tot nhat."""
     set_seed(seed)
     X_train, y_train = make_tensors(train_df, vocab, max_len)
     X_val, y_val = make_tensors(val_df, vocab, max_len)
@@ -98,7 +66,6 @@ def train_one_config(train_df, val_df, vocab, max_len, emb_dim, n_filters,
     model.load_state_dict(best_state)
     return model, best_val_f1
 
-
 def evaluate(model, X, y, device):
     model.eval()
     with torch.no_grad():
@@ -112,7 +79,6 @@ def evaluate(model, X, y, device):
         "f1": f1_score(y_np, pred, zero_division=0),
     }
     return metrics, pred, probs
-
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -141,7 +107,7 @@ def main():
     df["label"] = df["label"].astype(int)
     for col in ("split", "payload_id"):
         if col not in df.columns:
-            raise SystemExit(f"Thieu cot '{col}' - chay scripts/split-v5.py truoc.")
+            raise SystemExit(f"Thieu cot '{col}' - chay scripts/split.py truoc.")
 
     holdout_df = None
     if args.holdout_source:
@@ -149,7 +115,7 @@ def main():
         if "family" in df.columns:
             text = text + " " + df["family"].astype(str)
         hmask = text.str.contains(args.holdout_source, case=False, regex=True)
-        # Chi lay phan holdout KHONG thuoc tap test (tap test van khoa, khong dung o day)
+
         holdout_df = df[hmask & (df["split"] != "test")].reset_index(drop=True)
         df = df[~hmask].reset_index(drop=True)
         print(f"Holdout nguon '{args.holdout_source}': {len(holdout_df)} dong (train+val cua nguon do, "
@@ -161,7 +127,6 @@ def main():
     val_df = df[df["split"] == "val"].reset_index(drop=True)
     print(f"train: {len(train_df)} dong | val: {len(val_df)} dong")
 
-    # ---- Vocab CHI xay tu train (khong ro ri) ----
     vocab = build_vocab(train_df["payload"])
     print(f"Vocab size (ke ca PAD/UNK): {len(vocab) + 2}")
 
@@ -182,7 +147,6 @@ def main():
     print(f"\n===== Cau hinh tot nhat: max_len={best_overall['max_len']}, "
           f"emb_dim={best_overall['emb_dim']} | val_F1={best_overall['val_f1']:.4f} =====")
 
-    # ---- Luu checkpoint cua cau hinh tot nhat ----
     torch.save({
         "state_dict": best_overall["model"].state_dict(),
         "vocab": vocab,
@@ -192,7 +156,6 @@ def main():
     }, args.checkpoint)
     print(f"Da luu checkpoint: {args.checkpoint}")
 
-    # ---- Danh gia lai cau hinh tot nhat tren VAL, ghi results/ dung schema chung ----
     X_val, y_val = make_tensors(val_df, vocab, best_overall["max_len"])
     metrics, pred, probs = evaluate(best_overall["model"], X_val, y_val, device)
     print("\nMetrics tren VAL (KHONG dung tap test o day):")
@@ -206,14 +169,13 @@ def main():
         "payload_id": val_df["payload_id"],
         "model": "cnn1d",
         "prediction": pred,
-        "confidence": probs[:, 1],  # P(doc hai) = P(label=1), KHONG phai xac suat lop du doan
+        "confidence": probs[:, 1],
         "true_label": val_df["label"],
         "exp": args.exp,
     })
     results.to_csv(out_path, index=False, encoding="utf-8")
     print(f"Da ghi ket qua (schema chung payload_id,model,prediction,confidence,true_label,exp; confidence = P(doc hai)): {out_path}")
 
-    # ---- Phan tich loi theo category tren VAL ----
     if "category" in val_df.columns:
         va = val_df.assign(pred=pred)
         va["dung"] = va["pred"] == va["label"]
@@ -226,7 +188,6 @@ def main():
             for _, r in wrong.head(30).iterrows():
                 print(f"  [{r['category']}] that={r['label']} doan={r['pred']} | {r['payload'][:90]!r}")
 
-    # ---- Do rieng tren nguon bi loai (holdout) ----
     if holdout_df is not None:
         X_h, y_h = make_tensors(holdout_df, vocab, best_overall["max_len"])
         _, pred_h, probs_h = evaluate(best_overall["model"], X_h, y_h, device)
@@ -239,7 +200,7 @@ def main():
         h_out = out_dir / f"{args.exp}_cnn1d_holdout.csv"
         pd.DataFrame({
             "payload_id": holdout_df["payload_id"], "model": "cnn1d", "prediction": pred_h,
-            "confidence": probs_h[:, 1],  # P(doc hai)
+            "confidence": probs_h[:, 1],
             "true_label": holdout_df["label"], "exp": f"{args.exp}_holdout",
         }).to_csv(h_out, index=False, encoding="utf-8")
         missed = holdout_df[(pred_h == 0) & (holdout_df["label"].to_numpy() == 1)]
@@ -248,7 +209,6 @@ def main():
             for p in missed["payload"].head(15):
                 print(f"  {p[:90]!r}")
         print(f"Da ghi: {h_out}")
-
 
 if __name__ == "__main__":
     main()
