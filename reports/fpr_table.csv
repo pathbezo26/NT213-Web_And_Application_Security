@@ -1,0 +1,5 @@
+model_exp,nhan_that,category,so_dong,so_bao_doc_hai,ty_le,ci95_thap,ci95_cao,chi_so
+rf (exp5),0,sqli,204,19,0.0931,0.0604,0.1409,FPR
+rf (exp5),0,xss,166,9,0.0542,0.0288,0.0998,FPR
+svm (exp5),0,sqli,204,51,0.25,0.1956,0.3137,FPR
+svm (exp5),0,xss,166,64,0.3855,0.3149,0.4614,FPR

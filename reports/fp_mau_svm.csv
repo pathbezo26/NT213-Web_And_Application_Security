@@ -1,0 +1,11 @@
+﻿payload_id,payload,category,context,nhom_ky_tu,confidence,model,nguyen_nhan,ghi_chu
+fpr_00032,P(A|B) = P(A∩B) / P(B),benign_hard,biểu thức,ong_dan |,0.999425,svm,,
+fpr_00014,result = (x >> 2) | (y << 4);,benign_hard,đoạn code,ong_dan |,0.998886,svm,,
+fpr_00042,| ✓ | ✗ | ✓ |,benign_hard,bảng markdown,ong_dan |,0.998591,svm,,
+fpr_00035,| --- | --- | --- |,benign_hard,bảng markdown,ong_dan |,0.998356,svm,,
+fpr_00015,try { save(); } catch (e) { log(e); },benign_hard,đoạn code,cham_phay ;,0.997418,svm,,
+fpr_00008,if (user != null && user.isAdmin()) { grant(); },benign_hard,đoạn code,cham_phay ;,0.993052,svm,,
+fpr_00028,(x>0)&&(y>0),benign_hard,biểu thức,va &,0.999884,svm,,
+fpr_00010,"printf(""%d; %d\n"", a, b);",benign_hard,đoạn code,xuong_dong (that hoac \n),0.997822,svm,,
+fpr_00006,console.log(`Hello ${name}`);,benign_hard,đoạn code,thay_the_lenh ($( hoac backtick),0.999882,svm,,
+fpr_00052,<br/>,benign_hard,HTML / XML,ngoac < > ( ) { },0.555195,svm,,

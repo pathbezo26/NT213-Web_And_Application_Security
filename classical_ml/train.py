@@ -1,28 +1,4 @@
-"""Train + tune ML co dien (SVM, RandomForest) tren dataset_all.csv (Tuan 3).
-
-Luong: doc cot split CO SAN -> dac trung (features.py: TF-IDF char n-gram + 5 dac trung
-thu cong) -> tune tung model tren tap VAL -> luu model .pkl vao models/ -> ghi du doan
-theo schema chung vao results/.
-
-Nguyen tac bat buoc (giong mang DL de so sanh duoc):
-  - KHONG chia lai (khong train_test_split): dung dung cot split do scripts/split.py tao,
-    de ML va DL do tren CUNG mot tap va khong ro ri theo khuon.
-  - Moi phep fit (TF-IDF, scaler, model) chi tren train. Chon tham so theo F1 tren val.
-    KHONG dung tap test o day.
-  - Seed co dinh (mac dinh 42).
-  - Cot confidence = P(doc hai) = xac suat model gan cho label 1, voi MOI dong.
-    SVM tuyen tinh khong co xac suat -> boc bang CalibratedClassifierCV (sigmoid, 3 fold
-    tren chinh tap train).
-
-Dung:
-    python classical_ml/train.py --input data/processed/dataset_all.csv
-    python classical_ml/train.py --input data/processed/dataset_all.csv --models svm
-    python classical_ml/train.py --input data/processed/dataset_all.csv \
-        --holdout-source "command_exec|command-execution-unix" --exp exp3_ml_holdout_patt
-    # Thi nghiem bo dac trung thu cong (nho doi --exp de khong ghi de):
-    python classical_ml/train.py --input data/processed/dataset_all.csv --no-handcrafted \
-        --holdout-source "commix" --exp exp3_ml_nohand_holdout_commix
-"""
+"""Train + tune ML co dien (SVM, RandomForest) tren dataset_all.csv (Tuan 3)."""
 import argparse
 import itertools
 import re
@@ -41,24 +17,20 @@ from sklearn.svm import LinearSVC
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from features import build_features  # noqa: E402
+from features import build_features
 
 SEED = 42
-BASELINE_RE = re.compile(r"[;|&$`(){}<>]")  # cung regex voi deep_learning/diagnose_val.py
-
+BASELINE_RE = re.compile(r"[;|&$`(){}<>]")
 
 def parse_list(text, cast):
     return [cast(x) for x in text.split(",") if x.strip()]
-
 
 def parse_ngram(text):
     a, b = text.split("-")
     return (int(a), int(b))
 
-
 def parse_depth(x):
     return None if x.strip().lower() == "none" else int(x)
-
 
 def make_model(name, params, seed, n_jobs):
     if name == "svm":
@@ -69,9 +41,7 @@ def make_model(name, params, seed, n_jobs):
                                       random_state=seed, n_jobs=n_jobs)
     raise ValueError(name)
 
-
 def grid_for(name, args):
-    """Danh sach cau hinh, xep tu don gian den phuc tap (hoa thi giu cau hinh don gian hon)."""
     ngrams = parse_list(args.ngram_grid, parse_ngram)
     if name == "svm":
         return [{"ngram": g, "C": c} for g, c in itertools.product(ngrams, parse_list(args.svm_c_grid, float))]
@@ -79,16 +49,13 @@ def grid_for(name, args):
             for g, n, d in itertools.product(ngrams, parse_list(args.rf_n_grid, int),
                                              parse_list(args.rf_depth_grid, parse_depth))]
 
-
 def metrics(y, pred):
     return {"accuracy": accuracy_score(y, pred), "precision": precision_score(y, pred, zero_division=0),
             "recall": recall_score(y, pred, zero_division=0), "f1": f1_score(y, pred, zero_division=0)}
 
-
 def results_frame(df, pred, p_mal, model_name, exp):
     return pd.DataFrame({"payload_id": df["payload_id"].values, "model": model_name, "prediction": pred,
                          "confidence": np.round(p_mal, 6), "true_label": df["label"].values, "exp": exp})
-
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -121,7 +88,7 @@ def main():
         if "family" in df.columns:
             text = text + " " + df["family"].astype(str)
         hmask = text.str.contains(args.holdout_source, case=False, regex=True)
-        holdout_df = df[hmask & (df["split"] != "test")].reset_index(drop=True)  # tap test van khoa
+        holdout_df = df[hmask & (df["split"] != "test")].reset_index(drop=True)
         df = df[~hmask].reset_index(drop=True)
         if holdout_df.empty:
             raise SystemExit("Regex --holdout-source khong khop dong nao — kiem tra gia tri cot source.")
@@ -157,7 +124,7 @@ def main():
             print(f"  {shown} | val F1={m['f1']:.4f} P={m['precision']:.4f} R={m['recall']:.4f} "
                   f"| {time.time() - t0:.0f}s")
             tune_log.append({"model": name, "handcrafted": use_hand, **shown, **{f"val_{k}": round(v, 4) for k, v in m.items()}})
-            if best is None or m["f1"] > best["f1"]:  # hoa -> giu cau hinh don gian hon (xep truoc)
+            if best is None or m["f1"] > best["f1"]:
                 best = {"f1": m["f1"], "params": shown, "pipe": pipe, "p_val": p_val}
 
         print(f"-> Cau hinh tot nhat {name}: {best['params']} | val F1={best['f1']:.4f}")
@@ -199,7 +166,6 @@ def main():
     log_path = out_dir / f"{args.exp}_tune_log.csv"
     pd.DataFrame(tune_log).to_csv(log_path, index=False, encoding="utf-8")
     print(f"\nDa ghi bang tune: {log_path}")
-
 
 if __name__ == "__main__":
     main()

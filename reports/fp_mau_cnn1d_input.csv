@@ -1,0 +1,11 @@
+payload_id,payload,label,category,context,source,payload_raw,co_dau_noi
+fpr_00005,x = a || b && c;,0,benign_hard,đoạn code,,x = a || b && c;,1
+fpr_00010,"printf(""%d; %d\n"", a, b);",0,benign_hard,đoạn code,,"printf(""%d; %d\n"", a, b);",1
+fpr_00015,try { save(); } catch (e) { log(e); },0,benign_hard,đoạn code,,try { save(); } catch (e) { log(e); },1
+fpr_00018,x = $((1+2)),0,benign_hard,biểu thức,,x = $((1+2)),1
+fpr_00026,n! = n × (n-1)!,0,benign_hard,biểu thức,,n! = n × (n-1)!,0
+fpr_00028,(x>0)&&(y>0),0,benign_hard,biểu thức,,(x>0)&&(y>0),1
+fpr_00035,| --- | --- | --- |,0,benign_hard,bảng markdown,,| --- | --- | --- |,1
+fpr_00042,| ✓ | ✗ | ✓ |,0,benign_hard,bảng markdown,,| ✓ | ✗ | ✓ |,1
+fpr_00129,"{""cost"": ""$5""}",0,benign_hard,JSON,,"{""cost"": ""$5""}",0
+fpr_00166,C:\Windows\System32\drivers\etc\hosts,0,benign_hard,đường dẫn Windows,,C:\Windows\System32\drivers\etc\hosts,0

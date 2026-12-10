@@ -1,0 +1,13 @@
+model_exp,nhan_that,category,so_dong,so_bao_doc_hai,ty_le,ci95_thap,ci95_cao,chi_so
+cnn1d (exp4_val),0,benign_csic,912,0,0.0,0.0,0.0042,FPR
+cnn1d (exp4_val),0,benign_normal,412,0,0.0,0.0,0.0092,FPR
+cnn1d (exp4_val),0,benign_special_char,102,0,0.0,0.0,0.0363,FPR
+cnn1d (exp4_val),1,cmdi,813,813,1.0,0.9953,1.0,ty_le_phat_hien
+rf (exp4_val),0,benign_csic,912,0,0.0,0.0,0.0042,FPR
+rf (exp4_val),0,benign_normal,412,0,0.0,0.0,0.0092,FPR
+rf (exp4_val),0,benign_special_char,102,0,0.0,0.0,0.0363,FPR
+rf (exp4_val),1,cmdi,813,806,0.9914,0.9823,0.9958,ty_le_phat_hien
+svm (exp4_val),0,benign_csic,912,0,0.0,0.0,0.0042,FPR
+svm (exp4_val),0,benign_normal,412,0,0.0,0.0,0.0092,FPR
+svm (exp4_val),0,benign_special_char,102,0,0.0,0.0,0.0363,FPR
+svm (exp4_val),1,cmdi,813,813,1.0,0.9953,1.0,ty_le_phat_hien

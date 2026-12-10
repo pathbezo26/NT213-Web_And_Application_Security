@@ -1,0 +1,73 @@
+model_exp,nhan_that,context,so_dong,so_bao_doc_hai,ty_le,ci95_thap,ci95_cao,chi_so
+cnn1d (exp4_fpr),0,HTML / XML,16,3,0.1875,0.0659,0.4301,FPR
+cnn1d (exp4_fpr),0,JSON,16,10,0.625,0.3864,0.8152,FPR
+cnn1d (exp4_fpr),0,biểu thức,16,11,0.6875,0.444,0.8584,FPR
+cnn1d (exp4_fpr),0,bảng markdown,16,16,1.0,0.8064,1.0,FPR
+cnn1d (exp4_fpr),0,câu chứa tên lệnh như từ thường,16,1,0.0625,0.0111,0.2833,FPR
+cnn1d (exp4_fpr),0,câu tiếng Anh,16,5,0.3125,0.1416,0.556,FPR
+cnn1d (exp4_fpr),0,câu văn tiếng Việt,16,1,0.0625,0.0111,0.2833,FPR
+cnn1d (exp4_fpr),0,danh sách email,16,0,0.0,0.0,0.1936,FPR
+cnn1d (exp4_fpr),0,form data,16,0,0.0,0.0,0.1936,FPR
+cnn1d (exp4_fpr),0,giá tiền,16,1,0.0625,0.0111,0.2833,FPR
+cnn1d (exp4_fpr),0,json_flags,25,9,0.36,0.2025,0.5548,FPR
+cnn1d (exp4_fpr),0,logic_expression,25,14,0.56,0.3707,0.7333,FPR
+cnn1d (exp4_fpr),0,search_query,25,17,0.68,0.4841,0.828,FPR
+cnn1d (exp4_fpr),0,tên file,15,0,0.0,0.0,0.2039,FPR
+cnn1d (exp4_fpr),0,url_params,25,0,0.0,0.0,0.1332,FPR
+cnn1d (exp4_fpr),0,văn bản nhiều dòng,16,3,0.1875,0.0659,0.4301,FPR
+cnn1d (exp4_fpr),0,đoạn code,16,15,0.9375,0.7167,0.9889,FPR
+cnn1d (exp4_fpr),0,đường dẫn Windows,16,3,0.1875,0.0659,0.4301,FPR
+rf (exp4_fpr),0,HTML / XML,16,0,0.0,0.0,0.1936,FPR
+rf (exp4_fpr),0,JSON,16,1,0.0625,0.0111,0.2833,FPR
+rf (exp4_fpr),0,biểu thức,16,7,0.4375,0.231,0.6682,FPR
+rf (exp4_fpr),0,bảng markdown,16,4,0.25,0.1018,0.495,FPR
+rf (exp4_fpr),0,câu chứa tên lệnh như từ thường,16,0,0.0,0.0,0.1936,FPR
+rf (exp4_fpr),0,câu tiếng Anh,16,0,0.0,0.0,0.1936,FPR
+rf (exp4_fpr),0,câu văn tiếng Việt,16,0,0.0,0.0,0.1936,FPR
+rf (exp4_fpr),0,danh sách email,16,1,0.0625,0.0111,0.2833,FPR
+rf (exp4_fpr),0,form data,16,0,0.0,0.0,0.1936,FPR
+rf (exp4_fpr),0,giá tiền,16,0,0.0,0.0,0.1936,FPR
+rf (exp4_fpr),0,json_flags,25,0,0.0,0.0,0.1332,FPR
+rf (exp4_fpr),0,logic_expression,25,0,0.0,0.0,0.1332,FPR
+rf (exp4_fpr),0,search_query,25,0,0.0,0.0,0.1332,FPR
+rf (exp4_fpr),0,tên file,15,1,0.0667,0.0119,0.2982,FPR
+rf (exp4_fpr),0,url_params,25,0,0.0,0.0,0.1332,FPR
+rf (exp4_fpr),0,văn bản nhiều dòng,16,0,0.0,0.0,0.1936,FPR
+rf (exp4_fpr),0,đoạn code,16,4,0.25,0.1018,0.495,FPR
+rf (exp4_fpr),0,đường dẫn Windows,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr),0,HTML / XML,16,7,0.4375,0.231,0.6682,FPR
+svm (exp4_fpr),0,JSON,16,4,0.25,0.1018,0.495,FPR
+svm (exp4_fpr),0,biểu thức,16,9,0.5625,0.3318,0.769,FPR
+svm (exp4_fpr),0,bảng markdown,16,14,0.875,0.6398,0.965,FPR
+svm (exp4_fpr),0,câu chứa tên lệnh như từ thường,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr),0,câu tiếng Anh,16,3,0.1875,0.0659,0.4301,FPR
+svm (exp4_fpr),0,câu văn tiếng Việt,16,1,0.0625,0.0111,0.2833,FPR
+svm (exp4_fpr),0,danh sách email,16,1,0.0625,0.0111,0.2833,FPR
+svm (exp4_fpr),0,form data,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr),0,giá tiền,16,4,0.25,0.1018,0.495,FPR
+svm (exp4_fpr),0,json_flags,25,1,0.04,0.0071,0.1954,FPR
+svm (exp4_fpr),0,logic_expression,25,8,0.32,0.172,0.5159,FPR
+svm (exp4_fpr),0,search_query,25,3,0.12,0.0417,0.2996,FPR
+svm (exp4_fpr),0,tên file,15,1,0.0667,0.0119,0.2982,FPR
+svm (exp4_fpr),0,url_params,25,0,0.0,0.0,0.1332,FPR
+svm (exp4_fpr),0,văn bản nhiều dòng,16,2,0.125,0.035,0.3602,FPR
+svm (exp4_fpr),0,đoạn code,16,14,0.875,0.6398,0.965,FPR
+svm (exp4_fpr),0,đường dẫn Windows,16,4,0.25,0.1018,0.495,FPR
+svm (exp4_fpr_nohand),0,HTML / XML,16,1,0.0625,0.0111,0.2833,FPR
+svm (exp4_fpr_nohand),0,JSON,16,1,0.0625,0.0111,0.2833,FPR
+svm (exp4_fpr_nohand),0,biểu thức,16,6,0.375,0.1848,0.6136,FPR
+svm (exp4_fpr_nohand),0,bảng markdown,16,9,0.5625,0.3318,0.769,FPR
+svm (exp4_fpr_nohand),0,câu chứa tên lệnh như từ thường,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr_nohand),0,câu tiếng Anh,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr_nohand),0,câu văn tiếng Việt,16,1,0.0625,0.0111,0.2833,FPR
+svm (exp4_fpr_nohand),0,danh sách email,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr_nohand),0,form data,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr_nohand),0,giá tiền,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr_nohand),0,json_flags,25,0,0.0,0.0,0.1332,FPR
+svm (exp4_fpr_nohand),0,logic_expression,25,0,0.0,0.0,0.1332,FPR
+svm (exp4_fpr_nohand),0,search_query,25,0,0.0,0.0,0.1332,FPR
+svm (exp4_fpr_nohand),0,tên file,15,0,0.0,0.0,0.2039,FPR
+svm (exp4_fpr_nohand),0,url_params,25,0,0.0,0.0,0.1332,FPR
+svm (exp4_fpr_nohand),0,văn bản nhiều dòng,16,0,0.0,0.0,0.1936,FPR
+svm (exp4_fpr_nohand),0,đoạn code,16,12,0.75,0.505,0.8982,FPR
+svm (exp4_fpr_nohand),0,đường dẫn Windows,16,1,0.0625,0.0111,0.2833,FPR

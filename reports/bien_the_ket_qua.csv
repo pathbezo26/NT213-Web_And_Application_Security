@@ -1,0 +1,58 @@
+﻿payload_id,mau,thay_doi,payload,p_svm,p_cnn1d,ket_luan
+bt01_0,01,(goc),| --- | --- | --- |,0.998356,0.999971,
+bt01_1,01,"doi | thanh ,",", --- , --- , --- ,",0.447072,0.066479,"svm:LAT, cnn1d:LAT"
+bt01_2,01,bo | o 2 dau,--- | --- | ---,0.992887,0.999751,
+bt01_3,01,doi --- thanh chu,| ab | cd | ef |,0.957844,0.999772,
+bt02_0,02,(goc),| ✓ | ✗ | ✓ |,0.998591,0.999958,
+bt02_1,02,"doi | thanh ,",", ✓ , ✗ , ✓ ,",0.324567,0.009548,"svm:LAT, cnn1d:LAT"
+bt02_2,02,doi ✓✗ thanh chu,| x | o | x |,0.96614,0.999808,
+bt03_0,03,(goc),x = a || b && c;,0.985306,0.99994,
+bt03_1,03,bo ; cuoi,x = a || b && c,0.955997,0.999764,
+bt03_2,03,|| && thanh or and,x = a or b and c;,0.386076,0.494074,"svm:LAT, cnn1d:LAT"
+bt03_3,03,chi bo &&,x = a || b c;,0.925839,0.999947,
+bt04_0,04,(goc),try { save(); } catch (e) { log(e); },0.997418,0.999806,
+bt04_1,04,"doi ; thanh ,","try { save(), } catch (e) { log(e), }",0.146435,0.898023,svm:LAT
+bt04_2,04,bo ngoac nhon,try save(); catch (e) log(e);,0.99589,0.999968,
+bt05_0,05,(goc),n! = n × (n-1)!,0.310656,0.99571,
+bt05_1,05,doi × thanh *,n! = n * (n-1)!,0.341425,0.998343,
+bt05_2,05,bo ngoac,n! = n × n-1!,0.087184,0.109489,cnn1d:LAT
+bt05_3,05,bo !,n = n × (n-1),0.196594,0.999205,
+bt06_0,06,(goc),(x>0)&&(y>0),0.999884,0.999686,
+bt06_1,06,&& thanh and,(x>0)and(y>0),0.57366,0.709159,svm:GIAM
+bt06_2,06,bo ngoac,x>0&&y>0,0.981397,0.874269,
+bt06_3,06,them dau cach,(x > 0) && (y > 0),0.999354,0.999658,
+bt07_0,07,(goc),"printf(""%d; %d\n"", a, b);",0.997822,0.999979,
+bt07_1,07,bo \n chu,"printf(""%d; %d"", a, b);",0.996609,0.999948,
+bt07_2,07,"doi ; trong chuoi thanh ,","printf(""%d, %d\n"", a, b);",0.99454,0.99985,
+bt07_3,07,bo ; cuoi,"printf(""%d; %d\n"", a, b)",0.99392,0.999881,
+bt07_4,07,bo ca ; va \n (doi nhieu thu),"printf(""%d, %d"", a, b)",0.167535,0.986017,svm:LAT
+bt08_0,08,(goc),x = $((1+2)),0.974911,0.999999,
+bt08_1,08,$(( thanh ((,x = ((1+2)),0.53578,0.999997,svm:GIAM
+bt08_2,08,bo $ va 1 cap ngoac,x = (1+2),0.313567,0.99676,svm:LAT
+bt09_0,09,(goc),"{""cost"": ""$5""}",0.387194,0.980028,
+bt09_1,09,bo $,"{""cost"": ""5""}",0.287676,0.982815,
+bt09_2,09,bo ngoac va nhay,cost: $5,0.037699,0.025538,cnn1d:LAT
+bt10_0,10,(goc),C:\Windows\System32\drivers\etc\hosts,0.017222,0.908322,
+bt10_1,10,etc\hosts thanh data\file,C:\Windows\System32\drivers\data\file,0.008992,0.715659,
+bt10_2,10,duong dan khac,C:\Data\report.txt,0.012977,0.024394,cnn1d:LAT
+bt10_3,10,\ thanh /,C:/Windows/System32/drivers/etc/hosts,0.002458,0.07737,cnn1d:LAT
+bt11_0,11,(goc),P(A|B) = P(A∩B) / P(B),0.999425,0.999885,
+bt11_1,11,"doi | thanh ,","P(A,B) = P(A∩B) / P(B)",0.580419,0.986693,svm:GIAM
+bt11_2,11,doi ∩ thanh n,P(A|B) = P(AnB) / P(B),0.999101,0.999869,
+bt12_0,12,(goc),result = (x >> 2) | (y << 4);,0.998886,0.999104,
+bt12_1,12,doi | thanh +,result = (x >> 2) + (y << 4);,0.998426,0.993828,
+bt12_2,12,bo ; cuoi,result = (x >> 2) | (y << 4),0.997145,0.992923,
+bt12_3,12,bo >> <<,result = (x / 4) | (y * 16);,0.989183,0.999524,
+bt12_4,12,doi | thanh + VA bo ; (doi 2 thu),result = (x >> 2) + (y << 4),0.387567,0.836926,svm:LAT
+bt13_0,13,(goc),if (user != null && user.isAdmin()) { grant(); },0.993052,0.998601,
+bt13_1,13,&& thanh and,if (user != null and user.isAdmin()) { grant(); },0.961765,0.991422,
+bt13_2,13,bo ;,if (user != null && user.isAdmin()) { grant() },0.983996,0.994136,
+bt13_3,13,&& thanh and VA bo ; (doi 2 thu),if (user != null and user.isAdmin()) { grant() },0.028523,0.864944,svm:LAT
+bt14_0,14,(goc),console.log(`Hello ${name}`);,0.999882,0.94017,
+bt14_1,14,backtick thanh nhay kep,"console.log(""Hello ${name}"");",0.933785,0.993785,
+bt14_2,14,bo ${name},console.log(`Hello name`);,0.999662,0.879432,
+bt14_3,14,bo ; cuoi,console.log(`Hello ${name}`),0.793709,0.238346,cnn1d:LAT
+bt14_4,14,backtick thanh nhay kep VA bo ; (doi 2 thu),"console.log(""Hello ${name}"")",0.030781,0.640682,svm:LAT
+bt15_0,15,(goc),<br/>,0.555195,0.040329,
+bt15_1,15,bo /,<br>,0.435116,0.006915,svm:LAT
+bt15_2,15,bo < >,br/,0.134908,0.038099,svm:LAT

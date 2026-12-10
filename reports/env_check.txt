@@ -1,15 +1,15 @@
-T05 env check - 2026-10-14 15:57
-OS: Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39
-Python: 3.12.3 (/home/tphat/t05-command-injection-detection/.venv/bin/python)
+T05 env check - 2026-12-07 16:54
+OS: Windows-11-10.0.26200-SP0
+Python: 3.15.2 (C:\Users\yusi\Desktop\UIT\KI_V_2026-2027\NT213\T05_tong_hop_2026-12-06\repo\.venv\Scripts\python.exe)
 [OK]    virtualenv: dang bat
 
-[OK]    scikit-learn 1.9.1: char n-gram TF-IDF + LinearSVC train + predict OK
-[OK]    numpy 2.5.4
-[OK]    pandas 3.0.6
+[THIEU] scikit-learn: No module named 'sklearn'
+[OK]    numpy 2.5.5
+[OK]    pandas 3.1.2
 [OK]    matplotlib 3.11.2
-[OK]    PyTorch 2.14.1+cpu (CPU): CNN-1D forward OK, output (4, 64)
+[OK]    PyTorch 2.15.0+cpu (CPU): CNN-1D forward OK, output (4, 64)
 
-[OK]    semgrep: 1.180.0
-[OK]    git: git version 2.43.0
-[OK]    docker: Docker version 29.2.1, build a5c7197
+[THIEU] semgrep: chua cai hoac khong co trong PATH
+[OK]    git: git version 2.56.1.windows.1
+[OK]    docker: Docker version 29.9.3, build 5457199
 [OK]    docker daemon: dang chay

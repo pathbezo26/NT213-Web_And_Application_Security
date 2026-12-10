@@ -24,7 +24,7 @@ Mỗi lần mở terminal mới chỉ cần chạy lại dòng `Activate.ps1`. �
 | `tokenizer.py` | Tách payload theo ký tự. Chạy riêng để xem ví dụ mã hoá. |
 | `model_cnn1d.py` | Kiến trúc CNN-1D. Chạy riêng để kiểm tra model dựng được. |
 | `train.py` | Train, tune, kiểm tra chéo nguồn, ghi kết quả |
-| `diagnose_val.py` | So model với baseline regex, đếm category trong từng tập (**chưa có trong repo**) |
+| `Diagnose_val.py` | So model với baseline regex, đếm category trong từng tập. |
 
 ## 3. Kiểm tra tokenizer và model
 
@@ -64,10 +64,10 @@ python deep_learning\train.py --input data\processed\dataset_all.csv `
 
 Đổi `--holdout-source` thành `"commix"` để chạy chiều ngược lại (bỏ Commix). **Luôn đặt `--checkpoint` sang file khác** khi chạy holdout, nếu không sẽ ghi đè checkpoint chính.
 
-**Chẩn đoán khi F1 cao bất thường** (cần `diagnose_val.py`, hiện chưa được commit):
+**Chẩn đoán khi F1 cao bất thường** (dùng `Diagnose_val.py`):
 
 ```powershell
-python deep_learning\diagnose_val.py --input data\processed\dataset_all.csv
+python deep_learning\Diagnose_val.py --input data\processed\dataset_all.csv
 ```
 
 ## 5. Tham số của `train.py`

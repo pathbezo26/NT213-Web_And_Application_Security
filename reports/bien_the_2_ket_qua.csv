@@ -1,0 +1,24 @@
+﻿payload_id,mau,thay_doi,payload,p_svm,p_cnn1d,ket_luan
+bu04_0,04,(goc),try { save(); } catch (e) { log(e); },0.997418,0.999806,
+bu04_1,04,bo (e) cua catch,try { save(); } catch { log(e); },0.991807,0.99971,
+bu04_2,04,bo het ngoac tron,try { save; } catch e { log e; },0.665008,0.922561,svm:GIAM
+bu05_0,05,(goc),n! = n × (n-1)!,0.310656,0.99571,
+bu05_1,05,chi giu (n-1),(n-1),0.53762,0.987584,
+bu05_2,05,ngoac quanh chu,n! = n × (abc)!,0.199732,0.965104,
+bu07_0,07,(goc),"printf(""%d; %d\n"", a, b);",0.997822,0.999979,
+bu07_1,07,printf thanh print,"print(""%d; %d\n"", a, b);",0.998617,0.999908,
+bu07_2,07,printf thanh print VA bo ; \n,"print(""%d, %d"", a, b)",0.2131,0.935785,svm:LAT
+bu07_3,07,bo %,"printf(""d; d\n"", a, b);",0.99454,0.99996,
+bu10_0,10,(goc),C:\Windows\System32\drivers\etc\hosts,0.017222,0.908322,
+bu10_1,10,ngan lai 2 cap,C:\Windows\System32,0.08542,0.853471,
+bu10_2,10,"giu 5 cap, doi ten thu muc",C:\aaa\bbb\ccc\ddd\eee,0.021833,0.777614,
+bu10_3,10,chi etc\hosts,etc\hosts,0.009245,0.529539,cnn1d:GIAM
+bu11_0,11,(goc),P(A|B) = P(A∩B) / P(B),0.999425,0.999885,
+bu11_1,11,bo ngoac tron,P A|B = P A∩B / P B,0.728208,0.906651,
+bu11_2,11,"bo ngoac VA doi | thanh ,","P A,B = P A∩B / P B",0.008252,0.019365,"svm:LAT, cnn1d:LAT"
+bu12_0,12,(goc),result = (x >> 2) | (y << 4);,0.998886,0.999104,
+bu12_1,12,bo ngoac tron,result = x >> 2 | y << 4;,0.972628,0.832692,
+bu12_2,12,bo ngoac VA doi | thanh + VA bo ;,result = x >> 2 + y << 4,0.052599,0.017015,"svm:LAT, cnn1d:LAT"
+bu13_0,13,(goc),if (user != null && user.isAdmin()) { grant(); },0.993052,0.998601,
+bu13_1,13,bo ngoac tron,if user != null && user.isAdmin { grant; },0.526684,0.565637,"svm:GIAM, cnn1d:GIAM"
+bu13_2,13,bo ngoac VA && thanh and VA bo ;,if user != null and user.isAdmin { grant },0.00036,0.005385,"svm:LAT, cnn1d:LAT"

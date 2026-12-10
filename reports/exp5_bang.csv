@@ -1,0 +1,13 @@
+model_exp,nhan_that,category,co_dau_noi,so_dong,so_bao_doc_hai,ty_le,ci95_thap,ci95_cao,chi_so
+cnn1d (exp5),0,sqli,0,147,72,0.4898,0.4103,0.5698,FPR
+cnn1d (exp5),0,sqli,1,55,47,0.8545,0.7384,0.9244,FPR
+cnn1d (exp5),0,xss,0,88,30,0.3409,0.2504,0.4447,FPR
+cnn1d (exp5),0,xss,1,77,45,0.5844,0.4729,0.6879,FPR
+rf (exp5),0,sqli,0,147,0,0.0,0.0,0.0255,FPR
+rf (exp5),0,sqli,1,55,19,0.3455,0.2336,0.4775,FPR
+rf (exp5),0,xss,0,88,0,0.0,0.0,0.0418,FPR
+rf (exp5),0,xss,1,77,9,0.1169,0.0627,0.2075,FPR
+svm (exp5),0,sqli,0,147,9,0.0612,0.0325,0.1123,FPR
+svm (exp5),0,sqli,1,55,41,0.7455,0.617,0.8419,FPR
+svm (exp5),0,xss,0,88,1,0.0114,0.002,0.0616,FPR
+svm (exp5),0,xss,1,77,63,0.8182,0.7176,0.8885,FPR
