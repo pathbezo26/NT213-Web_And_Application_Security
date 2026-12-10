@@ -2,14 +2,20 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-# du lieu goc va model KHONG day len GitHub
+
 data/raw/*
 !data/raw/**/.gitkeep
 classical_ml/models/*.pkl
 deep_learning/checkpoints/*
 *.pt
-# ket qua sinh ra khi chay
+
 semgrep/results/*.csv
 */results/*.csv
 lab/.env
 .venv-dl/
+
+scripts/fetch_exp5.py
+scripts/sample_fp.py
+scripts/compare_variants.py
+scripts/export_splits.py
+data/processed/train_test_split/split_and_check.py
