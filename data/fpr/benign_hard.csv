@@ -1,0 +1,360 @@
+payload_id,payload,label,category,context,source,payload_raw,co_dau_noi,domain,domain_family
+fpr_00001,if (a && b) { return x | y; },0,benign_hard,đoạn code,tu_soan,if (a && b) { return x | y; },1,out_domain,code
+fpr_00002,for (i = 0; i < n; i++) { sum += i; },0,benign_hard,đoạn code,tu_soan,for (i = 0; i < n; i++) { sum += i; },1,out_domain,code
+fpr_00003,while (!done && retries < 3) retry();,0,benign_hard,đoạn code,tu_soan,while (!done && retries < 3) retry();,1,out_domain,code
+fpr_00004,flags = READ | WRITE | EXEC;,0,benign_hard,đoạn code,tu_soan,flags = READ | WRITE | EXEC;,1,out_domain,code
+fpr_00005,x = a || b && c;,0,benign_hard,đoạn code,tu_soan,x = a || b && c;,1,out_domain,code
+fpr_00006,console.log(`Hello ${name}`);,0,benign_hard,đoạn code,tu_soan,console.log(`Hello ${name}`);,1,out_domain,code
+fpr_00007,"const total = items.reduce((s, i) => s + i.price, 0);",0,benign_hard,đoạn code,tu_soan,"const total = items.reduce((s, i) => s + i.price, 0);",1,out_domain,code
+fpr_00008,if (user != null && user.isAdmin()) { grant(); },0,benign_hard,đoạn code,tu_soan,if (user != null && user.isAdmin()) { grant(); },1,out_domain,code
+fpr_00009,mask = value & 0xFF;,0,benign_hard,đoạn code,tu_soan,mask = value & 0xFF;,1,out_domain,code
+fpr_00010,"printf(""%d; %d\n"", a, b);",0,benign_hard,đoạn code,tu_soan,"printf(""%d; %d\n"", a, b);",1,out_domain,code
+fpr_00011,"SELECT id, name FROM sinhvien WHERE lop = 'NT213';",0,benign_hard,đoạn code,tu_soan,"SELECT id, name FROM sinhvien WHERE lop = 'NT213';",1,out_domain,code
+fpr_00012,def f(x): return x if x > 0 else -x,0,benign_hard,đoạn code,tu_soan,def f(x): return x if x > 0 else -x,0,out_domain,code
+fpr_00013,let s = `Tong: ${a + b}`;,0,benign_hard,đoạn code,tu_soan,let s = `Tong: ${a + b}`;,1,out_domain,code
+fpr_00014,result = (x >> 2) | (y << 4);,0,benign_hard,đoạn code,tu_soan,result = (x >> 2) | (y << 4);,1,out_domain,code
+fpr_00015,try { save(); } catch (e) { log(e); },0,benign_hard,đoạn code,tu_soan,try { save(); } catch (e) { log(e); },1,out_domain,code
+fpr_00016,$price = $qty * $unit;,0,benign_hard,đoạn code,tu_soan,$price = $qty * $unit;,1,out_domain,code
+fpr_00017,price < 100 && qty > 2,0,benign_hard,biểu thức,tu_soan,price < 100 && qty > 2,1,out_domain,code
+fpr_00018,x = $((1+2)),0,benign_hard,biểu thức,tu_soan,x = $((1+2)),1,out_domain,code
+fpr_00019,(a + b) * c / d,0,benign_hard,biểu thức,tu_soan,(a + b) * c / d,0,out_domain,code
+fpr_00020,1 < x <= 10,0,benign_hard,biểu thức,tu_soan,1 < x <= 10,0,out_domain,code
+fpr_00021,f(x) = x^2 + 3x - 5,0,benign_hard,biểu thức,tu_soan,f(x) = x^2 + 3x - 5,0,out_domain,code
+fpr_00022,A ∧ B → C; ¬C,0,benign_hard,biểu thức,tu_soan,A ∧ B → C; ¬C,1,out_domain,code
+fpr_00023,p | q nghĩa là p hoặc q,0,benign_hard,biểu thức,tu_soan,p | q nghĩa là p hoặc q,1,out_domain,code
+fpr_00024,a & b = 0b0100,0,benign_hard,biểu thức,tu_soan,a & b = 0b0100,1,out_domain,code
+fpr_00025,score >= 8.5 || bonus == true,0,benign_hard,biểu thức,tu_soan,score >= 8.5 || bonus == true,1,out_domain,code
+fpr_00026,n! = n × (n-1)!,0,benign_hard,biểu thức,tu_soan,n! = n × (n-1)!,0,out_domain,code
+fpr_00027,x ∈ {1; 2; 3},0,benign_hard,biểu thức,tu_soan,x ∈ {1; 2; 3},1,out_domain,code
+fpr_00028,(x>0)&&(y>0),0,benign_hard,biểu thức,tu_soan,(x>0)&&(y>0),1,out_domain,code
+fpr_00029,2^10 = 1024; 2^20 = 1048576,0,benign_hard,biểu thức,tu_soan,2^10 = 1024; 2^20 = 1048576,1,out_domain,code
+fpr_00030,y = |x - 3|,0,benign_hard,biểu thức,tu_soan,y = |x - 3|,1,out_domain,code
+fpr_00031,đk: a > 0; b ≠ 0,0,benign_hard,biểu thức,tu_soan,đk: a > 0; b ≠ 0,1,out_domain,code
+fpr_00032,P(A|B) = P(A∩B) / P(B),0,benign_hard,biểu thức,tu_soan,P(A|B) = P(A∩B) / P(B),1,out_domain,code
+fpr_00033,a | b | c,0,benign_hard,bảng markdown,tu_soan,a | b | c,1,out_domain,doc
+fpr_00034,| Tên | Tuổi | Lớp |,0,benign_hard,bảng markdown,tu_soan,| Tên | Tuổi | Lớp |,1,out_domain,doc
+fpr_00035,| --- | --- | --- |,0,benign_hard,bảng markdown,tu_soan,| --- | --- | --- |,1,out_domain,doc
+fpr_00036,| An | 20 | NT213 |,0,benign_hard,bảng markdown,tu_soan,| An | 20 | NT213 |,1,out_domain,doc
+fpr_00037,Mã SV | Họ tên | Điểm,0,benign_hard,bảng markdown,tu_soan,Mã SV | Họ tên | Điểm,1,out_domain,doc
+fpr_00038,| Ngày | Việc | Người làm |,0,benign_hard,bảng markdown,tu_soan,| Ngày | Việc | Người làm |,1,out_domain,doc
+fpr_00039,| 30/10 | viết báo cáo | Chi |,0,benign_hard,bảng markdown,tu_soan,| 30/10 | viết báo cáo | Chi |,1,out_domain,doc
+fpr_00040,| CPU | 4 nhân | 3.2 GHz |,0,benign_hard,bảng markdown,tu_soan,| CPU | 4 nhân | 3.2 GHz |,1,out_domain,doc
+fpr_00041,Model | Precision | Recall,0,benign_hard,bảng markdown,tu_soan,Model | Precision | Recall,1,out_domain,doc
+fpr_00042,| ✓ | ✗ | ✓ |,0,benign_hard,bảng markdown,tu_soan,| ✓ | ✗ | ✓ |,1,out_domain,doc
+fpr_00043,| Sáng | Chiều | Tối |,0,benign_hard,bảng markdown,tu_soan,| Sáng | Chiều | Tối |,1,out_domain,doc
+fpr_00044,Thứ 2 | Thứ 3 | Thứ 4,0,benign_hard,bảng markdown,tu_soan,Thứ 2 | Thứ 3 | Thứ 4,1,out_domain,doc
+fpr_00045,| key | value |,0,benign_hard,bảng markdown,tu_soan,| key | value |,1,out_domain,doc
+fpr_00046,| 1 | 2 | 3 | 4 |,0,benign_hard,bảng markdown,tu_soan,| 1 | 2 | 3 | 4 |,1,out_domain,doc
+fpr_00047,Tháng | Doanh thu | Chi phí,0,benign_hard,bảng markdown,tu_soan,Tháng | Doanh thu | Chi phí,1,out_domain,doc
+fpr_00048,| Hà Nội | 35°C | nắng |,0,benign_hard,bảng markdown,tu_soan,| Hà Nội | 35°C | nắng |,1,out_domain,doc
+fpr_00049,<b>Xin chào</b> & tạm biệt,0,benign_hard,HTML / XML,tu_soan,<b>Xin chào</b> & tạm biệt,1,out_domain,doc
+fpr_00050,<p>Giá: 50.000đ</p>,0,benign_hard,HTML / XML,tu_soan,<p>Giá: 50.000đ</p>,0,out_domain,doc
+fpr_00051,Tom &amp; Jerry,0,benign_hard,HTML / XML,tu_soan,Tom &amp; Jerry,1,out_domain,doc
+fpr_00052,<br/>,0,benign_hard,HTML / XML,tu_soan,<br/>,0,out_domain,doc
+fpr_00053,<i>ghi chú</i>,0,benign_hard,HTML / XML,tu_soan,<i>ghi chú</i>,0,out_domain,doc
+fpr_00054,&lt;tag&gt; là cách viết thẻ trong HTML,0,benign_hard,HTML / XML,tu_soan,&lt;tag&gt; là cách viết thẻ trong HTML,1,out_domain,doc
+fpr_00055,"<item id=""3"">Bút bi</item>",0,benign_hard,HTML / XML,tu_soan,"<item id=""3"">Bút bi</item>",0,out_domain,doc
+fpr_00056,"<a href=""/lien-he"">Liên hệ</a>",0,benign_hard,HTML / XML,tu_soan,"<a href=""/lien-he"">Liên hệ</a>",0,out_domain,doc
+fpr_00057,&copy; 2026 Công ty ABC,0,benign_hard,HTML / XML,tu_soan,&copy; 2026 Công ty ABC,1,out_domain,doc
+fpr_00058,<li>Mục 1</li><li>Mục 2</li>,0,benign_hard,HTML / XML,tu_soan,<li>Mục 1</li><li>Mục 2</li>,0,out_domain,doc
+fpr_00059,<note>Họp lúc 9h & 14h</note>,0,benign_hard,HTML / XML,tu_soan,<note>Họp lúc 9h & 14h</note>,1,out_domain,doc
+fpr_00060,AT&amp;T,0,benign_hard,HTML / XML,tu_soan,AT&amp;T,1,out_domain,doc
+fpr_00061,"<span class=""red"">Lỗi</span>",0,benign_hard,HTML / XML,tu_soan,"<span class=""red"">Lỗi</span>",0,out_domain,doc
+fpr_00062,"<user name=""an"" role=""sv""/>",0,benign_hard,HTML / XML,tu_soan,"<user name=""an"" role=""sv""/>",0,out_domain,doc
+fpr_00063,&nbsp;&nbsp;thụt đầu dòng,0,benign_hard,HTML / XML,tu_soan,&nbsp;&nbsp;thụt đầu dòng,1,out_domain,doc
+fpr_00064,<h1>Báo cáo tuần 4</h1>,0,benign_hard,HTML / XML,tu_soan,<h1>Báo cáo tuần 4</h1>,0,out_domain,doc
+fpr_00065,name=An&age=20&city=HCM,0,benign_hard,form data,tu_soan,name=An&age=20&city=HCM,1,in_domain,web_param
+fpr_00066,q=laptop&sort=price&order=asc,0,benign_hard,form data,tu_soan,q=laptop&sort=price&order=asc,1,in_domain,web_param
+fpr_00067,user=chi&remember=true,0,benign_hard,form data,tu_soan,user=chi&remember=true,1,in_domain,web_param
+fpr_00068,page=3&size=20,0,benign_hard,form data,tu_soan,page=3&size=20,1,in_domain,web_param
+fpr_00069,from=2026-10-01&to=2026-10-31,0,benign_hard,form data,tu_soan,from=2026-10-01&to=2026-10-31,1,in_domain,web_param
+fpr_00070,lang=vi&theme=dark,0,benign_hard,form data,tu_soan,lang=vi&theme=dark,1,in_domain,web_param
+fpr_00071,product_id=1024&qty=2&coupon=SALE10,0,benign_hard,form data,tu_soan,product_id=1024&qty=2&coupon=SALE10,1,in_domain,web_param
+fpr_00072,email=an@uit.edu.vn&subscribe=1,0,benign_hard,form data,tu_soan,email=an@uit.edu.vn&subscribe=1,1,in_domain,web_param
+fpr_00073,lat=10.87&lng=106.80&zoom=15,0,benign_hard,form data,tu_soan,lat=10.87&lng=106.80&zoom=15,1,in_domain,web_param
+fpr_00074,category=sach&tag=lap-trinh&tag=python,0,benign_hard,form data,tu_soan,category=sach&tag=lap-trinh&tag=python,1,in_domain,web_param
+fpr_00075,first=Minh&last=Tran,0,benign_hard,form data,tu_soan,first=Minh&last=Tran,1,in_domain,web_param
+fpr_00076,step=2&total=5,0,benign_hard,form data,tu_soan,step=2&total=5,1,in_domain,web_param
+fpr_00077,utm_source=facebook&utm_medium=post,0,benign_hard,form data,tu_soan,utm_source=facebook&utm_medium=post,1,in_domain,web_param
+fpr_00078,color=red&size=M,0,benign_hard,form data,tu_soan,color=red&size=M,1,in_domain,web_param
+fpr_00079,redirect=/home&msg=ok,0,benign_hard,form data,tu_soan,redirect=/home&msg=ok,1,in_domain,web_param
+fpr_00080,mssv=22520001&hocky=1&nam=2026,0,benign_hard,form data,tu_soan,mssv=22520001&hocky=1&nam=2026,1,in_domain,web_param
+fpr_00081,"Địa chỉ:
+12 Lê Lợi
+Quận 1",0,benign_hard,văn bản nhiều dòng,tu_soan,"Địa chỉ:
+12 Lê Lợi
+Quận 1",1,out_domain,doc
+fpr_00082,"Dòng 1
+Dòng 2",0,benign_hard,văn bản nhiều dòng,tu_soan,"Dòng 1
+Dòng 2",1,out_domain,doc
+fpr_00083,"Kính gửi thầy,
+Em xin nộp báo cáo.
+Em cảm ơn ạ.",0,benign_hard,văn bản nhiều dòng,tu_soan,"Kính gửi thầy,
+Em xin nộp báo cáo.
+Em cảm ơn ạ.",1,out_domain,doc
+fpr_00084,"Danh sách:
+- trứng
+- sữa
+- bánh mì",0,benign_hard,văn bản nhiều dòng,tu_soan,"Danh sách:
+- trứng
+- sữa
+- bánh mì",1,out_domain,doc
+fpr_00085,Ghi chú: mang laptop\nmang sạc,0,benign_hard,văn bản nhiều dòng,tu_soan,Ghi chú: mang laptop\nmang sạc,1,out_domain,doc
+fpr_00086,Line one\nLine two,0,benign_hard,văn bản nhiều dòng,tu_soan,Line one\nLine two,1,out_domain,doc
+fpr_00087,"Họ tên: Nguyễn Văn A
+SĐT: 0901234567",0,benign_hard,văn bản nhiều dòng,tu_soan,"Họ tên: Nguyễn Văn A
+SĐT: 0901234567",1,out_domain,doc
+fpr_00088,"Bước 1: mở app
+Bước 2: đăng nhập",0,benign_hard,văn bản nhiều dòng,tu_soan,"Bước 1: mở app
+Bước 2: đăng nhập",1,out_domain,doc
+fpr_00089,"Roses are red
+Violets are blue",0,benign_hard,văn bản nhiều dòng,tu_soan,"Roses are red
+Violets are blue",1,out_domain,doc
+fpr_00090,"Tiêu đề
+
+Nội dung bài viết",0,benign_hard,văn bản nhiều dòng,tu_soan,"Tiêu đề
+
+Nội dung bài viết",1,out_domain,doc
+fpr_00091,"Q: Mấy giờ họp?
+A: 9h sáng",0,benign_hard,văn bản nhiều dòng,tu_soan,"Q: Mấy giờ họp?
+A: 9h sáng",1,out_domain,doc
+fpr_00092,"Thứ Hai
+Thứ Ba
+Thứ Tư",0,benign_hard,văn bản nhiều dòng,tu_soan,"Thứ Hai
+Thứ Ba
+Thứ Tư",1,out_domain,doc
+fpr_00093,"Dear team,\nSee you tomorrow.",0,benign_hard,văn bản nhiều dòng,tu_soan,"Dear team,\nSee you tomorrow.",1,out_domain,doc
+fpr_00094,"Tên món: phở
+Giá: 45k",0,benign_hard,văn bản nhiều dòng,tu_soan,"Tên món: phở
+Giá: 45k",1,out_domain,doc
+fpr_00095,Câu hỏi 1\nCâu hỏi 2\nCâu hỏi 3,0,benign_hard,văn bản nhiều dòng,tu_soan,Câu hỏi 1\nCâu hỏi 2\nCâu hỏi 3,1,out_domain,doc
+fpr_00096,"Hello,
+Thanks for the update!",0,benign_hard,văn bản nhiều dòng,tu_soan,"Hello,
+Thanks for the update!",1,out_domain,doc
+fpr_00097,Giá: $5 & $10; giảm 20%,0,benign_hard,giá tiền,tu_soan,Giá: $5 & $10; giảm 20%,1,in_domain,web_param
+fpr_00098,Combo $9.99,0,benign_hard,giá tiền,tu_soan,Combo $9.99,0,in_domain,web_param
+fpr_00099,Chỉ còn $19 cho 2 tháng,0,benign_hard,giá tiền,tu_soan,Chỉ còn $19 cho 2 tháng,0,in_domain,web_param
+fpr_00100,$1 = 25.400 VND,0,benign_hard,giá tiền,tu_soan,$1 = 25.400 VND,0,in_domain,web_param
+fpr_00101,Phí ship $3; miễn phí đơn trên $50,0,benign_hard,giá tiền,tu_soan,Phí ship $3; miễn phí đơn trên $50,1,in_domain,web_param
+fpr_00102,"Lương $1,200/tháng",0,benign_hard,giá tiền,tu_soan,"Lương $1,200/tháng",0,in_domain,web_param
+fpr_00103,Bán vé $15 người lớn & $8 trẻ em,0,benign_hard,giá tiền,tu_soan,Bán vé $15 người lớn & $8 trẻ em,1,in_domain,web_param
+fpr_00104,Tổng: $42.50,0,benign_hard,giá tiền,tu_soan,Tổng: $42.50,0,in_domain,web_param
+fpr_00105,US$ 300,0,benign_hard,giá tiền,tu_soan,US$ 300,0,in_domain,web_param
+fpr_00106,Price drops from $199 to $149,0,benign_hard,giá tiền,tu_soan,Price drops from $199 to $149,0,in_domain,web_param
+fpr_00107,Tip 10% | 15% | 20%,0,benign_hard,giá tiền,tu_soan,Tip 10% | 15% | 20%,1,in_domain,web_param
+fpr_00108,Coffee $3; bagel $2,0,benign_hard,giá tiền,tu_soan,Coffee $3; bagel $2,1,in_domain,web_param
+fpr_00109,"Giá gốc $30, nay $24",0,benign_hard,giá tiền,tu_soan,"Giá gốc $30, nay $24",0,in_domain,web_param
+fpr_00110,$$$ - đắt,0,benign_hard,giá tiền,tu_soan,$$$ - đắt,0,in_domain,web_param
+fpr_00111,Mua 1 tặng 1 (trị giá $12),0,benign_hard,giá tiền,tu_soan,Mua 1 tặng 1 (trị giá $12),0,in_domain,web_param
+fpr_00112,"Deposit: $500 & monthly: $1,000",0,benign_hard,giá tiền,tu_soan,"Deposit: $500 & monthly: $1,000",1,in_domain,web_param
+fpr_00113,an@gmail.com; binh@gmail.com,0,benign_hard,danh sách email,tu_soan,an@gmail.com; binh@gmail.com,1,in_domain,web_param
+fpr_00114,team@uit.edu.vn; gv@uit.edu.vn,0,benign_hard,danh sách email,tu_soan,team@uit.edu.vn; gv@uit.edu.vn,1,in_domain,web_param
+fpr_00115,hr@company.vn;sales@company.vn,0,benign_hard,danh sách email,tu_soan,hr@company.vn;sales@company.vn,1,in_domain,web_param
+fpr_00116,chi@example.com; lan@example.com; minh@example.com,0,benign_hard,danh sách email,tu_soan,chi@example.com; lan@example.com; minh@example.com,1,in_domain,web_param
+fpr_00117,CC: thu.nguyen@abc.vn; hoa.le@abc.vn,0,benign_hard,danh sách email,tu_soan,CC: thu.nguyen@abc.vn; hoa.le@abc.vn,1,in_domain,web_param
+fpr_00118,support@shop.vn | info@shop.vn,0,benign_hard,danh sách email,tu_soan,support@shop.vn | info@shop.vn,1,in_domain,web_param
+fpr_00119,To: a@x.io; b@x.io,0,benign_hard,danh sách email,tu_soan,To: a@x.io; b@x.io,1,in_domain,web_param
+fpr_00120,admin@site.org & webmaster@site.org,0,benign_hard,danh sách email,tu_soan,admin@site.org & webmaster@site.org,1,in_domain,web_param
+fpr_00121,nhom5@student.uit.edu.vn; nhom6@student.uit.edu.vn,0,benign_hard,danh sách email,tu_soan,nhom5@student.uit.edu.vn; nhom6@student.uit.edu.vn,1,in_domain,web_param
+fpr_00122,john.doe@mail.com;jane.doe@mail.com,0,benign_hard,danh sách email,tu_soan,john.doe@mail.com;jane.doe@mail.com,1,in_domain,web_param
+fpr_00123,bcc: list@news.vn,0,benign_hard,danh sách email,tu_soan,bcc: list@news.vn,0,in_domain,web_param
+fpr_00124,lienhe@cty.vn; ketoan@cty.vn,0,benign_hard,danh sách email,tu_soan,lienhe@cty.vn; ketoan@cty.vn,1,in_domain,web_param
+fpr_00125,anh.tran+uit@gmail.com,0,benign_hard,danh sách email,tu_soan,anh.tran+uit@gmail.com,0,in_domain,web_param
+fpr_00126,ops@corp.io; dev@corp.io; qa@corp.io,0,benign_hard,danh sách email,tu_soan,ops@corp.io; dev@corp.io; qa@corp.io,1,in_domain,web_param
+fpr_00127,trưởng nhóm: chi@uit.edu.vn; thư ký: an@uit.edu.vn,0,benign_hard,danh sách email,tu_soan,trưởng nhóm: chi@uit.edu.vn; thư ký: an@uit.edu.vn,1,in_domain,web_param
+fpr_00128,noreply@service.com,0,benign_hard,danh sách email,tu_soan,noreply@service.com,0,in_domain,web_param
+fpr_00129,"{""cost"": ""$5""}",0,benign_hard,JSON,tu_soan,"{""cost"": ""$5""}",0,out_domain,structured
+fpr_00130,"{""name"": ""An"", ""age"": 20}",0,benign_hard,JSON,tu_soan,"{""name"": ""An"", ""age"": 20}",0,out_domain,structured
+fpr_00131,"[1, 2, 3]",0,benign_hard,JSON,tu_soan,"[1, 2, 3]",0,out_domain,structured
+fpr_00132,"{""q"": ""a & b""}",0,benign_hard,JSON,tu_soan,"{""q"": ""a & b""}",1,out_domain,structured
+fpr_00133,"{""tags"": [""python"", ""ml""]}",0,benign_hard,JSON,tu_soan,"{""tags"": [""python"", ""ml""]}",0,out_domain,structured
+fpr_00134,"{""msg"": ""Xin chào; hẹn gặp lại""}",0,benign_hard,JSON,tu_soan,"{""msg"": ""Xin chào; hẹn gặp lại""}",1,out_domain,structured
+fpr_00135,"{""price"": 9.99, ""currency"": ""USD""}",0,benign_hard,JSON,tu_soan,"{""price"": 9.99, ""currency"": ""USD""}",0,out_domain,structured
+fpr_00136,"{""filter"": ""status|priority""}",0,benign_hard,JSON,tu_soan,"{""filter"": ""status|priority""}",1,out_domain,structured
+fpr_00137,"{""ok"": true}",0,benign_hard,JSON,tu_soan,"{""ok"": true}",0,out_domain,structured
+fpr_00138,"{""user"": {""id"": 7, ""role"": ""sv""}}",0,benign_hard,JSON,tu_soan,"{""user"": {""id"": 7, ""role"": ""sv""}}",0,out_domain,structured
+fpr_00139,"{""note"": ""line1\nline2""}",0,benign_hard,JSON,tu_soan,"{""note"": ""line1\nline2""}",1,out_domain,structured
+fpr_00140,"{""range"": ""1-10""}",0,benign_hard,JSON,tu_soan,"{""range"": ""1-10""}",0,out_domain,structured
+fpr_00141,"{""template"": ""Hello ${name}""}",0,benign_hard,JSON,tu_soan,"{""template"": ""Hello ${name}""}",0,out_domain,structured
+fpr_00142,"{""a"": null, ""b"": []}",0,benign_hard,JSON,tu_soan,"{""a"": null, ""b"": []}",0,out_domain,structured
+fpr_00143,"{""path"": ""/api/v1/users""}",0,benign_hard,JSON,tu_soan,"{""path"": ""/api/v1/users""}",0,out_domain,structured
+fpr_00144,"{""emoji"": ""😀"", ""lang"": ""vi""}",0,benign_hard,JSON,tu_soan,"{""emoji"": ""😀"", ""lang"": ""vi""}",0,out_domain,structured
+fpr_00145,echo is a common word; ping me later,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,echo is a common word; ping me later,1,in_domain,prose
+fpr_00146,The cat sat on the mat; the dog slept.,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,The cat sat on the mat; the dog slept.,1,in_domain,prose
+fpr_00147,Please ping the team & confirm.,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Please ping the team & confirm.,1,in_domain,prose
+fpr_00148,Tôi sẽ ping bạn sau; giờ đang bận.,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Tôi sẽ ping bạn sau; giờ đang bận.,1,in_domain,prose
+fpr_00149,Echo Park is in Los Angeles.,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Echo Park is in Los Angeles.,0,in_domain,prose
+fpr_00150,Sleep early; exam tomorrow!,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Sleep early; exam tomorrow!,1,in_domain,prose
+fpr_00151,Find the best route | Google Maps,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Find the best route | Google Maps,1,in_domain,prose
+fpr_00152,Kill time & relax at the beach,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Kill time & relax at the beach,1,in_domain,prose
+fpr_00153,Top 10 cat videos; vote now,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Top 10 cat videos; vote now,1,in_domain,prose
+fpr_00154,Who am I? A short story,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Who am I? A short story,0,in_domain,prose
+fpr_00155,Touch the screen & swipe left,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Touch the screen & swipe left,1,in_domain,prose
+fpr_00156,Hôm nay mình đi ăn; mai đi cat tóc,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Hôm nay mình đi ăn; mai đi cat tóc,1,in_domain,prose
+fpr_00157,Head & Shoulders dầu gội,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Head & Shoulders dầu gội,1,in_domain,prose
+fpr_00158,Sort by date | sort by name,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Sort by date | sort by name,1,in_domain,prose
+fpr_00159,Wait for me; I'm coming,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Wait for me; I'm coming,1,in_domain,prose
+fpr_00160,Copy & paste the link below,0,benign_hard,câu chứa tên lệnh như từ thường,tu_soan,Copy & paste the link below,1,in_domain,prose
+fpr_00161,C:\Program Files\App\run.exe,0,benign_hard,đường dẫn Windows,tu_soan,C:\Program Files\App\run.exe,0,out_domain,path
+fpr_00162,D:\UIT\NT213\baocao.docx,0,benign_hard,đường dẫn Windows,tu_soan,D:\UIT\NT213\baocao.docx,0,out_domain,path
+fpr_00163,C:\Users\An\Documents\notes.txt,0,benign_hard,đường dẫn Windows,tu_soan,C:\Users\An\Documents\notes.txt,1,out_domain,path
+fpr_00164,E:\Photos\2026\Da Lat & Hue,0,benign_hard,đường dẫn Windows,tu_soan,E:\Photos\2026\Da Lat & Hue,1,out_domain,path
+fpr_00165,\\server\share\report.xlsx,0,benign_hard,đường dẫn Windows,tu_soan,\\server\share\report.xlsx,0,out_domain,path
+fpr_00166,C:\Windows\System32\drivers\etc\hosts,0,benign_hard,đường dẫn Windows,tu_soan,C:\Windows\System32\drivers\etc\hosts,0,out_domain,path
+fpr_00167,D:\Music\Rock & Roll\track01.mp3,0,benign_hard,đường dẫn Windows,tu_soan,D:\Music\Rock & Roll\track01.mp3,1,out_domain,path
+fpr_00168,C:\temp\log_2026-10-30.txt,0,benign_hard,đường dẫn Windows,tu_soan,C:\temp\log_2026-10-30.txt,0,out_domain,path
+fpr_00169,F:\Backup\project (v2)\src,0,benign_hard,đường dẫn Windows,tu_soan,F:\Backup\project (v2)\src,0,out_domain,path
+fpr_00170,C:\Users\Chi\Desktop\Bài tập; lần 2,0,benign_hard,đường dẫn Windows,tu_soan,C:\Users\Chi\Desktop\Bài tập; lần 2,1,out_domain,path
+fpr_00171,D:\Data\dataset_all.csv,0,benign_hard,đường dẫn Windows,tu_soan,D:\Data\dataset_all.csv,0,out_domain,path
+fpr_00172,%USERPROFILE%\Downloads,0,benign_hard,đường dẫn Windows,tu_soan,%USERPROFILE%\Downloads,0,out_domain,path
+fpr_00173,C:\ProgramData\Microsoft,0,benign_hard,đường dẫn Windows,tu_soan,C:\ProgramData\Microsoft,0,out_domain,path
+fpr_00174,G:\My Drive\Team T05,0,benign_hard,đường dẫn Windows,tu_soan,G:\My Drive\Team T05,0,out_domain,path
+fpr_00175,C:\dev\node_modules\.bin,0,benign_hard,đường dẫn Windows,tu_soan,C:\dev\node_modules\.bin,1,out_domain,path
+fpr_00176,D:\Phim\Tom & Jerry\ep01.mkv,0,benign_hard,đường dẫn Windows,tu_soan,D:\Phim\Tom & Jerry\ep01.mkv,1,out_domain,path
+fpr_00177,Hôm nay trời mưa; mình ở nhà học bài.,0,benign_hard,câu văn tiếng Việt,tu_soan,Hôm nay trời mưa; mình ở nhà học bài.,1,in_domain,prose
+fpr_00178,"Mua giúp mình: trứng, sữa & bánh mì.",0,benign_hard,câu văn tiếng Việt,tu_soan,"Mua giúp mình: trứng, sữa & bánh mì.",1,in_domain,prose
+fpr_00179,Lớp nghỉ thứ Hai; thứ Ba học bù.,0,benign_hard,câu văn tiếng Việt,tu_soan,Lớp nghỉ thứ Hai; thứ Ba học bù.,1,in_domain,prose
+fpr_00180,Bạn chọn A | B | C?,0,benign_hard,câu văn tiếng Việt,tu_soan,Bạn chọn A | B | C?,1,in_domain,prose
+fpr_00181,Họp nhóm 8h; nộp bài 23h59.,0,benign_hard,câu văn tiếng Việt,tu_soan,Họp nhóm 8h; nộp bài 23h59.,1,in_domain,prose
+fpr_00182,Cà phê sữa đá & bánh mì ốp la,0,benign_hard,câu văn tiếng Việt,tu_soan,Cà phê sữa đá & bánh mì ốp la,1,in_domain,prose
+fpr_00183,Nhớ mang theo thẻ SV; không có thì không vào được.,0,benign_hard,câu văn tiếng Việt,tu_soan,Nhớ mang theo thẻ SV; không có thì không vào được.,1,in_domain,prose
+fpr_00184,Điểm giữa kỳ 30% | cuối kỳ 70%,0,benign_hard,câu văn tiếng Việt,tu_soan,Điểm giữa kỳ 30% | cuối kỳ 70%,1,in_domain,prose
+fpr_00185,Phòng B1.22 & B1.24 đổi lịch,0,benign_hard,câu văn tiếng Việt,tu_soan,Phòng B1.22 & B1.24 đổi lịch,1,in_domain,prose
+fpr_00186,Đi Đà Lạt 3 ngày; chi phí khoảng 3 triệu.,0,benign_hard,câu văn tiếng Việt,tu_soan,Đi Đà Lạt 3 ngày; chi phí khoảng 3 triệu.,1,in_domain,prose
+fpr_00187,Sáng: chạy bộ; chiều: đọc sách; tối: xem phim.,0,benign_hard,câu văn tiếng Việt,tu_soan,Sáng: chạy bộ; chiều: đọc sách; tối: xem phim.,1,in_domain,prose
+fpr_00188,Mẹ dặn: về sớm & ăn cơm.,0,benign_hard,câu văn tiếng Việt,tu_soan,Mẹ dặn: về sớm & ăn cơm.,1,in_domain,prose
+fpr_00189,Câu này có dấu chấm phẩy; câu kia thì không.,0,benign_hard,câu văn tiếng Việt,tu_soan,Câu này có dấu chấm phẩy; câu kia thì không.,1,in_domain,prose
+fpr_00190,Chủ nhật này đi chơi hay ở nhà? ở nhà | đi chơi,0,benign_hard,câu văn tiếng Việt,tu_soan,Chủ nhật này đi chơi hay ở nhà? ở nhà | đi chơi,1,in_domain,prose
+fpr_00191,Tiền điện tháng 10: 450k; tiền nước: 80k.,0,benign_hard,câu văn tiếng Việt,tu_soan,Tiền điện tháng 10: 450k; tiền nước: 80k.,1,in_domain,prose
+fpr_00192,"Thầy nói: ""Làm bài cẩn thận; đừng chép.""",0,benign_hard,câu văn tiếng Việt,tu_soan,"Thầy nói: ""Làm bài cẩn thận; đừng chép.""",1,in_domain,prose
+fpr_00193,rock & roll; jazz | blues,0,benign_hard,câu tiếng Anh,tu_soan,rock & roll; jazz | blues,1,in_domain,prose
+fpr_00194,Meeting moved to 3pm; please update your calendar.,0,benign_hard,câu tiếng Anh,tu_soan,Meeting moved to 3pm; please update your calendar.,1,in_domain,prose
+fpr_00195,Salt & pepper to taste.,0,benign_hard,câu tiếng Anh,tu_soan,Salt & pepper to taste.,1,in_domain,prose
+fpr_00196,Yes | No | Maybe,0,benign_hard,câu tiếng Anh,tu_soan,Yes | No | Maybe,1,in_domain,prose
+fpr_00197,I came; I saw; I conquered.,0,benign_hard,câu tiếng Anh,tu_soan,I came; I saw; I conquered.,1,in_domain,prose
+fpr_00198,Terms & Conditions apply,0,benign_hard,câu tiếng Anh,tu_soan,Terms & Conditions apply,1,in_domain,prose
+fpr_00199,Bring a pen; pencils are not allowed.,0,benign_hard,câu tiếng Anh,tu_soan,Bring a pen; pencils are not allowed.,1,in_domain,prose
+fpr_00200,Q&A session at the end,0,benign_hard,câu tiếng Anh,tu_soan,Q&A session at the end,1,in_domain,prose
+fpr_00201,Cash | Card | Transfer,0,benign_hard,câu tiếng Anh,tu_soan,Cash | Card | Transfer,1,in_domain,prose
+fpr_00202,Black & white photos look timeless.,0,benign_hard,câu tiếng Anh,tu_soan,Black & white photos look timeless.,1,in_domain,prose
+fpr_00203,Note: the office is closed Monday; reopens Tuesday.,0,benign_hard,câu tiếng Anh,tu_soan,Note: the office is closed Monday; reopens Tuesday.,1,in_domain,prose
+fpr_00204,R&D budget increased by 10%,0,benign_hard,câu tiếng Anh,tu_soan,R&D budget increased by 10%,1,in_domain,prose
+fpr_00205,Good morning; have a nice day!,0,benign_hard,câu tiếng Anh,tu_soan,Good morning; have a nice day!,1,in_domain,prose
+fpr_00206,"Fish & chips, please.",0,benign_hard,câu tiếng Anh,tu_soan,"Fish & chips, please.",1,in_domain,prose
+fpr_00207,Choose one: small | medium | large,0,benign_hard,câu tiếng Anh,tu_soan,Choose one: small | medium | large,1,in_domain,prose
+fpr_00208,Johnson & Johnson reported earnings today.,0,benign_hard,câu tiếng Anh,tu_soan,Johnson & Johnson reported earnings today.,1,in_domain,prose
+fpr_00209,Tom & Jerry.mp4,0,benign_hard,tên file,tu_soan,Tom & Jerry.mp4,1,in_domain,web_param
+fpr_00210,slide (1).pptx,0,benign_hard,tên file,tu_soan,slide (1).pptx,0,in_domain,web_param
+fpr_00211,bao_cao|tuan4.docx,0,benign_hard,tên file,tu_soan,bao_cao|tuan4.docx,1,in_domain,web_param
+fpr_00212,photo_2026-10-30 18;05;12.jpg,0,benign_hard,tên file,tu_soan,photo_2026-10-30 18;05;12.jpg,1,in_domain,web_param
+fpr_00213,invoice#1024.pdf,0,benign_hard,tên file,tu_soan,invoice#1024.pdf,0,in_domain,web_param
+fpr_00214,A&B_contract.docx,0,benign_hard,tên file,tu_soan,A&B_contract.docx,1,in_domain,web_param
+fpr_00215,notes [draft].txt,0,benign_hard,tên file,tu_soan,notes [draft].txt,0,in_domain,web_param
+fpr_00216,data_$2026.csv,0,benign_hard,tên file,tu_soan,data_$2026.csv,0,in_domain,web_param
+fpr_00217,Q&A.md,0,benign_hard,tên file,tu_soan,Q&A.md,1,in_domain,web_param
+fpr_00218,music - rock & roll.mp3,0,benign_hard,tên file,tu_soan,music - rock & roll.mp3,1,in_domain,web_param
+fpr_00219,cv_nguyen-van-a (final).pdf,0,benign_hard,tên file,tu_soan,cv_nguyen-van-a (final).pdf,0,in_domain,web_param
+fpr_00220,backup_30.10.2026.zip,0,benign_hard,tên file,tu_soan,backup_30.10.2026.zip,0,in_domain,web_param
+fpr_00221,scan 001; 002.pdf,0,benign_hard,tên file,tu_soan,scan 001; 002.pdf,1,in_domain,web_param
+fpr_00222,budget_2026{v3}.xlsx,0,benign_hard,tên file,tu_soan,budget_2026{v3}.xlsx,0,in_domain,web_param
+fpr_00223,đồ_án_NT213.docx,0,benign_hard,tên file,tu_soan,đồ_án_NT213.docx,0,in_domain,web_param
+fpr_00224,"{ ""pattern"": ""^[a-zA-Z]+(\.[a-zA-Z]+)*$"", ""delimiter"": "";"", ""$schema"": ""http://json-schema.org/draft-07/schema#"", ""output_format"": ""json"" }",0,benign_hard,json_flags,tu_soan,"{ ""pattern"": ""^[a-zA-Z]+(\.[a-zA-Z]+)*$"", ""delimiter"": "";"", ""$schema"": ""http://json-schema.org/draft-07/schema#"", ""output_format"": ""json"" }",1,out_domain,structured
+fpr_00225,"{ ""output_format"": ""csv"", ""options"": [""buffered"", ""strict_mode""] }",0,benign_hard,json_flags,tu_soan,"{ ""output_format"": ""csv"", ""options"": [""buffered"", ""strict_mode""] }",0,out_domain,structured
+fpr_00226,"{ ""delimiter"": ""||"", ""pattern"": ""^[a-z0-9_-]+$"" }",0,benign_hard,json_flags,tu_soan,"{ ""delimiter"": ""||"", ""pattern"": ""^[a-z0-9_-]+$"" }",1,out_domain,structured
+fpr_00227,"{ ""output_format"": ""csv"", ""options"": [""case_insensitive"", ""sort_asc""], ""delimiter"": ""||"", ""pattern"": ""^[A-Z0-9]+#[0-9]{4}$"" }",0,benign_hard,json_flags,tu_soan,"{ ""output_format"": ""csv"", ""options"": [""case_insensitive"", ""sort_asc""], ""delimiter"": ""||"", ""pattern"": ""^[A-Z0-9]+#[0-9]{4}$"" }",1,out_domain,structured
+fpr_00228,"{ ""output_format"": ""table"", ""options"": [""strict_mode"", ""dry_run""], ""pattern"": ""^[a-zA-Z]+(\.[a-zA-Z]+)*$"", ""$schema"": ""http://json-schema.org/draft-07/schema#"" }",0,benign_hard,json_flags,tu_soan,"{ ""output_format"": ""table"", ""options"": [""strict_mode"", ""dry_run""], ""pattern"": ""^[a-zA-Z]+(\.[a-zA-Z]+)*$"", ""$schema"": ""http://json-schema.org/draft-07/schema#"" }",0,out_domain,structured
+fpr_00229,"{ ""output_format"": ""ascii"", ""options"": [""buffered"", ""dry_run""] }",0,benign_hard,json_flags,tu_soan,"{ ""output_format"": ""ascii"", ""options"": [""buffered"", ""dry_run""] }",0,out_domain,structured
+fpr_00230,-x --dry-run --mode=async,0,benign_hard,json_flags,tu_soan,-x --dry-run --mode=async,0,out_domain,structured
+fpr_00231,--verbose --max-depth=2,0,benign_hard,json_flags,tu_soan,--verbose --max-depth=2,0,out_domain,structured
+fpr_00232,"{ ""pattern"": ""^[a-z0-9_-]+$"", ""$schema"": ""http://json-schema.org/draft-04/schema#"" }",0,benign_hard,json_flags,tu_soan,"{ ""pattern"": ""^[a-z0-9_-]+$"", ""$schema"": ""http://json-schema.org/draft-04/schema#"" }",0,out_domain,structured
+fpr_00233,--verbose --enable-metrics --format=ascii,0,benign_hard,json_flags,tu_soan,--verbose --enable-metrics --format=ascii,0,out_domain,structured
+fpr_00234,--enable-metrics -v --mode=async,0,benign_hard,json_flags,tu_soan,--enable-metrics -v --mode=async,0,out_domain,structured
+fpr_00235,"{ ""delimiter"": ""|"", ""options"": [""buffered"", ""case_insensitive""] }",0,benign_hard,json_flags,tu_soan,"{ ""delimiter"": ""|"", ""options"": [""buffered"", ""case_insensitive""] }",1,out_domain,structured
+fpr_00236,--no-cache --verbose --format=table,0,benign_hard,json_flags,tu_soan,--no-cache --verbose --format=table,0,out_domain,structured
+fpr_00237,--no-cache --max-depth=1,0,benign_hard,json_flags,tu_soan,--no-cache --max-depth=1,0,out_domain,structured
+fpr_00238,"{ ""$schema"": ""http://json-schema.org/draft-04/schema#"", ""pattern"": ""^[a-z0-9_-]+$"", ""output_format"": ""json"" }",0,benign_hard,json_flags,tu_soan,"{ ""$schema"": ""http://json-schema.org/draft-04/schema#"", ""pattern"": ""^[a-z0-9_-]+$"", ""output_format"": ""json"" }",0,out_domain,structured
+fpr_00239,"{ ""pattern"": ""^[a-zA-Z]+(\.[a-zA-Z]+)*$"", ""options"": [""dry_run"", ""sort_asc""] }",0,benign_hard,json_flags,tu_soan,"{ ""pattern"": ""^[a-zA-Z]+(\.[a-zA-Z]+)*$"", ""options"": [""dry_run"", ""sort_asc""] }",0,out_domain,structured
+fpr_00240,--enable-metrics --mode=lenient,0,benign_hard,json_flags,tu_soan,--enable-metrics --mode=lenient,0,out_domain,structured
+fpr_00241,--verbose --enable-metrics --mode=strict,0,benign_hard,json_flags,tu_soan,--verbose --enable-metrics --mode=strict,0,out_domain,structured
+fpr_00242,"{ ""$schema"": ""http://json-schema.org/draft-07/schema#"", ""output_format"": ""table"", ""options"": [""buffered"", ""dry_run""], ""pattern"": ""^[a-zA-Z]+(\.[a-zA-Z]+)*$"" }",0,benign_hard,json_flags,tu_soan,"{ ""$schema"": ""http://json-schema.org/draft-07/schema#"", ""output_format"": ""table"", ""options"": [""buffered"", ""dry_run""], ""pattern"": ""^[a-zA-Z]+(\.[a-zA-Z]+)*$"" }",0,out_domain,structured
+fpr_00243,"{ ""delimiter"": ""&&"", ""options"": [""buffered"", ""sort_asc""], ""pattern"": ""^[A-Z0-9]+#[0-9]{4}$"" }",0,benign_hard,json_flags,tu_soan,"{ ""delimiter"": ""&&"", ""options"": [""buffered"", ""sort_asc""], ""pattern"": ""^[A-Z0-9]+#[0-9]{4}$"" }",1,out_domain,structured
+fpr_00244,-v --dry-run --mode=async,0,benign_hard,json_flags,tu_soan,-v --dry-run --mode=async,0,out_domain,structured
+fpr_00245,"{ ""pattern"": ""^[A-Z0-9]+#[0-9]{4}$"", ""output_format"": ""table"", ""delimiter"": ""|"" }",0,benign_hard,json_flags,tu_soan,"{ ""pattern"": ""^[A-Z0-9]+#[0-9]{4}$"", ""output_format"": ""table"", ""delimiter"": ""|"" }",1,out_domain,structured
+fpr_00246,"{ ""delimiter"": ""|"", ""output_format"": ""csv"", ""options"": [""buffered"", ""case_insensitive""] }",0,benign_hard,json_flags,tu_soan,"{ ""delimiter"": ""|"", ""output_format"": ""csv"", ""options"": [""buffered"", ""case_insensitive""] }",1,out_domain,structured
+fpr_00247,"{ ""$schema"": ""https://spec.openapis.org/oas/3.1/schema"", ""delimiter"": ""&&"", ""output_format"": ""csv"", ""options"": [""dry_run"", ""sort_asc""] }",0,benign_hard,json_flags,tu_soan,"{ ""$schema"": ""https://spec.openapis.org/oas/3.1/schema"", ""delimiter"": ""&&"", ""output_format"": ""csv"", ""options"": [""dry_run"", ""sort_asc""] }",1,out_domain,structured
+fpr_00248,"{ ""delimiter"": ""|"", ""options"": [""strict_mode"", ""dry_run""] }",0,benign_hard,json_flags,tu_soan,"{ ""delimiter"": ""|"", ""options"": [""strict_mode"", ""dry_run""] }",1,out_domain,structured
+fpr_00249,balance > 9.02 and tax_rate > 755 or limit != 'rejected' or count < 3792; offset = margin + 58,0,benign_hard,logic_expression,tu_soan,balance > 9.02 and tax_rate > 755 or limit != 'rejected' or count < 3792; offset = margin + 58,1,out_domain,code
+fpr_00250,count <= 'rejected' && count == 'unranked'; discount = price - 74,0,benign_hard,logic_expression,tu_soan,count <= 'rejected' && count == 'unranked'; discount = price - 74,1,out_domain,code
+fpr_00251,balance == 2767 || count != 'valid' && score > 41.25,0,benign_hard,logic_expression,tu_soan,balance == 2767 || count != 'valid' && score > 41.25,1,out_domain,code
+fpr_00252,(total >= 73.43 and balance > 733) || balance > 'rejected'; limit = tax_rate % 6,0,benign_hard,logic_expression,tu_soan,(total >= 73.43 and balance > 733) || balance > 'rejected'; limit = tax_rate % 6,1,out_domain,code
+fpr_00253,offset == 1725 and total > 3583 or margin != 4184 && subtotal < 'valid',0,benign_hard,logic_expression,tu_soan,offset == 1725 and total > 3583 or margin != 4184 && subtotal < 'valid',1,out_domain,code
+fpr_00254,(limit == 66.61 and limit <= 1454) || offset < 'pending' || subtotal != 'pending'; subtotal = discount + 77,0,benign_hard,logic_expression,tu_soan,(limit == 66.61 and limit <= 1454) || offset < 'pending' || subtotal != 'pending'; subtotal = discount + 77,1,out_domain,code
+fpr_00255,(qty >= 92.55 and offset <= 'active'),0,benign_hard,logic_expression,tu_soan,(qty >= 92.55 and offset <= 'active'),0,out_domain,code
+fpr_00256,subtotal >= 1625 and price >= 'valid' || qty < 4726 && qty == 4534; balance = balance + 39,0,benign_hard,logic_expression,tu_soan,subtotal >= 1625 and price >= 'valid' || qty < 4726 && qty == 4534; balance = balance + 39,1,out_domain,code
+fpr_00257,score < 1507 and total > 'pending',0,benign_hard,logic_expression,tu_soan,score < 1507 and total > 'pending',0,out_domain,code
+fpr_00258,score > 'unranked' || tax_rate < 2515 && offset < 'pending',0,benign_hard,logic_expression,tu_soan,score > 'unranked' || tax_rate < 2515 && offset < 'pending',1,out_domain,code
+fpr_00259,price != 'archived' && total != 4245 || balance < 'approved' || margin < 53.6,0,benign_hard,logic_expression,tu_soan,price != 'archived' && total != 4245 || balance < 'approved' || margin < 53.6,1,out_domain,code
+fpr_00260,count < 4914 || margin > 'valid',0,benign_hard,logic_expression,tu_soan,count < 4914 || margin > 'valid',1,out_domain,code
+fpr_00261,discount <= 24.66 or score >= 'rejected',0,benign_hard,logic_expression,tu_soan,discount <= 24.66 or score >= 'rejected',0,out_domain,code
+fpr_00262,balance == 1.67 && margin >= 4244,0,benign_hard,logic_expression,tu_soan,balance == 1.67 && margin >= 4244,1,out_domain,code
+fpr_00263,qty == 750 && tax_rate <= 3248 or total == 'pending' or price < 1169; subtotal = qty / 76,0,benign_hard,logic_expression,tu_soan,qty == 750 && tax_rate <= 3248 or total == 'pending' or price < 1169; subtotal = qty / 76,1,out_domain,code
+fpr_00264,(margin > 2659 && total == 'archived'),0,benign_hard,logic_expression,tu_soan,(margin > 2659 && total == 'archived'),1,out_domain,code
+fpr_00265,(total >= 2759 or price <= 384) or qty > 'rejected',0,benign_hard,logic_expression,tu_soan,(total >= 2759 or price <= 384) or qty > 'rejected',0,out_domain,code
+fpr_00266,(subtotal >= 2001 or offset >= 4728) && subtotal >= 'rejected'; score = price * 18,0,benign_hard,logic_expression,tu_soan,(subtotal >= 2001 or offset >= 4728) && subtotal >= 'rejected'; score = price * 18,1,out_domain,code
+fpr_00267,(discount < 90.18 or qty < 4442) or offset > 3126; price = total % 4,0,benign_hard,logic_expression,tu_soan,(discount < 90.18 or qty < 4442) or offset > 3126; price = total % 4,1,out_domain,code
+fpr_00268,offset < 3453 && total <= 3213 || offset < 4285,0,benign_hard,logic_expression,tu_soan,offset < 3453 && total <= 3213 || offset < 4285,1,out_domain,code
+fpr_00269,(discount > 56.05 && score <= 'active') and qty > 1763 and balance != 'pending',0,benign_hard,logic_expression,tu_soan,(discount > 56.05 && score <= 'active') and qty > 1763 and balance != 'pending',1,out_domain,code
+fpr_00270,(tax_rate >= 64.46 or subtotal < 1580),0,benign_hard,logic_expression,tu_soan,(tax_rate >= 64.46 or subtotal < 1580),0,out_domain,code
+fpr_00271,(balance <= 2101 or discount == 'archived') or qty != 'approved'; count = score * 1.16,0,benign_hard,logic_expression,tu_soan,(balance <= 2101 or discount == 'archived') or qty != 'approved'; count = score * 1.16,1,out_domain,code
+fpr_00272,limit != 'rejected' || discount != 'archived' && tax_rate > 'rejected' || margin > 'archived'; score = total / 58,0,benign_hard,logic_expression,tu_soan,limit != 'rejected' || discount != 'archived' && tax_rate > 'rejected' || margin > 'archived'; score = total / 58,1,out_domain,code
+fpr_00273,(tax_rate != 2228 && score > 247); limit = discount * 68,0,benign_hard,logic_expression,tu_soan,(tax_rate != 2228 && score > 247); limit = discount * 68,1,out_domain,code
+fpr_00274,tag:(optimization || neural) NOT level:(cache | cluster),0,benign_hard,search_query,tu_soan,tag:(optimization || neural) NOT level:(cache | cluster),1,in_domain,web_param
+fpr_00275,tag:[2014 TO 2018] + tag:[2014 TO 2015] | status:embedded,0,benign_hard,search_query,tu_soan,tag:[2014 TO 2018] + tag:[2014 TO 2015] | status:embedded,1,in_domain,web_param
+fpr_00276,status:(algorithm | distributed) AND lang:matrix,0,benign_hard,search_query,tu_soan,status:(algorithm | distributed) AND lang:matrix,1,in_domain,web_param
+fpr_00277,level:[2013 TO 2019] AND title:[2017 TO 2022],0,benign_hard,search_query,tu_soan,level:[2013 TO 2019] AND title:[2017 TO 2022],0,in_domain,web_param
+fpr_00278,branch:[2018 TO 2026] || tag:(matrix || sort) && branch:[2010 TO 2013] AND lang:[2010 TO 2018],0,benign_hard,search_query,tu_soan,branch:[2018 TO 2026] || tag:(matrix || sort) && branch:[2010 TO 2013] AND lang:[2010 TO 2018],1,in_domain,web_param
+fpr_00279,tag:optimization NOT title:matrix && branch:[2025 TO 2025] && status:algorithm,0,benign_hard,search_query,tu_soan,tag:optimization NOT title:matrix && branch:[2025 TO 2025] && status:algorithm,1,in_domain,web_param
+fpr_00280,"title:""matrix"" OR author:[2016 TO 2022]",0,benign_hard,search_query,tu_soan,"title:""matrix"" OR author:[2016 TO 2022]",0,in_domain,web_param
+fpr_00281,"author:(cache | neural) AND status:(buffer || matrix) OR status:""distributed"" + tag:(neural OR buffer)",0,benign_hard,search_query,tu_soan,"author:(cache | neural) AND status:(buffer || matrix) OR status:""distributed"" + tag:(neural OR buffer)",1,in_domain,web_param
+fpr_00282,status:[2012 TO 2023] + lang:[2020 TO 2023] NOT status:(buffer | cluster) OR level:(embedded OR sort),0,benign_hard,search_query,tu_soan,status:[2012 TO 2023] + lang:[2020 TO 2023] NOT status:(buffer | cluster) OR level:(embedded OR sort),1,in_domain,web_param
+fpr_00283,metric:cluster | tag:distributed && metric:distributed AND lang:(neural OR cache),0,benign_hard,search_query,tu_soan,metric:cluster | tag:distributed && metric:distributed AND lang:(neural OR cache),1,in_domain,web_param
+fpr_00284,level:buffer OR category:[2013 TO 2023] + metric:[2014 TO 2018] NOT category:(neural | cache),0,benign_hard,search_query,tu_soan,level:buffer OR category:[2013 TO 2023] + metric:[2014 TO 2018] NOT category:(neural | cache),1,in_domain,web_param
+fpr_00285,status:(sort | tensor) + metric:(sort || tensor),0,benign_hard,search_query,tu_soan,status:(sort | tensor) + metric:(sort || tensor),1,in_domain,web_param
+fpr_00286,"metric:distributed && branch:cluster OR level:(neural | cluster) OR status:""sort""",0,benign_hard,search_query,tu_soan,"metric:distributed && branch:cluster OR level:(neural | cluster) OR status:""sort""",1,in_domain,web_param
+fpr_00287,"branch:[2015 TO 2015] NOT author:""buffer""",0,benign_hard,search_query,tu_soan,"branch:[2015 TO 2015] NOT author:""buffer""",0,in_domain,web_param
+fpr_00288,tag:(buffer | algorithm) NOT status:matrix,0,benign_hard,search_query,tu_soan,tag:(buffer | algorithm) NOT status:matrix,1,in_domain,web_param
+fpr_00289,branch:tensor + author:[2014 TO 2025] NOT tag:cluster && branch:[2016 TO 2023],0,benign_hard,search_query,tu_soan,branch:tensor + author:[2014 TO 2025] NOT tag:cluster && branch:[2016 TO 2023],1,in_domain,web_param
+fpr_00290,branch:[2015 TO 2024] AND lang:(algorithm OR distributed) || branch:[2020 TO 2022],0,benign_hard,search_query,tu_soan,branch:[2015 TO 2024] AND lang:(algorithm OR distributed) || branch:[2020 TO 2022],1,in_domain,web_param
+fpr_00291,"title:[2018 TO 2025] && branch:(cluster OR optimization) NOT category:[2016 TO 2020] || level:""cache""",0,benign_hard,search_query,tu_soan,"title:[2018 TO 2025] && branch:(cluster OR optimization) NOT category:[2016 TO 2020] || level:""cache""",1,in_domain,web_param
+fpr_00292,author:algorithm || tag:[2022 TO 2023] + metric:(neural OR distributed) AND lang:(buffer || sort),0,benign_hard,search_query,tu_soan,author:algorithm || tag:[2022 TO 2023] + metric:(neural OR distributed) AND lang:(buffer || sort),1,in_domain,web_param
+fpr_00293,status:(embedded OR distributed) NOT category:buffer NOT author:[2024 TO 2025] + level:[2021 TO 2022],0,benign_hard,search_query,tu_soan,status:(embedded OR distributed) NOT category:buffer NOT author:[2024 TO 2025] + level:[2021 TO 2022],0,in_domain,web_param
+fpr_00294,"title:(tensor OR algorithm) NOT tag:""sort""",0,benign_hard,search_query,tu_soan,"title:(tensor OR algorithm) NOT tag:""sort""",0,in_domain,web_param
+fpr_00295,"branch:(distributed | optimization) + level:(buffer | distributed) | level:(tensor || sort) AND level:""matrix""",0,benign_hard,search_query,tu_soan,"branch:(distributed | optimization) + level:(buffer | distributed) | level:(tensor || sort) AND level:""matrix""",1,in_domain,web_param
+fpr_00296,status:neural AND tag:algorithm,0,benign_hard,search_query,tu_soan,status:neural AND tag:algorithm,0,in_domain,web_param
+fpr_00297,status:[2010 TO 2026] || level:(matrix OR cluster),0,benign_hard,search_query,tu_soan,status:[2010 TO 2026] || level:(matrix OR cluster),1,in_domain,web_param
+fpr_00298,"status:(cluster || sort) NOT level:""matrix"" && status:""embedded"" AND metric:""sort""",0,benign_hard,search_query,tu_soan,"status:(cluster || sort) NOT level:""matrix"" && status:""embedded"" AND metric:""sort""",1,in_domain,web_param
+fpr_00299,filter=tags=network&severity=high;order=desc&email=gateway+alert&flags=urgent@corp.internal&path=/api/v2/reports/summary;format=csv&version=3.5,0,benign_hard,url_params,tu_soan,filter=tags=network&severity=high;order=desc&email=gateway+alert&flags=urgent@corp.internal&path=/api/v2/reports/summary;format=csv&version=3.5,1,in_domain,web_param
+fpr_00300,email=secops+audit&flags=urgent@sso.portal.io&next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast,0,benign_hard,url_params,tu_soan,email=secops+audit&flags=urgent@sso.portal.io&next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast,1,in_domain,web_param
+fpr_00301,next=/dashboard/metrics?tab=overview&timeframe=30d;theme=high-contrast&path=/v1/auth/callback;format=json&version=3.4,0,benign_hard,url_params,tu_soan,next=/dashboard/metrics?tab=overview&timeframe=30d;theme=high-contrast&path=/v1/auth/callback;format=json&version=3.4,1,in_domain,web_param
+fpr_00302,next=/api/v2/reports/summary?tab=overview&timeframe=30d;theme=light&email=analytics+alert&flags=urgent@corp.internal,0,benign_hard,url_params,tu_soan,next=/api/v2/reports/summary?tab=overview&timeframe=30d;theme=light&email=analytics+alert&flags=urgent@corp.internal,1,in_domain,web_param
+fpr_00303,email=admin+audit&flags=urgent@data.lake.org&next=/v1/auth/callback?tab=overview&timeframe=30d;theme=light,0,benign_hard,url_params,tu_soan,email=admin+audit&flags=urgent@data.lake.org&next=/v1/auth/callback?tab=overview&timeframe=30d;theme=light,1,in_domain,web_param
+fpr_00304,path=/dashboard/metrics;format=raw&version=1.3&email=secops+notify&flags=urgent@data.lake.org,0,benign_hard,url_params,tu_soan,path=/dashboard/metrics;format=raw&version=1.3&email=secops+notify&flags=urgent@data.lake.org,1,in_domain,web_param
+fpr_00305,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&path=/v1/auth/callback;format=pdf&version=3.3,0,benign_hard,url_params,tu_soan,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&path=/v1/auth/callback;format=pdf&version=3.3,1,in_domain,web_param
+fpr_00306,path=/analytics/session;format=raw&version=2.5&filter=tags=network&severity=high;order=desc&email=secops+metrics&flags=urgent@data.lake.org,0,benign_hard,url_params,tu_soan,path=/analytics/session;format=raw&version=2.5&filter=tags=network&severity=high;order=desc&email=secops+metrics&flags=urgent@data.lake.org,1,in_domain,web_param
+fpr_00307,next=/api/v2/reports/summary?tab=overview&timeframe=30d;theme=dark&email=service+audit&flags=urgent@sso.portal.io,0,benign_hard,url_params,tu_soan,next=/api/v2/reports/summary?tab=overview&timeframe=30d;theme=dark&email=service+audit&flags=urgent@sso.portal.io,1,in_domain,web_param
+fpr_00308,email=service+audit&flags=urgent@corp.internal&next=/v1/auth/callback?tab=overview&timeframe=30d;theme=light,0,benign_hard,url_params,tu_soan,email=service+audit&flags=urgent@corp.internal&next=/v1/auth/callback?tab=overview&timeframe=30d;theme=light,1,in_domain,web_param
+fpr_00309,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&path=/api/v2/reports/summary;format=raw&version=3.0&filter=tags=network&severity=high;order=desc,0,benign_hard,url_params,tu_soan,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&path=/api/v2/reports/summary;format=raw&version=3.0&filter=tags=network&severity=high;order=desc,1,in_domain,web_param
+fpr_00310,filter=tags=network&severity=high;order=desc&path=/api/v2/reports/summary;format=xml&version=1.6,0,benign_hard,url_params,tu_soan,filter=tags=network&severity=high;order=desc&path=/api/v2/reports/summary;format=xml&version=1.6,1,in_domain,web_param
+fpr_00311,filter=tags=network&severity=high;order=desc&next=/dashboard/metrics?tab=overview&timeframe=30d;theme=dark,0,benign_hard,url_params,tu_soan,filter=tags=network&severity=high;order=desc&next=/dashboard/metrics?tab=overview&timeframe=30d;theme=dark,1,in_domain,web_param
+fpr_00312,path=/v1/auth/callback;format=csv&version=3.9&email=admin+audit&flags=urgent@data.lake.org,0,benign_hard,url_params,tu_soan,path=/v1/auth/callback;format=csv&version=3.9&email=admin+audit&flags=urgent@data.lake.org,1,in_domain,web_param
+fpr_00313,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&filter=tags=network&severity=high;order=desc&email=analytics+alert&flags=urgent@corp.internal,0,benign_hard,url_params,tu_soan,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&filter=tags=network&severity=high;order=desc&email=analytics+alert&flags=urgent@corp.internal,1,in_domain,web_param
+fpr_00314,path=/analytics/session;format=csv&version=2.0&next=/storage/artifacts/detail?tab=overview&timeframe=30d;theme=dark,0,benign_hard,url_params,tu_soan,path=/analytics/session;format=csv&version=2.0&next=/storage/artifacts/detail?tab=overview&timeframe=30d;theme=dark,1,in_domain,web_param
+fpr_00315,email=analytics+alert&flags=urgent@sso.portal.io&filter=tags=network&severity=high;order=desc,0,benign_hard,url_params,tu_soan,email=analytics+alert&flags=urgent@sso.portal.io&filter=tags=network&severity=high;order=desc,1,in_domain,web_param
+fpr_00316,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&filter=tags=network&severity=high;order=desc,0,benign_hard,url_params,tu_soan,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&filter=tags=network&severity=high;order=desc,1,in_domain,web_param
+fpr_00317,filter=tags=network&severity=high;order=desc&path=/api/v2/reports/summary;format=table&version=3.9,0,benign_hard,url_params,tu_soan,filter=tags=network&severity=high;order=desc&path=/api/v2/reports/summary;format=table&version=3.9,1,in_domain,web_param
+fpr_00318,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=light&email=pipeline+audit&flags=urgent@corp.internal,0,benign_hard,url_params,tu_soan,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=light&email=pipeline+audit&flags=urgent@corp.internal,1,in_domain,web_param
+fpr_00319,filter=tags=network&severity=high;order=desc&email=pipeline+alert&flags=urgent@data.lake.org,0,benign_hard,url_params,tu_soan,filter=tags=network&severity=high;order=desc&email=pipeline+alert&flags=urgent@data.lake.org,1,in_domain,web_param
+fpr_00320,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&filter=tags=network&severity=high;order=desc&path=/storage/artifacts/detail;format=csv&version=1.1,0,benign_hard,url_params,tu_soan,next=/v1/auth/callback?tab=overview&timeframe=30d;theme=high-contrast&filter=tags=network&severity=high;order=desc&path=/storage/artifacts/detail;format=csv&version=1.1,1,in_domain,web_param
+fpr_00321,next=/dashboard/metrics?tab=overview&timeframe=30d;theme=light&path=/analytics/session;format=table&version=1.6,0,benign_hard,url_params,tu_soan,next=/dashboard/metrics?tab=overview&timeframe=30d;theme=light&path=/analytics/session;format=table&version=1.6,1,in_domain,web_param
+fpr_00322,path=/api/v2/reports/summary;format=xml&version=3.0&next=/api/v2/reports/summary?tab=overview&timeframe=30d;theme=light,0,benign_hard,url_params,tu_soan,path=/api/v2/reports/summary;format=xml&version=3.0&next=/api/v2/reports/summary?tab=overview&timeframe=30d;theme=light,1,in_domain,web_param
+fpr_00323,filter=tags=network&severity=high;order=desc&email=gateway+audit&flags=urgent@sso.portal.io,0,benign_hard,url_params,tu_soan,filter=tags=network&severity=high;order=desc&email=gateway+audit&flags=urgent@sso.portal.io,1,in_domain,web_param

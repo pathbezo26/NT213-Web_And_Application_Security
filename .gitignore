@@ -15,5 +15,3 @@ lab/.env
 .venv-dl/
 
 scripts/fetch_exp5.py
-scripts/sample_fp.py
-scripts/compare_variants.py
