@@ -9,7 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 RULES = HERE / "rules"
 CASES = HERE / "testcases_php"
-EXTRA = HERE / "extra_cases"
+EXTRA = CASES / "extra_cases"
 OUT = HERE / "results"
 
 def run_semgrep(rules, targets):
@@ -34,7 +34,7 @@ def main():
     groups = [("vulnerable", CASES / "vulnerable"), ("safe", CASES / "safe")]
     if args.extra:
         groups.append(("vulnerable", EXTRA))
-    flagged = run_semgrep(args.rules, [CASES] + ([EXTRA] if args.extra else []))
+    flagged = run_semgrep(args.rules, [CASES])
     rows, c = [], {"TP": 0, "FP": 0, "FN": 0, "TN": 0}
     for label, folder in groups:
         for php in sorted(folder.glob("*.php")):

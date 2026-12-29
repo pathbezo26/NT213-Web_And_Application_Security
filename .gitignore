@@ -17,5 +17,3 @@ lab/.env
 scripts/fetch_exp5.py
 scripts/sample_fp.py
 scripts/compare_variants.py
-scripts/export_splits.py
-data/processed/train_test_split/split_and_check.py

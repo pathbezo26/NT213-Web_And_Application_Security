@@ -37,7 +37,7 @@ trạng thái nào. Cách cài đặt và chạy xem trong [README.md](README.md
 | `testcases_php/vulnerable/` (T01–T06) | 6 đoạn PHP có lỗi, rule **bắt buộc phải báo**. T01 nối chuỗi trực tiếp (giống DVWA), T02 qua biến trung gian, T03 dùng `$_POST`, T04 qua hàm lọc tự viết, T05 gán qua nhiều bước, T06 dùng `sprintf`. |
 | `testcases_php/safe/` (T07–T12) | 6 đoạn PHP an toàn, rule **không được báo**. T07 dùng API PHP thay vì shell, T08 dùng `proc_open` dạng mảng, T09 dùng allowlist, T10 dùng hằng số, T11 có ký tự đặc biệt nhưng chỉ là dữ liệu, T12 đã qua `escapeshellarg`. T11 và T12 là ca biên để thử độ chính xác của rule. |
 | `truc_rules/php-cmdi-taint-v1.yml` | Rule v1: giữ nguyên v0, thêm source `$_FILES` và sink toán tử backtick. Đặt riêng để đối chiếu với v0. |
-| `extra_cases/` (T13–T14) | 2 ca vulnerable bổ sung: T13 tên file upload (`$_FILES`) vào `system()`, T14 `$_GET` vào backtick. Thiết kế để thử giới hạn của v0. |
+| `testcases_php/extra_cases/` (T13–T14) | 2 ca vulnerable bổ sung: T13 tên file upload (`$_FILES`) vào `system()`, T14 `$_GET` vào backtick. Thiết kế để thử giới hạn của v0. |
 | `run_scan.py` | Chạy Semgrep trên 12 file, so với nhãn đúng, in TP/FP/FN/TN và ghi CSV. Nhãn đúng lấy theo tên thư mục (`vulnerable` hoặc `safe`). `--rules` chọn rule (mặc định `rules/`), `--extra` chấm thêm `extra_cases/` như ca vulnerable. |
 | `results/` | Nơi `run_scan.py` ghi file CSV kết quả. |
 
@@ -98,10 +98,10 @@ Các cột chung của file CSV:
 
 | File | Làm gì | Trạng thái |
 | --- | --- | --- |
-| `lab_verification/scripts/gen_traffic.py` | Sinh traffic thật (bình thường và có payload) tới DVWA trong lab cách ly để chạy Exp.6 (Tuần 5). | Khung |
-| `lab_verification/scripts/run_evasion.py` | Gửi payload né tránh vào DVWA để xem lệnh có thực sự được thực thi không (Tuần 5). | Khung |
+| `lab_verification/scripts/verify_lab_injection.py` | Kiểm tra DVWA trong lab có thực thi lệnh hay không trước khi đo. | Chạy được (cần lab) |
+| `lab_verification/scripts/gen_traffic_lab.py` | Sinh traffic thật (bình thường và có payload) tới DVWA trong lab cách ly cho Exp.6. | Chạy được (cần lab) |
+| `lab_verification/scripts/gen_evasion.py`, `run_evasion_lab.py` | Sinh payload né tránh và gửi vào DVWA để xem lệnh có thực sự được thực thi không (RQ3). | Chạy được (cần lab) |
 | `lab_verification/results/` | Kết quả đo trong lab, tách riêng khỏi benchmark tĩnh. | Trống |
-| `dashboard/app.py` | Giao diện demo: nhập payload, hiện 3 kết quả song song (Tuần 6). | Khung |
 | `scripts/check_env.py` | Kiểm tra Python, Semgrep, Docker, thư viện ML, PyTorch; ghi `[OK]`/`[THIEU]` vào file bằng chứng. | Chạy được |
 | `scripts/build_malicious.py` | Đọc `Command Injection/Intruder/*.txt` của PayloadsAllTheThings trong `data/raw/`, lọc và gán `category`, ghi `data/processed/malicious.csv`. Chỉ xử lý văn bản, không chạy payload. Nguồn và commit ghi ở `data/SOURCES.md`. | Chạy được (cần `data/raw/`) |
 | `scripts/export_splits.py` | Xuất `data/splits/*.csv` từ cột `split` của `dataset_all.csv`. | Chạy được |

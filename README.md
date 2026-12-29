@@ -15,7 +15,7 @@
 
 ## Tái lập
 
-Các lệnh dưới đây chạy từ thư mục gốc repo. Cần Python 3.10+; Docker Compose v2 chỉ cần cho lab. Trên Windows, thay lệnh kích hoạt venv bằng `.venv\\Scripts\\Activate.ps1`.
+Các lệnh dưới đây chạy từ thư mục gốc repo. Cần Python 3.10+; Docker Compose v2 chỉ cần cho lab. Trên Windows, thay lệnh kích hoạt venv bằng `.venv\Scripts\Activate.ps1`.
 
 ### 1. Cài môi trường Python
 
@@ -44,7 +44,7 @@ python data/processed/train_test_split/split_and_check.py
 Để tái tạo bước chia từ dataset chuẩn, dùng seed 42:
 
 ```bash
-python scripts/split.py --input data/processed/dataset_all.csv --output data/processed/dataset_all.csv --seed 42
+python scripts/split.py --input data/processed/dataset_all.csv --output data/processed/dataset_all.csv --seed 42 --force-resplit
 python data/processed/train_test_split/split_and_check.py
 ```
 
@@ -53,18 +53,21 @@ python data/processed/train_test_split/split_and_check.py
 ### 3. Chạy các nhánh chính
 
 ```bash
-# Semgrep v0 trên testcase PHP
-python semgrep/run_scan.py --version v0
+# Semgrep v0 và v1 trên 14 testcase PHP (Bảng 6.1)
+python semgrep/eval_rules.py
+
+# Hoặc chấm riêng từng rule
+python semgrep/run_scan.py --version v0 --extra
 
 # Semgrep v1 trên testcase gốc và hai testcase bổ sung
 python semgrep/run_scan.py --version v1 --rules semgrep/truc_rules --extra
 
 # ML: train/tune SVM và Random Forest, chọn theo validation
-python classical_ml/train.py --input data/processed/dataset_all.csv --exp reproduce_ml
+python classical_ml/train.py --input data/processed/dataset_all.csv --exp exp3_ml
 
 # CNN-1D: chạy cấu hình đã chọn
 python deep_learning/train.py --input data/processed/dataset_all.csv \
-  --max-len-grid 100 --emb-dim-grid 16 --epochs 20 --exp reproduce_dl
+  --max-len-grid 100 --emb-dim-grid 16 --epochs 20 --exp exp3_dl
 
 # SHAP + LIME trên validation (cần checkpoint CNN đã train)
 python deep_learning/explainability/run_shap.py \
@@ -81,7 +84,7 @@ cp lab/.env.example lab/.env
 docker compose -f lab/docker-compose.yml up -d
 ```
 
-Khởi tạo DVWA tại `http://127.0.0.1:4280/setup.php` và bWAPP tại `http://127.0.0.1:4281/install.php`. Thông tin đăng nhập và bước kiểm tra/dừng lab ở [lab/README.md](lab/README.md). Chỉ chạy lab cục bộ.
+Khởi tạo DVWA tại `http://127.0.0.1:4280/setup.php` và bWAPP tại `http://127.0.0.1:4281/install.php`. Thông tin đăng nhập và bước kiểm tra/dừng lab ở [lab/README.md](lab/README.md). Chỉ chạy lab cục bộ. Cần cách ly hoàn toàn (không ra internet, không mở cổng ra host) thì dùng `lab/docker-compose.internal.yml`.
 
 
 ## Nguyên tắc đánh giá
